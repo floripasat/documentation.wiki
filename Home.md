@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 
 	This document summarizes the work performed and the results to be achieved during the FloripaSat Project.
 The FloripaSat project consists of an initiative of students from Federal University of Santa Catarina (Brazil) to develop a scientific Cubesat. This project is within the Brazilian Space Program, UNIESPAÇO, promoted by the Brazilian Space Agency (AEB). 
