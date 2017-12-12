@@ -11,7 +11,7 @@ The On-Board Data Handling module is responsible for synchronizing actions, and 
 ### Telemetry, Tracking and Command (TT&C)
 The TT&C transmits telemetry and beacon signals. Also, it receives tele commands from ground stations which are processed by the OBDH module. It has two radios: one for transmitting beacon signals, at the VHF frequency; and the main one for telemetry transmission and commands reception at UHF frequency. This back and forth from the radios will be controlled by an RF switch. The main radio is controlled by the OBDH, and the beacon is controlled by the TT&C's microcontroller.
 
-### Attitude Determination and Control System(ADCS)
+### Attitude Determination and Control System (ADCS)
 Our Attitude Determination and Control System (ADCS) is a Passive Attitude system, which uses Earth's magnetic field to rotate and stabilize the satellite. The system is composed of one magnet to create a force to align the magnet with the Earth's magnetic field and four hysteresis bars to damp the cube oscillations and stabilize. They are placed in positions to minimize the magnet effect on the bars. As a passive magnetic attitude control system is used, it is possible to stabilize only one axis, and so, the cubesat will still rotate around its axis, even after stabilized. A neodymium magnet N45 and 4 hysteresis bars of Permanorm 5000 H2 are used, courtesy of Vacuumschmelze, german company. The material of the hysteresis bar is shaped in order to maximize the stabilization, which is the most important part of the attitude control.
 
 ### Payloads
