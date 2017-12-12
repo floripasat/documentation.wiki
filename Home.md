@@ -1,5 +1,9 @@
-# FloripaSat-I's Main Project Documentation
+This document summarizes the work performed and the results to be achieved during the FloripaSat Project.
+The FloripaSat project consists of an initiative of students from Federal University of Santa Catarina (Brazil) to develop a scientific Cubesat. This project is within the Brazilian Space Program, UNIESPAÇO, promoted by the Brazilian Space Agency (AEB). 
+FloripaSat is an 1U cubesat whose main goal is to involve the students in a full space mission, developing all the modules of a nanosatellite and its own ground station.
 
-Welcome! This is the main documentation for the FloripaSat-I.
-
-FloripaSat-I is a mission of the FloripaSat team. It's a project to build a fully developed brazilian cubesat (nanosatellite in the shape of a cube with 10 cm edge).
+This document consists of an overview of the project engineering, mission, space and ground systems. Topics include:
+* Project and mission objectives
+* Requirement analysis
+* Mission and operations
+* Space system description
