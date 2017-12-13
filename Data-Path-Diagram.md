@@ -1,0 +1,1 @@
+![Data Path Diagram](https://github.com/floripasat/documentation/blob/master/images/FloripaSat-Data-Path-Diagram.png "Data Path Diagram")

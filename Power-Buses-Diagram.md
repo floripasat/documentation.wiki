@@ -1,4 +1,6 @@
-The figure below shows the power connections between the modules. Energy is gathered from the solar panels, stored in the batteries and distributed for the modules by the EPS.
+![Power Buses Diagram](https://github.com/floripasat/documentation/blob/master/images/FloripaSat-Power-Buses-Diagram.png "Power Buses Diagram")
+
+The figure above shows the power connections between the modules. Energy is gathered from the solar panels, stored in the batteries and distributed for the modules by the EPS.
 
 One connection comes from each panel, a total of six. Five from the Gomspace’s panels and one from the ISIS’s antenna module (solar panel on top). Each one has a voltage of 4,7 V and current of 500 mA at the maximum power point, totalizing 2,35 W.
 
@@ -15,5 +17,3 @@ The EPS has 7 power buses and they will be described following the schema below:
 5. Antenna Module - 3,3V/2A (R_Ant): Exclusive power bus for the microcontrollers and deploy circuits located at the antenna module.
 6. OBDH/Transceiver radio/solar panel sensors - 3,3V/1A (R_OBDH/Transc/SP): Power bus for OBDH board, the Transceiver radio at TT&C, and the sensors circuits of the solar panels.
 7. RUSH - 5V/3A (R_RUSH): General 5 voltage bus located at the PC104 planned for the RUSH payload.
-
-![Power Buses Diagram](https://github.com/floripasat/documentation/blob/master/images/FloripaSat-Power-Buses-Diagram.png "Power Buses Diagram")

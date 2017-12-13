@@ -9,7 +9,7 @@
 
 ## Sattelite Information
 * [General Description](https://github.com/floripasat/documentation/wiki/Satellite-General-Description)
-* [Power Buses Diagram](https://github.com/floripasat/documentation/wiki/Power-Buses-Diagram)
-* [Data Path Diagram](https://github.com/floripasat/documentation/wiki)
+* [Data Path Diagram](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram)
 * [Control Signals Diagram](https://github.com/floripasat/documentation/wiki)
+* [Power Buses Diagram](https://github.com/floripasat/documentation/wiki/Power-Buses-Diagram)
 * [System Behaviour](https://github.com/floripasat/documentation/wiki)
