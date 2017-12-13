@@ -1,4 +1,4 @@
-### [Home](https://github.com/floripasat/documentation/wiki)
+#### [Home](https://github.com/floripasat/documentation/wiki)
 
 ## Mission
 * [Mission Description](https://github.com/floripasat/documentation/wiki/Mission-Description)
