@@ -18,4 +18,3 @@ Software source repository: [https://github.com/floripasat](https://github.com/f
 Project Coordinator: Prof. Eduardo Bezerra
 
 Contact: [floripasat@contato.ufsc.br](floripasat@contato.ufsc.br)
-
