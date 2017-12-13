@@ -15,5 +15,7 @@ Oficial website:[www.floripasat.space](www.floripasat.space)
 
 Software source repository: [https://github.com/floripasat](https://github.com/floripasat)
 
-Further information can be obtained through the project coordinator: Prof. Eduardo Bezerra [eduardo.bezerra@eel.ufsc.br](eduardo.bezerra@eel.ufsc.br)
+Project Coordinator: Prof. Eduardo Bezerra
+
+Contact: [floripasat@contato.ufsc.br](floripasat@contato.ufsc.br)
 
