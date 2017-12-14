@@ -3,23 +3,23 @@
 The image below shows the FloripaSat space system behavior.
 
 The space system will have the following modes:
-* Boot
-* Shutdown
-* Antenna deployment
-* Normal Operation
+* [Boot](https://github.com/floripasat/documentation/wiki/System-Behavior#boot)
+* [Shutdown](https://github.com/floripasat/documentation/wiki/System-Behavior#shutdown-mode)
+* [Antenna deployment](https://github.com/floripasat/documentation/wiki/System-Behavior#antenna-deplyment-mode)
+* [Normal Operation](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode)
 
-###### Boot: 
+###### Boot
 Every time the systems resets, it will go through the boot process. In this mode the system is configuring the basics setting and buses. After that it should check if the antennas were deployed. Only at the first boot the system should go to the antenna deployment mode.
 
-###### Shutdown Mode:
+###### Shutdown Mode
 
 After a valid shutdown request telecommand the system will prepare itself to stop sending any RF signals for 24h. OBDH will warn TT&C and both will sleep for 24 hours. At the end both modules will reset itself and start the normal flow. EPS and payloads will stay unchanged.
 
-###### Antenna Deployment Mode:
+###### Antenna Deployment Mode
 
 After the setup, OBDH and TT&C will enter in the Antenna deployment mode. At first boot it's expected to both sleep for 45 minutes and then each module deploy all antennas. The following reboots both modules will skip this mode. The EPS will not enter in this mode.
 
-###### Normal Operation Mode:
+###### Normal Operation Mode
 
 In the normal mode, the system will act based in the energy level of the satellite. The level of energy will change the behavior of the following tasks:
 * (BTI) Beacon signal Transmission Interval. 
