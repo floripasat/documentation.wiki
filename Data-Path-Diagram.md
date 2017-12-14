@@ -2,7 +2,7 @@
 
 The image above shows the CubeSat data path. In the following text, each channel/bus will be explained in detail.
 
-# Table of Contents:
+## Table of Contents:
 * [BUS 0 - Main I²C Bus of the Satellite](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
 * [BUS 1 - OBDH and Solar Panels (SPI)](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-1---obdh-and-solar-panels-spi)
 * [BUS 2 - OBDH and Microcontroller 1 on the Antenna Module](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-2---obdh-and-microcontroller-1-on-the-antenna-module)
