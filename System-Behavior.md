@@ -30,7 +30,7 @@ In the normal mode, the system will act based in the energy level of the satelli
 
 The levels of energy and the tasks behaviors are described as follow:
 | Level |  BTI  |  GTR  |  TTI  |  PE  |  ROA  |
-|-------|-------|:-----:|:-----:|:----:|:-----:|
+|-------|-------|-------|-------|------|-------|
 |  L1   |  10s  |  on   |  60s  |  on  |   on  |
 |  L2   |  10s  |  on   |  60s  | off  |   on  |
 |  L3   |  20s  |  on   |  120s | off  |   on  |
