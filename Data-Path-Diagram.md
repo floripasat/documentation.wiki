@@ -2,7 +2,20 @@
 
 The image above shows the CubeSat data path. In the following text, each channel/bus will be explained in detail.
 
-### BUS 0 - Main I²C bus of the satellite.
+Table of Contents:
+* [BUS 0 - Main I²C Bus of the Satellite](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
+* [BUS 1 - OBDH and Solar Panels (SPI)](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-1---obdh-and-solar-panels-spi)
+* [BUS 2 - OBDH and Microcontroller 1 on the Antenna Module](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-2---obdh-and-microcontroller-1-on-the-antenna-module)
+* [BUS 3 - OBDH Microcontroller and TT&C Microcontroller](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
+* [BUS 4 - OBDH and Main Radio Bus](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
+* [BUS 5 - Beacon Microcontroller and Microcontroller 2 on the Antenna Module](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-5---beacon-microcontroller-and-microcontroller-2-on-the-antenna-module)
+* [BUS 6 - EPS Microcontroller and Beacon Microcontroller communication](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-6---eps-microcontroller-and-beacon-microcontroller-communication)
+* [BUS 7 - Radio Signals to the Antennas](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-7----radio-signals-to-the-antennas)
+* [BUS 8 - OBDH and Solar Panels (Analog Channel)](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-8---obdh-and-solar-panels-analog-channel)
+* [Debug Buses - External Interface Busses](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#debug-buses---external-interface-busses)
+
+---
+### BUS 0 - Main I²C Bus of the Satellite
 #### Description
 The main purpose of this bus is to exchange data between the OBDH, EPS and the payloads.
 
@@ -34,8 +47,10 @@ The OBDH will send the Start Condition every **second**, the EPS will return **6
 * 7 RTDs measurements via ADS1248 - 21 bytes
 * EPS status - 1 byte
 
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
 
-### BUS 1 - OBDH and solar panels (SPI)
+### BUS 1 - OBDH and Solar Panels (SPI)
 #### Description
 The main purpose of this bus is to exchange data between the OBDH and the three solar panels: -X, -Y, -Z. The OBDH will read from the temperature sensors.
 
@@ -45,8 +60,11 @@ It will use **SPI**, at **8 Mbps** to read from the temperature sensor in the so
 #### Commentary
 These data will be used to map  the solar panels temperature.
 
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
 
-### BUS 2 - OBDH and Microcontroller 1 on the Antenna Module.
+
+### BUS 2 - OBDH and Microcontroller 1 on the Antenna Module
 #### Description
 In this bus the OBDH will send the commands to the microcontroller 1, to deploy the main radio antennas, read the deploy status and other sensors located at the antenna module. The antenna microcontroller 1 controls the deploy circuit of the two antennas of the main radio.
 
@@ -56,8 +74,11 @@ It will be used **I²C**, at **100 kbps**. The **OBDH** will be the **Master** a
 #### Commentary
 The communication process is To Do.
 
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
 
-### BUS 3 - OBDH microcontroller and TT&C microcontroller 
+
+### BUS 3 - OBDH Microcontroller and TT&C Microcontroller 
 #### Description
 This SPI bus has three main purposes:
 * When a shutdown command is received, the OBDH must warn the TT&C to do the same, both have to sleep for 24 hours.
@@ -82,12 +103,15 @@ If It is a data transfer the OBDH will send the following data:
 |  System Time  |        4       |           Time since boot          |
 | Reset Counter |        2       | Number of OBDH resets since launch |
 
-In a shutdown request the TT&C uC must return an acknowledge for the OBDH.
+In a shutdown request the TT&C microcontroller must return an acknowledge for the OBDH.
 
 In a RF channel request the OBDH asks the TT&C if the main radio can do a transmission. The TT&C must respond with Free or Busy. Every new transmission on the Transceiver the OBDH must do a RF channel request.
 
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
 
-### BUS 4 - OBDH and main radio bus
+
+### BUS 4 - OBDH and Main Radio Bus
 #### Description
 In this bus the OBDH will send and receive data to the main radio at the TT&C board.
 
@@ -106,23 +130,30 @@ After its done will:
 
 Telecommands are asynchronous, thus the GPIO will not have a deterministic frequency of transactions only the SPI bus, as stated above.
 
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
 
-### BUS 5 - Beacon uC and Microcontroller 2 on the Antenna Module.
+
+### BUS 5 - Beacon Microcontroller and Microcontroller 2 on the Antenna Module
 #### Description
-In these bus the Beacon uC will send the commands to the microcontroller 2, to deploy the beacon antennas, read the deploy status and other sensors located at the antenna module. This microcontroller controls the deploy circuit of the two antennas of the beacon radio.
+In these bus the Beacon microcontroller will send the commands to the microcontroller 2, to deploy the beacon antennas, read the deploy status and other sensors located at the antenna module. This microcontroller controls the deploy circuit of the two antennas of the beacon radio.
 
 #### Communication Protocol
-It will be used **I²C**, at **100 kbps**. The **Beacon** uC will be the **Master** and the microcontroller 2 the slave. The Beacon uC will start the communication once on the first boot (deploy), an then after each reset to read the deploy status. It will not have a deterministic frequency of transactions.
+It will be used **I²C**, at **100 kbps**. The **Beacon** microcontroller will be the **Master** and the microcontroller 2 the slave. The Beacon microcontroller will start the communication once on the first boot (deploy), an then after each reset to read the deploy status. It will not have a deterministic frequency of transactions.
 
 #### Commentary
-The communication process is To Do. 
+The communication process is To Do.
 
-### BUS 6 - EPS uC and Beacon uC communication
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
+
+
+### BUS 6 - EPS Microcontroller and Beacon Microcontroller Communication
 #### Description
 This bus has a **redundancy** purpose. It will send EPS data (Batteries voltages) to the Beacon microcontroller.
 
 #### Communication Protocol
-It will be used **UART (9600 bps)** , where the **EPS will interrupt** the Beacon uC **every 10 seconds**.
+It will be used **UART (9600 bps)** , where the **EPS will interrupt** the Beacon microcontroller **every 10 seconds**.
 
 #### Commentary
 The EPS will send 31 bytes in this order:
@@ -136,7 +167,11 @@ The EPS will send 31 bytes in this order:
 |  Vsolarpanel |        6       |    Solar Panels Voltages    |
 | Energy level |        1       | Overall Status of Satellite |
 
-### BUS 7  - Radio signals to the antennas
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
+
+
+### BUS 7  - Radio Signals to the Antennas
 #### Description
 Analog cables to send the signal to the antennas, to spread it.
 
@@ -146,7 +181,11 @@ There are three SMA connector present in the TT&C board, two of them for UHF ope
 #### Commentary
 The main radio will use 2 antennas and and the beacon other 2. The antenna module contains two UHF monopoles and two VHF monopoles.
 
-### BUS 8 - OBDH and solar panels (Analog channel)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
+
+
+### BUS 8 - OBDH and Solar Panels (Analog Channel)
 #### Description
 The main purpose of this bus is to exchange data between the OBDH and the three solar panels: -X, -Y, -Z. The OBDH will read analog data from the photodiodes.
 
@@ -156,7 +195,11 @@ The photodiodes will only use 2 wires to circulate its current. The full descrip
 #### Commentary
 These data will be used to map the light distribution on solar panels.
 
-### Debug Buses - External interface Busses
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
+
+
+### Debug Buses - External Interface Busses
 #### Description
 Debug the satellite and update the firmware.
 
@@ -165,3 +208,6 @@ Four Wires for the Spy Bi-Wire (JTAG), 2 wires for debug for all the three modul
 
 #### Commentary
 The 2 wires for debug will use the UART(@ 9600 bps). The spy bi-wire is defined [here](http://processors.wiki.ti.com/index.php/JTAG_(MSP430)).
+
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+---
