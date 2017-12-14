@@ -25,4 +25,3 @@ Enable the power of the Amplifier of the beacon.
 
 ### Enable Power Amplifier regulator of Transceiver (EN_R_PA_Transc)
 Enable the power of the Amplifier of the Transceiver.
-
