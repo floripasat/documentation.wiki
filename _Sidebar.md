@@ -1,4 +1,6 @@
-#### [Home](https://github.com/floripasat/documentation/wiki)
+## General
+* [Home](https://github.com/floripasat/documentation/wiki)
+* [The Cubesat Standard](https://github.com/floripasat/documentation/wiki/Cubesat-Standard)
 
 ## Mission
 * [Mission Description](https://github.com/floripasat/documentation/wiki/Mission-Description)
