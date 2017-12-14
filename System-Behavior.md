@@ -5,7 +5,7 @@ The image below shows the FloripaSat space system behavior.
 The space system will have the following modes:
 * [Boot](https://github.com/floripasat/documentation/wiki/System-Behavior#boot)
 * [Shutdown](https://github.com/floripasat/documentation/wiki/System-Behavior#shutdown-mode)
-* [Antenna deployment](https://github.com/floripasat/documentation/wiki/System-Behavior#antenna-deplyment-mode)
+* [Antenna deployment](https://github.com/floripasat/documentation/wiki/System-Behavior#antenna-deployment-mode)
 * [Normal Operation](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode)
 
 ###### Boot
