@@ -48,7 +48,7 @@ The OBDH will send the Start Condition every **second**, the EPS will return **6
 * 7 RTDs measurements via ADS1248 - 21 bytes
 * EPS status - 1 byte
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -62,7 +62,7 @@ It will use **SPI**, at **8 Mbps** to read from the temperature sensor in the so
 #### Commentary
 These data will be used to map  the solar panels temperature.
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -77,7 +77,7 @@ It will be used **I²C**, at **100 kbps**. The **OBDH** will be the **Master** a
 #### Commentary
 The communication process is To Do.
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -111,7 +111,7 @@ In a shutdown request the TT&C microcontroller must return an acknowledge for th
 
 In a RF channel request the OBDH asks the TT&C if the main radio can do a transmission. The TT&C must respond with Free or Busy. Every new transmission on the Transceiver the OBDH must do a RF channel request.
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -135,7 +135,7 @@ After its done will:
 
 Telecommands are asynchronous, thus the GPIO will not have a deterministic frequency of transactions only the SPI bus, as stated above.
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -150,7 +150,7 @@ It will be used **I²C**, at **100 kbps**. The **Beacon** microcontroller will b
 #### Commentary
 The communication process is To Do.
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -174,7 +174,7 @@ The EPS will send 31 bytes in this order:
 |  Vsolarpanel |        6       |    Solar Panels Voltages    |
 | Energy level |        1       | Overall Status of Satellite |
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -189,7 +189,7 @@ There are three SMA connector present in the TT&C board, two of them for UHF ope
 #### Commentary
 The main radio will use 2 antennas and and the beacon other 2. The antenna module contains two UHF monopoles and two VHF monopoles.
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -204,7 +204,7 @@ The photodiodes will only use 2 wires to circulate its current. The full descrip
 #### Commentary
 These data will be used to map the light distribution on solar panels.
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
 
@@ -219,6 +219,6 @@ Four Wires for the Spy Bi-Wire (JTAG), 2 wires for debug for all the three modul
 #### Commentary
 The 2 wires for debug will use the UART(@ 9600 bps). The spy bi-wire is defined [here](http://processors.wiki.ti.com/index.php/JTAG_(MSP430)).
 
-[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#)
+[Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
 
 ---
