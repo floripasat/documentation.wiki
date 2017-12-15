@@ -8,7 +8,8 @@ To explain the telecommands a pattern will be adopted:
 * receive: the answer of the satellite
 
 The FloripaSat will use the NGHam protocol thus leaving the telecommand with the following format, in order:
-	6 Bytes - ID
+
+    6 Bytes - ID
     2 Bytes - Action
     8 Bytes - Arguments
     12 Bytes - Reserved    
