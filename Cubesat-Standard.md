@@ -16,4 +16,4 @@ As stated above, the cubesat is a cube with 10x10x10 cm cube with a mass of up t
 
 The cubesat coordinate system is located in the geometric center of the cubesat. No external components other than the rail shall touch the inside of the P-POD. The cubesat deployement switch (kill switch) is located at the -Z face.
 
-#### More information about the P-POD and the cubesat mechanical specifications is located [here](https://github.com/floripasat/documentation/blob/master/docs/cubesat-design-specification.pdf)
+### More information about the P-POD and the cubesat mechanical specifications is located [here](https://github.com/floripasat/documentation/blob/master/docs/cubesat-design-specification.pdf)
