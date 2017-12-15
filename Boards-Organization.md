@@ -2,7 +2,7 @@ The figure below shows a schematic of how the boards are going to be stacked. **
 
 ![Boards Organization Schematic](https://github.com/floripasat/documentation/blob/master/images/Boards-Organization-Schematic.png "Boards Organization Schematic")
 
-The images below show the 3D view of the satellite with the boards.
+**The images below show the 3D view of the satellite with the boards.**
 
 ![Boards Organization 3D](https://github.com/floripasat/documentation/blob/master/images/Boards-3D-1.png "3D View")
 
