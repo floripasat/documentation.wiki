@@ -46,9 +46,9 @@ The last 4 bytes specify the offset. How many packets he will actually start rea
 
 4B - Offset
 
-<u>Example:</u>
+<u>Examples:</u>
 
- a) Read Systick and Battery Monitor in the last read packet, requested from FloripaSat's ground station:
+**a)** Read Systick and Battery Monitor in the last read packet, requested from FloripaSat's ground station:
 
 "PY0EFS" | "dw" | 0x0104 0x00 0x01 0x0000 0x0000 | 0x0000 0x0000 0x0000
 
@@ -60,7 +60,7 @@ The last 4 bytes specify the offset. How many packets he will actually start rea
 
 0x00000000 - 0 packets ago
 
-b) Read 5 packets of all data, starting on the 10º oldest packet, requested from FloripaSat's ground station:
+**b)** Read 5 packets of all data, starting on the 10º oldest packet, requested from FloripaSat's ground station:
 
 "PY0EFS" | "dw" | 0xFFFF 0x04 0x00 0x0000 0x000A | 0x0000 0x0000 0x0000
 
