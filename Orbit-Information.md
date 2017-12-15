@@ -2,13 +2,13 @@
 
 The first Floripasat-I mission orbits around 650 km from earth, sun-synchronous (98.5 °), with period of revolution being 5854 seconds and LTAN( Local Time Ascendig Node) 10:30. The satellite is going to pass over Brazil almost four times a day, completing about 15 revolutions around the Earth every day.
 
-[Floripasat-i orbit around the Brazil](https://github.com/floripasat/documentation/blob/master/images/Floripasat-Orbit-Behavior.png)
+![Floripasat-i orbit around the Brazil](https://github.com/floripasat/documentation/blob/master/images/Floripasat-Orbit-Behavior.png)
 
 The revolution of the satellite over the earth, allows the Floripasat-I to recharge their batteries during 70% of the flight time, this condition is allowed because the cube will orbit the earth on day times, where there is sun light available.
 
 FloripaSat-I's revolutions over Brazil takes approximately 12 minutes, giving an estimative of 48 minutes for comunication with the groundstation.  Two of the four times, the satellite comunicates with the groundstation on day light time. The figure below gives an idea about trajectory of FloripaSat.
 
-[Floripasat-I orbit around the Globe](https://github.com/floripasat/documentation/blob/master/images/Floripasat-Orbit-Behavio-Globe.png)
+![Floripasat-I orbit around the Globe](https://github.com/floripasat/documentation/blob/master/images/Floripasat-Orbit-Behavio-Globe.png)
 
 Our objective is to make the radio communication protocol open for users located in any place around the world, increasing the chance of the user receive the signal package wherever he is and be able to capture the signal without errors.
 
