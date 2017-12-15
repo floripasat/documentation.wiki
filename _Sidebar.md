@@ -17,7 +17,7 @@
 * [Power Buses Diagram](https://github.com/floripasat/documentation/wiki/Power-Buses-Diagram)
 * [System Behaviour](https://github.com/floripasat/documentation/wiki/System-Behavior)
 * [Boards Organization](https://github.com/floripasat/documentation/wiki/Boards-Organization)
-* [PC104 Pin Distribution](https://github.com/floripasat/documentation/wiki/https://github.com/floripasat/documentation/wiki/PC104-Pin-Distribution)
+* [PC104 Pin Distribution](https://github.com/floripasat/documentation/wiki/PC104-Pin-Distribution)
 * [Power Budget](https://github.com/floripasat/documentation/wiki)
 * [Link Budget](https://github.com/floripasat/documentation/wiki)
 * [Telecommands](https://github.com/floripasat/documentation/wiki)
