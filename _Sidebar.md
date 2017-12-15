@@ -20,4 +20,4 @@
 * [PC104 Pin Distribution](https://github.com/floripasat/documentation/wiki/PC104-Pin-Distribution)
 * [Power Budget](https://github.com/floripasat/documentation/wiki/Power-Budget)
 * [Link Budget](https://github.com/floripasat/documentation/wiki)
-* [Telecommands](https://github.com/floripasat/documentation/wiki)
+* [Telecommands](https://github.com/floripasat/documentation/wiki/Telecommands)
