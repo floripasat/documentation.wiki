@@ -46,7 +46,7 @@ The last 4 bytes specify the offset. How many packets he will actually start rea
 
 4B - Offset
 
-<u>Examples:</u>
+<u>Examples</u>:
 
 **a)** Read Systick and Battery Monitor in the last read packet, requested from FloripaSat's ground station:
 
@@ -82,7 +82,7 @@ This simply will return the id of the groundstation and a FloripaSat message:
 * Action     : "pg"
 * Arguments  :  null
 
-<u>Example:</u> Sending a ping from FloripaSat's ground station:
+<u>Example</u>: Sending a ping from FloripaSat's ground station:
 
 * send : "PY0EFS" | "pg" | 0x0000 0x0000 | 0x0000 0x0000 0x0000
 * receive : "Hello from FloripaSat, telecommand received from " | "PY0EFS" 
@@ -96,7 +96,7 @@ This will stop any communication of the satellite for 24 hours. It should return
 * Action      : "sd"
 * arguments   : null
 
-<u>Example:</u> Sending a shutdown request from FloripaSat's groundstation at 07:20 pm 20/04/2017.
+<u>Example</u>: Sending a shutdown request from FloripaSat's groundstation at 07:20 pm 20/04/2017.
 
 * send : "PY0EFS" | "sd" | 0x0000 0x0000 | 0x0000 0x0000 0x0000
 
