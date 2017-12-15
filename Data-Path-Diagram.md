@@ -220,5 +220,3 @@ Four Wires for the Spy Bi-Wire (JTAG), 2 wires for debug for all the three modul
 The 2 wires for debug will use the UART(@ 9600 bps). The spy bi-wire is defined [here](http://processors.wiki.ti.com/index.php/JTAG_(MSP430)).
 
 [Back To Top](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#table-of-contents)
-
----
