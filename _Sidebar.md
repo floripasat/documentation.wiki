@@ -16,7 +16,7 @@
 * [Control Signals Diagram](https://github.com/floripasat/documentation/wiki/Control-Signals-Diagram)
 * [Power Buses Diagram](https://github.com/floripasat/documentation/wiki/Power-Buses-Diagram)
 * [System Behaviour](https://github.com/floripasat/documentation/wiki/System-Behavior)
-* [Boards Organization](https://github.com/floripasat/documentation/wiki)
+* [Boards Organization](https://github.com/floripasat/documentation/wiki/Boards-Organization)
 * [PC104 Pin Distribution](https://github.com/floripasat/documentation/wiki)
 * [Power Budget](https://github.com/floripasat/documentation/wiki)
 * [Link Budget](https://github.com/floripasat/documentation/wiki)
