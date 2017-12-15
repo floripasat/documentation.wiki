@@ -5,7 +5,7 @@
 
 ## Mission
 * [Mission Description](https://github.com/floripasat/documentation/wiki/Mission-Description)
-* [Orbit Information](https://github.com/floripasat/documentation/wiki/Mission-Description)
+* [Orbit Information](https://github.com/floripasat/documentation/wiki/Orbit-Information)
 
 ## Transmission Data Information
 * [Transmission Data Decoding](https://github.com/floripasat/documentation/wiki/Transmission-Data-Decoding)
