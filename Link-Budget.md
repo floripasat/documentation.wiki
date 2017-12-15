@@ -10,10 +10,12 @@ For the FloripaSat project, we have to consider the uplink and downlink budget. 
 
 The most important parameter is the link margin on Eb/No and S/N methods. They show if the link closes or it does not. The equation below shows the link margin equation:
 
-<b>Link Margin < 0 , “No link”
-0 < Link Margin < 6, “Marginal link”
-Link Margin > 6, “link closes”
-</b>
+**Link Margin < 0 , “No link”**
+
+**0 < Link Margin < 6, “Marginal link”**
+
+**Link Margin > 6, “link closes”**
+
 
 For example, the F.E.C encoder/decoder is the most import parameter to cause a “link closes”. The **F.EC. increases the S/N method and decreases the Eb/No**. The bit rate parameter is a highly influential parameter, **where's the higher the bitrate, lower is the S/N method**. For a good link-budget compromise,  a **biterate of 2400** is highly appropriate.
 
