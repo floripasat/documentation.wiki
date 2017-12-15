@@ -24,7 +24,7 @@ The FloripaSat will use the NGHam protocol thus leaving the telecommand with the
 
 ---
 
-1. Telemetry downlink:
+**1. Telemetry downlink:**
 
 This telecommands allow to downlink any information of the satellite. A single information distributed in time or the whole packets distributed in time (limited by the down link bandwidth).
 The memory organization and how the packets are stored in the sd card are described at section  Obdh /section.
@@ -73,7 +73,7 @@ b) Read 5 packets of all data, starting on the 10º oldest packet, requested fro
 
 ---
 
-2. Ping: 
+**2. Ping:**
 
 This simply will return the id of the groundstation and a FloripaSat message:
 
@@ -87,7 +87,7 @@ This simply will return the id of the groundstation and a FloripaSat message:
 * receive : "Hello from FloripaSat, telecommand received from " | "PY0EFS" 
 
 ---
-3. Shutdown:
+**3. Shutdown:**
 
 This will stop any communication of the satellite for 24 hours. It should return the id of the ground station and when he will wake up.
 
@@ -96,5 +96,7 @@ This will stop any communication of the satellite for 24 hours. It should return
 * arguments   : null
 
 <u>Example:</u> Sending a shutdown request from FloripaSat's groundstation at 07:20 pm 20/04/2017.
-	- send : "PY0EFS" | "sd" | 0x0000 0x0000 | 0x0000 0x0000 0x0000
-	- receive : "Shutdown received from " | "PY0EFS" | "." | "Wake up time: " | "07:20pm 20/04/2017".
+
+* send : "PY0EFS" | "sd" | 0x0000 0x0000 | 0x0000 0x0000 0x0000
+
+* receive : "Shutdown received from " | "PY0EFS" | "." | "Wake up time: " | "07:20pm 20/04/2017".
