@@ -7,7 +7,7 @@ To explain the telecommands a pattern will be adopted:
 * send   : what the ground station sends (starting from left to right)
 * receive: the answer of the satellite
 
-### The FloripaSat will use the NGHam protocol thus leaving the telecommand with the following format, in order:
+The FloripaSat will use the NGHam protocol thus leaving the telecommand with the following format, in order:
 	6 Bytes - ID
     2 Bytes - Action
     8 Bytes - Arguments
@@ -38,46 +38,55 @@ The last 4 bytes specify the offset. How many packets he will actually start rea
 *	Arguments :
 
 2B - flags
+
 1B - packets count
+
 1B - reference
+
 4B - Offset
 
 <u>Example:</u>
- a) Read Systick and Battery Monitor in the last read packet, requested from FloripaSat's ground station
+
+ a) Read Systick and Battery Monitor in the last read packet, requested from FloripaSat's ground station:
 
 "PY0EFS" | "dw" | 0x0104 0x00 0x01 0x0000 0x0000 | 0x0000 0x0000 0x0000
 
 0x0104     - Systick and battery monitor flags
+
 0x00       - Request 1 data packet
+
 0x01       - Starting on the newer packets (last write on non-volatile)
+
 0x00000000 - 0 packets ago
 
 b) Read 5 packets of all data, starting on the 10º oldest packet, requested from FloripaSat's ground station:
+
 "PY0EFS" | "dw" | 0xFFFF 0x04 0x00 0x0000 0x000A | 0x0000 0x0000 0x0000
 
 0xFFFF     - All data flags
-0x04       - Request 5 data packets
-0x00       - Starting on the older packets (last write on non-volatile)
-0x0000000A - Offset 10 packets
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/Telecommands#The-FloripaSat-will-use-the-NGHam-protocol-thus-leaving-the-telecommand-with-the-following-format,-in-order:)
+0x04       - Request 5 data packets
+
+0x00       - Starting on the older packets (last write on non-volatile)
+
+0x0000000A - Offset 10 packets
 
 ---
 
 2. Ping: 
 
-This simply will return the id of the groundstation and a FloripaSat message.
+This simply will return the id of the groundstation and a FloripaSat message:
 
 * Id         : "(Ground station ID)"
 * Action     : "pg"
 * Arguments  :  null
 
-<u>Example:</u> Sending a ping from FloripaSat's ground station.
+<u>Example:</u> Sending a ping from FloripaSat's ground station:
 
 * send : "PY0EFS" | "pg" | 0x0000 0x0000 | 0x0000 0x0000 0x0000
 * receive : "Hello from FloripaSat, telecommand received from " | "PY0EFS" 
 
-
+---
 3. Shutdown:
 
 This will stop any communication of the satellite for 24 hours. It should return the id of the ground station and when he will wake up.
