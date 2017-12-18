@@ -7,7 +7,7 @@ The table bellow describes the standard name of the pins we utilize in the conte
 <table>
   <tr>
     <th colspan="4">H1 (Internal)</th>
-    <th colspan="4">H2 External</th>
+    <th colspan="4">H2 (External)</th>
   </tr>
   <tr>
     <th>Pin</td>
@@ -85,7 +85,7 @@ The table bellow describes the standard name of the pins we utilize in the conte
     <td align="center">14</td>
     <td align="center"></td>
     <td align="center">13</td>
-    <td align="center">BUS3_GPIO3</td>
+    <td align="center">BUS3_SS</td>
     <td align="center">14</td>
     <td align="center">BUS3_MISO</td>
   </tr>
@@ -103,7 +103,7 @@ The table bellow describes the standard name of the pins we utilize in the conte
     <td align="center">17</td>
     <td align="center"></td>
     <td align="center">18</td>
-    <td align="center">EN_P0</td>
+    <td align="center">EN_Payload0</td>
     <td align="center">17</td>
     <td align="center"></td>
     <td align="center">18</td>
@@ -113,7 +113,7 @@ The table bellow describes the standard name of the pins we utilize in the conte
     <td align="center">19</td>
     <td align="center"></td>
     <td align="center">20</td>
-    <td align="center">EN_P1</td>
+    <td align="center">EN_Payload1</td>
     <td align="center">19</td>
     <td align="center"></td>
     <td align="center">20</td>
@@ -145,9 +145,9 @@ The table bellow describes the standard name of the pins we utilize in the conte
     <td align="center">26</td>
     <td align="center"></td>
     <td align="center">25</td>
-    <td align="center">R_RUSH</td>
+    <td align="center">R_Payload</td>
     <td align="center">26</td>
-    <td align="center">R_RUSH</td>
+    <td align="center">R_Payload</td>
   </tr>
   <tr>
     <td align="center">27</td>
@@ -191,7 +191,7 @@ The table bellow describes the standard name of the pins we utilize in the conte
   </tr>
   <tr>
     <td align="center">35</td>
-    <td align="center">BUS4_CLK</td>
+    <td align="center">BUS4_SCLK</td>
     <td align="center">36</td>
     <td align="center"></td>
     <td align="center">35</td>
@@ -213,7 +213,7 @@ The table bellow describes the standard name of the pins we utilize in the conte
     <td align="center">39</td>
     <td align="center">BUS4_MOSI</td>
     <td align="center">40</td>
-    <td align="center">BUS4_CS</td>
+    <td align="center">BUS4_SS</td>
     <td align="center">39</td>
     <td align="center"></td>
     <td align="center">40</td>
@@ -241,9 +241,9 @@ The table bellow describes the standard name of the pins we utilize in the conte
   </tr>
   <tr>
     <td align="center">45</td>
-    <td align="center">R_OBDH/SP</td>
+    <td align="center">R_OBDH</td>
     <td align="center">46</td>
-    <td align="center">R_OBDH/SP</td>
+    <td align="center">R_OBDH</td>
     <td align="center">45</td>
     <td align="center">V_Main_Power</td>
     <td align="center">46</td>
@@ -251,9 +251,9 @@ The table bellow describes the standard name of the pins we utilize in the conte
   </tr>
   <tr>
     <td align="center">47</td>
-    <td align="center">R_RUSH</td>
+    <td align="center">R_Payload</td>
     <td align="center">48</td>
-    <td align="center">R_RUSH</td>
+    <td align="center">R_Payload</td>
     <td align="center">47</td>
     <td align="center"></td>
     <td align="center">48</td>
@@ -286,17 +286,23 @@ The table bellow describes the standard name of the pins we utilize in the conte
 * MRadio_RST - Main radio reset
 * EN_R_PA_Beacon - Enable the regulator that supply the Beacon's Power Amplifier
 * EN_R_PA_MRadio - Enable the regulator that supply the Main Radio's Power Amplifier
+* EN_Payload0 - Logical enable of the Payload 0
+* EN_Payload1 - Logical enable of the Payload 1
 * BUS4_MOSI - SPI Master Out Slave In pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
 * BUS4_MISO - SPI Master In Slave Out pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
 * BUS4_CLK - SPI Clock pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
-* BUS4_CS - SPI Chip Select (active low) pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
-* BUS0_SCL - I<sup>2</sup>C Clock pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
+* BUS4_SS - SPI Slave Select (active low) pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
+* BUS0_SCLK - I<sup>2</sup>C Clock pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
 * BUS0_SDA - I<sup>2</sup>C Data pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
 * R_OBDH - OBDH's Power supply pins
 * R_Payload - Payload's power supply pins
 * R_PA_MRadio - Main Radio Power Amplifier's power supply pins
 * R_PA_Beacon - Beacon Radio Power Amplifier's power supply pins
 * BUS6 - UART TX (EPS) / UART RX (Beacon) pin of [BUS6](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-6---eps-microcontroller-and-beacon-microcontroller-communication)
+* BUS3_MOSI - SPI Master Out Slave In pin of [BUS3](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
+* BUS3_MISO - SPI Master In Slave Out pin of [BUS3](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
+* BUS3_SCLK - SPI Clock pin of [BUS3](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
+* BUS3_SS - SPI Slave Select (active low) pin of [BUS3](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
 * R_EPS/Beacon - Power supply pins of EPS module and Beacon's microcontroller
 * R_Antenna - Antenna system's power supply pins
 * V_Main_Power - Main power supply pins (used to supply magnetorquers)
