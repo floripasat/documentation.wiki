@@ -294,15 +294,15 @@ The table bellow describes the standard name of the pins we utilize in the conte
 * BUS4_SS - SPI Slave Select (active low) pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
 * BUS0_SCLK - I<sup>2</sup>C Clock pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
 * BUS0_SDA - I<sup>2</sup>C Data pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
-* R_OBDH - OBDH's Power supply pins
-* R_Payload - Payload's power supply pins
-* R_PA_MRadio - Main Radio Power Amplifier's power supply pins
-* R_PA_Beacon - Beacon Radio Power Amplifier's power supply pins
+* R_OBDH - OBDH's Power supply pins (3,3 V)
+* R_Payload - Payload's power supply pins (3,3 V)
+* R_PA_MRadio - Main Radio Power Amplifier's power supply pins (5 V)
+* R_PA_Beacon - Beacon Radio Power Amplifier's power supply pins (5 V)
 * BUS6 - UART TX (EPS) / UART RX (Beacon) pin of [BUS6](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-6---eps-microcontroller-and-beacon-microcontroller-communication)
 * BUS3_MOSI - SPI Master Out Slave In pin of [BUS3](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
 * BUS3_MISO - SPI Master In Slave Out pin of [BUS3](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
 * BUS3_SCLK - SPI Clock pin of [BUS3](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
 * BUS3_SS - SPI Slave Select (active low) pin of [BUS3](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-3---obdh-microcontroller-and-ttc-microcontroller)
-* R_EPS/Beacon - Power supply pins of EPS module and Beacon's microcontroller
-* R_Antenna - Antenna system's power supply pins
-* V_Main_Power - Main power supply pins (used to supply magnetorquers)
+* R_EPS/Beacon - Power supply pins of EPS module and Beacon's microcontroller (3,3 V)
+* R_Antenna - Antenna system's power supply pins (3,3 V)
+* V_Main_Power - Main power supply pins (used to supply magnetorquers) (Battery voltage - between 5,4 and 8,4 V)
