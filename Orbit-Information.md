@@ -8,7 +8,7 @@ The revolution of the satellite over the earth, allows the Floripasat-I to recha
 
 **FloripaSat-I's revolutions over Brazil takes approximately 12 minutes**, giving an estimative of 48 minutes a day for comunication with the groundstation.  Two of the four times, the satellite comunicates with the groundstation on day light time. The figure below gives an idea about trajectory of FloripaSat.
 
-![FloripaSat-I Orbit Around Earth](https://github.com/floripasat/documentation/blob/master/images/FloripaSat-Orbit-Projecton.png "FloripaSat-I Orbit Around Earth")
+![FloripaSat-I Orbit Around Earth](https://github.com/floripasat/documentation/blob/master/images/FloripaSat-Orbit-Projection.png "FloripaSat-I Orbit Around Earth")
 
 Our objective is to make the radio communication protocol open for users located anywhere around the world, increasing the chance of a user to capture the signal package without errors wherever he/she is.
 
