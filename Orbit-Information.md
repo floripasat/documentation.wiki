@@ -1,6 +1,6 @@
 # Orbit Information
 
-The Floripasat-I mission orbits 650 km away from the Earth, sun-synchronous (98.5°), with period of revolution being 5854 seconds and LTAN (Local Time Ascendig Node) 10:30. **The satellite is going to pass over Brazil almost four times a day**, completing about 15 revolutions around the Earth every day.
+The Floripasat-I mission orbits 650 km away from the Earth, sun-synchronous (98.5°), with revolution period being 5854 seconds and LTAN (Local Time Ascendig Node) 10:30. **The satellite is going to pass over Brazil almost four times a day**, completing about 15 revolutions around the Earth every day.
 
 ![Floripasat-i orbit around the Brazil](https://github.com/floripasat/documentation/blob/master/images/Floripasat-Orbit-Behavior.png)
 
@@ -10,6 +10,6 @@ The revolution of the satellite over the earth, allows the Floripasat-I to recha
 
 ![Floripasat-I orbit around the Globe](https://github.com/floripasat/documentation/blob/master/images/Floripasat-Orbit-Behavio-Globe.png)
 
-Our objective is to make the radio communication protocol open for users located anywhere around the world, increasing the chance of a user to receive the signal package wherever he/she is and be able to capture the signal without errors.
+Our objective is to make the radio communication protocol open for users located anywhere around the world, increasing the chance of a user to capture the signal package without errors wherever he/she is.
 
 
