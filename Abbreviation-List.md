@@ -1,5 +1,3 @@
-# Abbreviation List
-
 * ADC -  Analog to Digital Converter
 * ADCS - Attitude and Determination Control System
 * AIT - Assembling, Integration and Testing
