@@ -10,13 +10,13 @@ The table bellow describes the standard name of the pins we utilize in the conte
     <th colspan="4">H2 External</th>
   </tr>
   <tr>
-    <th>Pin No</td>
+    <th>Pin</td>
     <th>Pin Name</td>
-    <th>Pin No</td>
+    <th>Pin</td>
     <th>Pin Name</td>
-    <th>Pin No</td>
+    <th>Pin</td>
     <th>Pin Name</td>
-    <th>Pin No</td>
+    <th>Pin</td>
     <th>Pin Name</td>
   </tr>
   <tr>
