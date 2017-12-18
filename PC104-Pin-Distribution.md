@@ -290,8 +290,8 @@ The table bellow describes the standard name of the pins we utilize in the conte
 * BUS4_MISO - SPI Master In Slave Out pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
 * BUS4_CLK - SPI Clock pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
 * BUS4_CS - SPI Chip Select (active low) pin of [BUS4](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-4---obdh-and-main-radio-bus)
-* BUS0_SCL - I<sup>2<\sup>C Clock pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
-* BUS0_SDA - I<sup>2<\sup>C Data pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
+* BUS0_SCL - I<sup>2</sup>C Clock pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
+* BUS0_SDA - I<sup>2</sup>C Data pin of [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite)
 * R_OBDH - OBDH's Power supply pins
 * R_Payload - Payload's power supply pins
 * R_PA_MRadio - Main Radio Power Amplifier's power supply pins
