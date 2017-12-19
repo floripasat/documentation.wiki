@@ -52,7 +52,8 @@ The first 2 bytes are the data flags. Each bit correspond to an information of t
     Bit C: payload 1
     Bit D: payload 2
 
-The following byte specify how many seconds of data is desired to be read. This means that the requester can read at a request between 0 and 255 seconds of data. 
+The following byte specify how many seconds of data is desired to be read. This means that the requester can read at a request between 0 and 255 seconds of data. It's important to know that a packet contains the last read data of all sensors and a packet is generated at each second. So, if we want know the data 80 seconds ago we just need to see the 80th packet behind the current one.
+
 The next byte specify the time reference. If it will start to read the packets from the oldest packet or the newest packet. The last 4 bytes specify the offset. This means that it is possible to move forward from the oldest packet until a desired point in the time and read some packets from this point. In the same way, it is possible to move backward from the newest packet. For example: if the requester wants to start to read from the 10th second from the beginning of the satellite operation, he must set the reference byte at the start and put 10 in the offset field.
 
 * Id        : "(Ground station ID)"
