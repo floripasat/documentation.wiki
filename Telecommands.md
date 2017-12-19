@@ -31,10 +31,29 @@ The FloripaSat will use the NGHam protocol thus leaving the telecommand with the
 
 ## 1. Telemetry Downlink
 
-This telecommands allow to downlink any information of the satellite. A single information distributed in time or the whole packets distributed in time (limited by the down link bandwidth). The memory organization and how the packets are stored in the sd card are described at section  Obdh /section.
-Along with the ID and action ascii the GS need to specify which information wants, how many packets wants and a time reference. 
+This telecommands allow to downlink any information of the satellite. A single information distributed in time or the whole packets distributed in time (limited by the downlink bandwidth). The memory organization and how the packets are stored in the sd card are described at section  Obdh /section.
+Along with the ID and action ascii the GS need to specify which information wants, how many packets wants and a time reference (if the desired data is the most recent or the oldest). [This page](https://github.com/floripasat/obdh/wiki/Satellite-Data) presents how to convert the raw data to feasible values.
 
-The first 2 bytes are the data flags. Each bit correspond to a information of the satellite. The sender must mask which he wants. The following byte specify how many packets he wants. 0x00 mean 0 packet and 0xFF mean 255 packets. The next byte specify the reference. If it will start to read the packets from the first read packed or the last read packet. The last 4 bytes specify the offset. How many packets he will actually start reading. If the sender wants to start to read from the 10th packet at the beginning of the memory he must set the reference byte at the start and put 10 in the offset field.
+The first 2 bytes are the data flags. Each bit correspond to an information of the satellite. The sender must mask which he wants.
+
+    Each bit represents the modules whose data are required
+    Bit 0: system status
+    Bit 1: imu
+    Bit 2: msp sensors
+    Bit 3: systick
+    Bit 4: solar panels
+    Bit 5: radio
+    Bit 6: msp430 adc solar panels
+    Bit 7: msp43 adc
+    Bit 8: battery monitor
+    Bit 9: ads1248
+    Bit A: task scheduler
+    Bit B: transceiver
+    Bit C: payload 1
+    Bit D: payload 2
+
+The following byte specify how many seconds of data is desired to be read. This means that the requester can read at a request between 0 and 255 seconds of data. 
+The next byte specify the time reference. If it will start to read the packets from the oldest packet or the newest packet. The last 4 bytes specify the offset. This means that it is possible to move forward from the oldest packet until a desired point in the time and read some packets from this point. In the same way, it is possible to move backward from the newest packet. For example: if the requester wants to start to read from the 10th second from the beginning of the satellite operation, he must set the reference byte at the start and put 10 in the offset field.
 
 * Id        : "(Ground station ID)"
 * Action    : "dw"
