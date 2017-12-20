@@ -31,10 +31,10 @@ The FloripaSat will use the NGHam protocol thus leaving the telecommand with the
 
 ## 1. Telemetry Downlink
 
-This telecommands allow to downlink any information of the satellite. A single information distributed in time or the whole packets distributed in time (limited by the downlink bandwidth). The memory organization and how the packets are stored in the sd card are described at [This page](https://github.com/floripasat/obdh/wiki/Satellite-Data). The same page presents how to convert the raw data to feasible values
+This telecommands allow to downlink any information of the satellite. A single information distributed in time or the whole packets distributed in time (limited by the downlink bandwidth). The memory organization and how the packets are stored in the sd card are described at [this page](https://github.com/floripasat/obdh/wiki/Satellite-Data). The same page presents how to convert the raw data to feasible values.
 Along with the ID and action ASCII the GS need to specify which information wants, how many packets wants and a time reference (if the desired data is the most recent or the oldest). 
 
-The first 2 bytes are the data flags. Each bit correspond to an information of the satellite. The sender must mask which he wants.
+The first 2 bytes are the data flags. Each bit correspond to an information of the satellite. The sender must mask which he wants (e.g. to select all kind of data, every bit must be set).
 
     Each bit represents the modules whose data are required
     Bit 0: system status
