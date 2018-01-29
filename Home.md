@@ -10,12 +10,12 @@ On the next sections, there will be an overview of the project mission, hardware
 
 [General Description](https://github.com/floripasat/documentation/wiki/Satellite-General-Description) For a brief description of our satellite check
 
-[Oficial Website](www.floripasat.space) with news, blog, crew, much more about our group and projects
+[Oficial Website](https://www.floripasat.space) with news, blog, crew, much more about our group and projects
 
 [Software Source Repository](https://github.com/floripasat)
 
-[Software Documentation](www.floripasat.space/docs)
+[Software Documentation](https://www.floripasat.space/docs)
 
-Have anything to say? Contact us at [floripasat@contato.ufsc.br](floripasat@contato.ufsc.br)
+Have anything to say? Contact us at [floripasat@contato.ufsc.br](mailto:floripasat@contato.ufsc.br)
 
 Project Coordinator: Prof. Eduardo Bezerra
