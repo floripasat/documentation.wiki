@@ -44,3 +44,20 @@ power system from the powered functions, this includes while it is integrated in
 14. All microcontrollers of the core modules shall have a **debug bus** with at least a **4.8 kbps data rate ** and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
+### Behavior
+
+15. FloripaSat must transmit relevant data through Beacon. Data is defined in the [TMR 19]() requirement.
+*Team definition*
+
+16. FloripaSat must store data of the mission, in a non-volatile memory, of the last 1 day. **Why ?**
+*Team definition*
+
+17. FloripaSat must be able to downlink a specific type of data. The specificity of the data is defined at [OMR 19].
+*Team definition*
+
+18. FloripaSat must have at least the following telecommands: ping, shutdown and telemetry downlink.
+*Team definition*
+
+19. Deployment of all four antennas will be handled by both, TT&C and OBDH, microcontrollers.
+*To add redundancy in the antenna deployment*
+
