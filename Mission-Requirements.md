@@ -1,7 +1,7 @@
-[MSR 1] The team must specify and buy the modules: Solar panels, Antenna and Structure.
+* The team must specify and buy the modules: Solar panels, Antenna and Structure.
 Mission objective I
 
-[MSR 2] The team must do the integration and test of all subsystems of the FloripaSat.
+## [MSR 2] The team must do the integration and test of all subsystems of the FloripaSat.
 Mission objective I
 
 [MSR 3] The team must develop a ground station.
