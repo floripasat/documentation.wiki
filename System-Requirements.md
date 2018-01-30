@@ -11,7 +11,7 @@
 
 2. In the actuated state, the FloripaSat [Kill Switches](https://github.com/floripasat/eps/wiki/Detailed-Description#separation-switches) shall electrically disconnect the
 power system from the powered functions, this includes while it is integrated in the P-POD.  
-*CDS 3.3.1,  3.3.3, 
+*CDS 3.3.1,  3.3.3*
  
 3. FloripaSat shall include a RBF pin.  
 *CDS 3.3.7*
