@@ -57,13 +57,13 @@ power system from the powered functions, this includes while it is integrated in
 
 ### Behavior
 
-15. FloripaSat must transmit relevant data through Beacon. Data is defined in the [TMR 19]() requirement.
+15. FloripaSat must transmit relevant data through Beacon. Data is defined in the [**TMR 19**]() requirement.
 *Team definition*
 
 16. FloripaSat must store data of the mission, in a non-volatile memory, of the last 1 day. **Why ?**
 *Team definition*
 
-17. FloripaSat must be able to downlink a specific type of data. The specificity of the data is defined at [OMR 19].
+17. FloripaSat must be able to downlink a specific type of data. The specificity of the data is defined at [**OMR 19**]().
 *Team definition*
 
 18. FloripaSat must have at least the following telecommands: ping, shutdown and telemetry downlink.
