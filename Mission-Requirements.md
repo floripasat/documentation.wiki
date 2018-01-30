@@ -11,13 +11,13 @@
 [Mission objective II](https://github.com/floripasat/documentation/wiki/Mission-Description#mission-objective-2)
 
 5. The team must develop and test all the core modules of the cubesat: EPS, OBDH, TT&C and ADCS.  
-[Mission objective III]()
+[Mission objective III](https://github.com/floripasat/documentation/wiki/Mission-Description#mission-objective-3)
 
 6. FloripaSat must be able to transmit data from its payloads.  
-[Mission objective IV]()
+[Mission objective IV](https://github.com/floripasat/documentation/wiki/Mission-Description#mission-objective-4)
 
 7. FloripaSat must be able to transmit relevant data from its core modules.  
-[Mission objective IV]()
+[Mission objective IV](https://github.com/floripasat/documentation/wiki/Mission-Description#mission-objective-4)
 
 8. FloripaSat must comply with P-POD standard launch system.  
 Defined by the Launcher (GAUSS).
