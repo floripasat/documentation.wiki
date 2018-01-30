@@ -1,26 +1,26 @@
 1. The team must specify and buy the modules: Solar panels, Antenna and Structure.  
-Mission objective I
+[Mission objective I]()
 
 2. The team must do the integration and test of all subsystems of the FloripaSat.  
-Mission objective I
+[Mission objective I]()
 
 3. The team must develop a ground station.  
-Mission objective II
+[Mission objective II]()
 
 4. FloripaSat must establish a radio connection with a Ground Station.  
-Mission objective II
+[Mission objective II]()
 
 5. The team must develop and test all the core modules of the cubesat: EPS, OBDH, TT&C and ADCS.  
-Mission objective III
+[Mission objective III]()
 
 6. FloripaSat must be able to transmit data from its payloads.  
-Mission objective IV
+[Mission objective IV]()
 
 7. FloripaSat must be able to transmit relevant data from its core modules.  
-Mission objective IV
+[Mission objective IV]()
 
 8. FloripaSat must comply with P-POD standard launch system.  
 Defined by the Launcher (GAUSS).
 
 9. All parts shall remain attached to the FloripaSat during launch, ejection and operation. No additional space debris will be created.  
-CDS 3.1.2
+[CDS 3.1.2]()
