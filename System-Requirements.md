@@ -9,7 +9,7 @@
 1.  FloripaSat total stored chemical energy will not exceed 100 Watt-Hours.  
 *CDS 3.1.4*
 
-2. In the actuated state, the FloripaSat [Kill Switches](https://github.com/floripasat/eps/wiki/Detailed-Description#separation-switches)shall electrically disconnect the
+2. In the actuated state, the FloripaSat [Kill Switches](https://github.com/floripasat/eps/wiki/Detailed-Description#separation-switches) shall electrically disconnect the
 power system from the powered functions, this includes while it is integrated in the P-POD.  
 *CDS 3.3.1,  3.3.3, 
  
