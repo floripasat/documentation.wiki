@@ -13,7 +13,7 @@
 power system from the powered functions, this includes while it is integrated in the P-POD.  
 *CDS 3.3.1,  3.3.3*
  
-3. FloripaSat shall include a RBF pin.  
+3. FloripaSat shall include a [RBF](https://github.com/floripasat/eps/wiki/Detailed-Description#separation-switches) pin.
 *CDS 3.3.7*
 
 4. All diagnostics and battery charging within the P-POD shall be done while the deployment switch is depressed.  
