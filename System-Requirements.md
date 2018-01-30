@@ -23,23 +23,24 @@ power system from the powered functions, this includes while it is integrated in
 
 ### Connections
 
-8.EPS system shall provide a steady voltage for the other modules of the satellite, **except joinville payload**. The voltage variation must follow [ER 8]() requirement.
-
-9. Main communication channel (OBDH and EPS) must have at least a **60 kbps data rate**  and a maximum error of 1 in 100 transmissions.
+8. EPS system shall provide a steady voltage for the other modules of the satellite, **except joinville payload**. The voltage variation must follow [ER 8]() requirement.  
 *Team definition*
 
-10. Data channel (OBDH uC and TT&C uC) must have at least a **45 kbps data rate**  and a maximum error of 1 in 100 transmissions.
+9. Main communication channel (OBDH and EPS) must have at least a **60 kbps data rate**  and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
-[SSR 11] **Redundancy channel** between TT&C and EPS must have at least a **4.8 kbps data rate** and a maximum error of 1 in 100 transmissions.
+10. Data channel (OBDH uC and TT&C uC) must have at least a **45 kbps data rate**  and a maximum error of 1 in 100 transmissions.  
+*Team definition*
+
+11. **Redundancy channel** between TT&C and EPS must have at least a **4.8 kbps data rate** and a maximum error of 1 in 100 transmissions.  
 *In case OBDH fails*
 
-[SSR 12] Antenna deployment busses must be dedicated.
+12. Antenna deployment busses must be dedicated.  
 *To reduce the possibility of failure *
 
-[SSR 13] Antenna deployment busses must have at least a **90 kbps data rate** and a maximum error of 1 in 100 transmissions.
+13. Antenna deployment busses must have at least a **90 kbps data rate** and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
-[SSR 14] All microcontrollers of the core modules shall have a debug bus with at least a **4.8 kbps data rate ** and a maximum error of 1 in 100 transmissions.
+14. All microcontrollers of the core modules shall have a **debug bus** with at least a **4.8 kbps data rate ** and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
