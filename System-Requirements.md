@@ -1,8 +1,8 @@
 ## Table of Contents
 * [CDS](https://github.com/floripasat/documentation/wiki/System-Requirements#cds)
 * [Connections](https://github.com/floripasat/documentation/wiki/System-Requirements#connections)
-* [Behavior](behavior)
-* [Operation Modes](operation-modes)
+* [Behavior](https://github.com/floripasat/documentation/wiki/System-Requirements#behavior)
+* [Operation Modes](https://github.com/floripasat/documentation/wiki/System-Requirements#operation-modes)
 
 
 ### CDS
