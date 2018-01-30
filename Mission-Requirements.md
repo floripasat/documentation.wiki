@@ -27,6 +27,23 @@ _Defined by the Launcher (GAUSS)_.
 
 10. No pyrotechnics shall be permitted.
 
-11. CubeSat hazardous materials shall conform to AFSPCMAN 91-710, Volume 3.
+11. CubeSat hazardous materials shall conform to AFSPC MAN 91-710, Volume 3.  
+[Link](http://static.e-publishing.af.mil/production/1/afspc/publication/afspcman91-710v3/afspcman90-710v3.pdf)
 
-12. 
+12. FloripaSat must operate at Sun-Synchronous orbit: ( 650 km ).  
+*Compliance by the Launcher (GAUSS) and  CDS 3.2.1.*
+
+13. FloripaSat team must obtain documentation of proper licenses for use of  amateur frequency.   
+*CDS 3.4.1 and 3.4.1.1*
+
+14. FloripaSat will comply with Brazil's radio license agreement and restrictions.  
+*CDS 3.4.2*
+
+15. CubeSats mission design and hardware shall be in accordance with NPR 8715.6 to limit orbital debris.  
+*Compliance with CDS 3.4.3*
+ 
+16. Public commands must be well documented and provided in a public channel for the AMSAT community.  
+*Compliance with AMSAT regards.*
+
+17. FloripaSat must have the capability to receive a transmitter shutdown telecommand.  
+*FCC and IARU regulation*
