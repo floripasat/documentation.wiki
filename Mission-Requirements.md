@@ -20,7 +20,13 @@
 [Mission objective IV](https://github.com/floripasat/documentation/wiki/Mission-Description#mission-objective-4)
 
 8. FloripaSat must comply with P-POD standard launch system.  
-Defined by the Launcher (GAUSS).
+_Defined by the Launcher (GAUSS)_.
 
 9. All parts shall remain attached to the FloripaSat during launch, ejection and operation. No additional space debris will be created.  
-[CDS 3.1.2]()
+*CDS 3.1.2*
+
+10. No pyrotechnics shall be permitted.
+
+11. CubeSat hazardous materials shall conform to AFSPCMAN 91-710, Volume 3.
+
+12. 
