@@ -68,6 +68,6 @@ power system from the powered functions, this includes while it is integrated in
 22. On first boot after launch, FloripaSat must wait 45 +- 1 minutes to deploy its antennas.  
 *Team definition* 
  
-23. During Normal mode FloripaSat must behave according the energy level. The corresponding behavior is defined [here](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode)
+23. During Normal mode FloripaSat must behave according the energy level. The corresponding behavior is defined [here](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode).  
 *Team definition*
 
