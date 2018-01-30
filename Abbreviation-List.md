@@ -1,7 +1,7 @@
 * ADC -  Analog to Digital Converter
 * ADCS - Attitude and Determination Control System
 * AIT - Assembling, Integration and Testing
-* CDS - CubeSat Design Specification - [link](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/56e9b62337013b6c063a655a/1458157095454/cds_rev13_final2.pdf)
+* CDS - CubeSat Design Specification - [Link](https://static1.squarespace.com/static/5418c831e4b0fa4ecac1bacd/t/56e9b62337013b6c063a655a/1458157095454/cds_rev13_final2.pdf)
 * EPS - Electrical Power System
 * GPIO - General Purpose Input Output
 * GS - Ground Station
