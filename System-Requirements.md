@@ -50,7 +50,7 @@ power system from the powered functions, this includes while it is integrated in
 13. Antenna deployment busses must have at least a **90 kbps data rate** and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
-14. All microcontrollers of the core modules shall have a **debug bus** with at least a** 4.8 kbps data rate ** and a maximum error of 1 in 100 transmissions.  
+14. All microcontrollers of the core modules shall have a **debug bus** with at least a **4.8 kbps data rate** and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
 [back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
