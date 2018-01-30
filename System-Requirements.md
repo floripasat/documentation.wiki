@@ -27,7 +27,8 @@ power system from the powered functions, this includes while it is integrated in
 
 7. FloripaSat outside static magnetic field must not be higher than 0.5 Gauss of the natural Earth Magnetic Field  
 *CDS 3.1.10*
-[back to Top]()
+[back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
+
 ### Connections
 
 8. EPS system shall provide a steady voltage for the other modules of the satellite, **except joinville payload**. The voltage variation must follow [ER 8]() requirement.  
@@ -50,6 +51,7 @@ power system from the powered functions, this includes while it is integrated in
 
 14. All microcontrollers of the core modules shall have a **debug bus** with at least a **4.8 kbps data rate ** and a maximum error of 1 in 100 transmissions.  
 *Team definition*
+[back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
 
 ### Behavior
 
@@ -67,6 +69,7 @@ power system from the powered functions, this includes while it is integrated in
 
 19. Deployment of all four antennas will be handled by both, TT&C and OBDH, microcontrollers.
 *To add redundancy in the antenna deployment*
+[back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
 
 ### Operation Modes
 21.  During shutdown mode, FloripaSat must not transmit any RF signal for 24 hours.  
