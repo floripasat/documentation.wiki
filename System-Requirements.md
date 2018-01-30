@@ -22,7 +22,7 @@ power system from the powered functions, this includes while it is integrated in
 5. FloripaSat kill switch toggles from the actuated state and back, the transmission and deployable timers shall reset to t = 0.  
 *CDS 3.3.5*
 
-6. FloripaSat will have one RF inhibit and RF power output of no greater than 1.5W.
+6. FloripaSat will have one RF inhibit and RF power output of no greater than 1.5W.  
 *CDS 3.3.9.1*
 
 7. FloripaSat outside static magnetic field must not be higher than 0.5 Gauss of the natural Earth Magnetic Field  
