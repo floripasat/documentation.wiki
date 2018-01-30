@@ -42,7 +42,7 @@ power system from the powered functions, this includes while it is integrated in
 *Team definition*
 
 11. **Redundancy channel** between TT&C and EPS must have at least a **4.8 kbps data rate** and a maximum error of 1 in 100 transmissions.  
-*In case OBDH fails*
+*In Case OBDH  communication fails, there is an alternative channel between EPS and TT&C.*
 
 12. Antenna deployment busses must be dedicated.  
 *To reduce the possibility of failure*
@@ -57,19 +57,19 @@ power system from the powered functions, this includes while it is integrated in
 
 ### Behavior
 
-15. FloripaSat must transmit relevant data through Beacon. Data is defined in the [**TMR 19**]() requirement.
+15. FloripaSat must transmit relevant data through Beacon. Data is defined in the [**TMR 19**]() requirement.  
 *Team definition*
 
 16. FloripaSat must store data of the mission, in a non-volatile memory, of the last 1 day. **Why ?**  
 *Team definition*
 
-17. FloripaSat must be able to downlink a specific type of data. The specificity of the data is defined at [**OMR 19**]().
+17. FloripaSat must be able to downlink a specific type of data. The specificity of the data is defined at [**OMR 19**]().  
 *Team definition*
 
-18. FloripaSat must have at least the following telecommands: ping, shutdown and telemetry downlink.
+18. FloripaSat must have at least the following telecommands: ping, shutdown and telemetry downlink.  
 *Team definition*
 
-19. Deployment of all four antennas will be handled by both, TT&C and OBDH, microcontrollers.
+19. Deployment of all four antennas will be handled by both, TT&C and OBDH, microcontrollers.  
 *To add redundancy in the antenna deployment*
 
 [back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
@@ -78,10 +78,10 @@ power system from the powered functions, this includes while it is integrated in
 21.  During shutdown mode, FloripaSat must not transmit any RF signal for 24 hours.**WHY?**  
 *Team definition*
 
-22. On first boot after launch, FloripaSat must wait 45 +- 1 minutes to deploy its antennas.  
+22. On first boot after launch, FloripaSat must wait 45 +- 1 minutes to deploy its antennas.    
 *Team definition* 
  
-23. During Normal mode FloripaSat must behave according the energy level. The corresponding behavior is defined [here](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode).  
+23. During Normal mode FloripaSat must behave according the energy level. The corresponding behavior is defined [here](https://github.com/floripasat/documentation/wiki/System-Behavior#normal-operation-mode).   
 *Team definition*
 
 [back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
