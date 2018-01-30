@@ -75,7 +75,7 @@ power system from the powered functions, this includes while it is integrated in
 [back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
 
 ### Operation Modes
-21.  During shutdown mode, FloripaSat must not transmit any RF signal for 24 hours.**WHY?**
+21.  During shutdown mode, FloripaSat must not transmit any RF signal for 24 hours.**WHY?**  
 *Team definition*
 
 22. On first boot after launch, FloripaSat must wait 45 +- 1 minutes to deploy its antennas.  
