@@ -61,3 +61,13 @@ power system from the powered functions, this includes while it is integrated in
 19. Deployment of all four antennas will be handled by both, TT&C and OBDH, microcontrollers.
 *To add redundancy in the antenna deployment*
 
+### Operation Modes
+21.  During shutdown mode, FloripaSat must not transmit any RF signal for 24 hours.  
+*Team definition*
+
+22. On first boot after launch, FloripaSat must wait 45 +- 1 minutes to deploy its antennas.  
+*Team definition* 
+ 
+23. During Normal mode FloripaSat must behave according the energy level. The corresponding behavior is defined [here]()
+*Team definition*
+
