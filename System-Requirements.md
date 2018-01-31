@@ -35,22 +35,22 @@ power system from the powered functions, this includes while it is integrated in
 8. EPS system shall provide a steady voltage for the other modules of the satellite, except joinville payload. The voltage variation must follow [**ER 8**]() requirement.  
 *Team definition*
 
-9. Main communication channel (OBDH and EPS) must have at least a **60 kbps data rate**  and a maximum error of 1 in 100 transmissions.  
+9. Main communication channel (OBDH and EPS) must have at least a 60 kbps data rate  and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
-10. Data channel (OBDH uC and TT&C uC) must have at least a **45 kbps data rate**  and a maximum error of 1 in 100 transmissions.  
+10. Data channel (OBDH uC and TT&C uC) must have at least a 45 kbps data rate  and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
-11. **Redundancy channel** between TT&C and EPS must have at least a **4.8 kbps data rate** and a maximum error of 1 in 100 transmissions.  
+11. Redundancy channel between TT&C and EPS must have at least a 4.8 kbps data rate and a maximum error of 1 in 100 transmissions.  
 *In Case OBDH  communication fails, there is an alternative channel between EPS and TT&C.*
 
-12. Antenna deployment busses must be dedicated.  
+12. Antenna deployment buses must be dedicated.  
 *To reduce the possibility of failure*
 
-13. Antenna deployment busses must have at least a **90 kbps data rate** and a maximum error of 1 in 100 transmissions.  
+13. Antenna deployment buses must have at least a 90 kbps data rate and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
-14. All microcontrollers of the core modules shall have a **debug bus** with at least a **4.8 kbps data rate** and a maximum error of 1 in 100 transmissions.  
+14. All microcontrollers of the core modules shall have a debug bus with at least a 4.8 kbps data rate and a maximum error of 1 in 100 transmissions.  
 *Team definition*
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
@@ -60,7 +60,7 @@ power system from the powered functions, this includes while it is integrated in
 15. FloripaSat must transmit relevant data through Beacon. Data is defined in the [**TMR 19**]() requirement.  
 *Team definition*
 
-16. FloripaSat must store data of the mission, in a non-volatile memory, of the last 1 day. **Why ?**  
+16. FloripaSat must store data of the mission, in a non-volatile memory, of the last 1 day.    
 *Team definition*
 
 17. FloripaSat must be able to downlink a specific type of data. The specificity of the data is defined at [**OMR 19**]().  
@@ -75,7 +75,7 @@ power system from the powered functions, this includes while it is integrated in
 [Back to Top](https://github.com/floripasat/documentation/wiki/System-Requirements#table-of-contents)
 
 ### Operation Modes
-21.  During shutdown mode, FloripaSat must not transmit any RF signal for 24 hours.**WHY?**  
+21.  During shutdown mode, FloripaSat must not transmit any RF signal for 24 hours. 
 *Team definition*
 
 22. On first boot after launch, FloripaSat must wait 45 +- 1 minutes to deploy its antennas.    
