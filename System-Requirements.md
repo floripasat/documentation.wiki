@@ -63,7 +63,7 @@ power system from the powered functions, this includes while it is integrated in
 <a id="16"/> 16. FloripaSat must store data of the mission, in a non-volatile memory, of the last 1 day.    
 *Team definition*
 
-<a id="17"/> 17. FloripaSat must be able to downlink a specific type of data. The specificity of the data is defined at [item 19](https://github.com/floripasat/obdh/wiki/Requirements#OMR-19)  of OBDH Requirements.  
+<a id="17"/> 17. FloripaSat must be able to downlink a specific type of data. The specificity of the data is defined at [item 16](https://github.com/floripasat/obdh/wiki/Requirements#16)  of OBDH Requirements.  
 *Team definition*
 
 <a id="18"/> 18. FloripaSat must have at least the following telecommands: ping, shutdown and telemetry downlink.  
