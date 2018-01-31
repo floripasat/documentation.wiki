@@ -32,7 +32,7 @@ power system from the powered functions, this includes while it is integrated in
 
 ### Connections
 
-<a id="8"/> 8. EPS system shall provide a steady voltage for the other modules of the satellite, except joinville payload. The voltage variation must follow [item 8](https://github.com/floripasat/eps/wiki/Module-Requirements) requirement.  
+<a id="8"/> 8. EPS system shall provide a steady voltage for the other modules of the satellite, except joinville payload. The voltage variation must follow [item 8](https://github.com/floripasat/eps/wiki/Module-Requirements#8) of EPS requirement.  
 *Team definition*
 
 <a id="9"/> 9. Main communication channel (OBDH and EPS) must have at least a 60 kbps data rate  and a maximum error of 1 in 100 transmissions.  
