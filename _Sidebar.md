@@ -23,3 +23,5 @@
 * [Power Budget](https://github.com/floripasat/documentation/wiki/Power-Budget)
 * [Link Budget](https://github.com/floripasat/documentation/wiki)
 * [Telecommands](https://github.com/floripasat/documentation/wiki/Telecommands)
+
+[FAQ](https://github.com/floripasat/documentation/wiki/FAQ)
