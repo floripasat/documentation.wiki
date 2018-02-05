@@ -20,6 +20,7 @@
 * SBW - Spi By Wire
 * SMA - SubMiniature version A
 * RTD - Resistance Temperature Detectors
+* RTOS - Real Time Operating System 
 * SPI - Serial Peripheral Interface 
 * TT&C - Telemetry, Tracking and Command
 * UHF - Ultra High Frequency
