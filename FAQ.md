@@ -13,7 +13,7 @@
 
 **6- What is the benefits of using a nanosatellite instead a bigger sat?**
 
- For being very smaller than conventional satellites, the costs to build and launch, and the development time reduces a lot. Besides that, increases accessibility to space, and keeps frequent launches.
+ For being very smaller than conventional satellites, the costs to build and launch, and the development time reduces a lot. Besides that, using a nanosatellite increases accessibility to space, and keeps frequent launches.
 
 **7- How much costs to build/launch a Cubesat?**
 
