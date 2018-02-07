@@ -4,7 +4,7 @@
 
 **3- How the Cubesat is put in orbit?**
 
- When has a launching of something, the Cubsats "take a ride" on the rocket for being very small. They stays in a small compartment of the rocket inside a box calls [Poly-PicoSatellite Orbital Deployer](https://github.com/floripasat/documentation/wiki/Cubesat-Standard#the-deployer) (P-POD) which is the interface between the CubeSats and the Launch Vehicle. When the rocket reach the orbit, they are thrown into space by the P-POD. Other way to put a Cubsat in orbit, when are sending supplys to the ISS, are received the Cubsats and putted  in orbit through the Space Station.
+ When has a launching of something, the Cubsats "take a ride" on the rocket for being very small. They stays in a small compartment of the rocket inside a box calls [Poly-PicoSatellite Orbital Deployer](https://github.com/floripasat/documentation/wiki/Cubesat-Standard#the-deployer) (P-POD) which is the interface between the CubeSats and the Launch Vehicle. When the rocket reach the orbit, they are thrown into space by the P-POD. Other way to put a Cubsat in orbit, is when are sending supplys to the ISS, the Cubsats are received and putted  in orbit through the Space Station.
 
 
 **4- Which temperatures the sat will be exposed?**
