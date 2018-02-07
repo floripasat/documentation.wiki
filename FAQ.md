@@ -3,6 +3,8 @@
 **2- It is possible to hit another satellite? How much possible?**
 
 **3- How the Cubesat is put in orbit?**
+ When has a launching of something, the Cubsats "take a ride" on the rocket for being very small. They stays in a small compartment of the rocket inside a box calls [Poly-PicoSatellite Orbital Deployer](https://github.com/floripasat/documentation/wiki/Cubesat-Standard#the-deployer) (P-POD) which is the interface between the CubeSats and the Launch Vehicle, and when the rocket reach the orbit, they are thrown into space by the P-POD. Other way to put a Cubsat in orbit, is when are sending supplys to the ISS, they receive the Cubsats and put they in orbit through the Space Station.
+
 
 **4- Which temperatures the sat will be exposed?**
 
