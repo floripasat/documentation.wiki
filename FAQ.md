@@ -1,15 +1,17 @@
-How many time the satellite will work/live? 
+**1- How many time the satellite will work/live? 
 
-It is possible to hit another satellite? How much possible?
+**2- It is possible to hit another satellite? How much possible?
 
-How the Cubesat is put in orbit?
+**3- How the Cubesat is put in orbit?
 
-Which temperatures the sat will be exposed?
+**4- Which temperatures the sat will be exposed?
 
-Who can try to receive the satellite data?
+**5- Who can try to receive the satellite data?
 
-What is the benefits of using a nanosatellite instead a bigger sat?
+**6- What is the benefits of using a nanosatellite instead a bigger sat?
 
-How much costs to build/launch a Cubesat?
+ For being very smaller than conventional satellites, the costs to build and launch, and the development time reduces a lot. Besides that, increases accessibility to space, and keeps frequent launches.
 
-What is Remove Before Fly?
+**7- How much costs to build/launch a Cubesat?**
+
+**8- What is Remove Before Fly?
