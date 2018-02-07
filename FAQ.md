@@ -1,4 +1,4 @@
-**1- How many time the satellite will work/live? **
+**1- How many time the satellite will work/live?**
 
 **2- It is possible to hit another satellite? How much possible?**
 
