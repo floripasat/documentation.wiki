@@ -13,7 +13,7 @@ The outside of the satellite can be exposed to a temperature of -30 °C to 60 °
 
 **5- Who can try to receive the satellite data?**
 
-Anyone, [click here](https://github.com/floripasat/ttc/wiki/Receiving-the-Beacon-Data) to know about how do this.
+Anyone, [click here](https://github.com/floripasat/ttc/wiki/Receiving-the-Beacon-Data) to know about how do it this.
 
 **6- What is the benefits of using a nanosatellite instead a bigger sat?**
 
