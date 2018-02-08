@@ -9,7 +9,7 @@
 
 **4- Which temperatures the sat will be exposed?**
 
-The satellite will be exposet a temperature range of -15°C to 30°C.
+The outside of the satellite can be exposed to a temperature of -30 °C to 60 °C. In the interior, the temperature variation is small, stays around -8°C and -3°C.
 
 **5- Who can try to receive the satellite data?**
 
