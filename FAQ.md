@@ -11,16 +11,20 @@
 
 The outside of the satellite can be exposed to a temperature of -30 °C to 60 °C. In the interior, the temperature variation is small, stays around -8°C and -3°C.
 
+
 **5- Who can try to receive the satellite data?**
 
 Anyone, [click here](https://github.com/floripasat/ttc/wiki/Receiving-the-Beacon-Data) to know about how do it this.
+
 
 **6- What is the benefits of using a nanosatellite instead a bigger sat?**
 
  For being very smaller than conventional satellites, the costs to build and launch, and the development time reduces a lot. Besides that, using a nanosatellite increases accessibility to space, and keeps frequent launches.
 
+
 **7- How much costs to build/launch a Cubesat?**
 
 The cost of building a cubesat can be quite varied, depending of the complexity of structure and the system the price can reach millions of dollars. But a basic cubsat can costs around $50000. To launch a cubesat the costs stays around $100000.
+
 
 **8- What is Remove Before Fly?**
