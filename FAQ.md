@@ -21,6 +21,6 @@ Anyone, [click here](https://github.com/floripasat/ttc/wiki/Receiving-the-Beacon
 
 **7- How much costs to build/launch a Cubesat?**
 
-The cost of building a cubesat can be quite varied, depending of the complexity of structure and the system, the price can reach millions of dollars. But a basic cubsat can costs around $50000. To launch a cubesat the costs stays around $100000.
+The cost of building a cubesat can be quite varied, depending of the complexity of structure and the system the price can reach millions of dollars. But a basic cubsat can costs around $50000. To launch a cubesat the costs stays around $100000.
 
 **8- What is Remove Before Fly?**
