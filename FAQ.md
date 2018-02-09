@@ -28,4 +28,5 @@ The cost of building a cubesat can be quite varied, depending of the complexity 
 
 
 **8- What is Remove Before Fly?**
+
 Is a security pin that cuts off all power in the system before launch, is a key that provides safety to the satellite before the flight.
