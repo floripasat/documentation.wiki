@@ -2,6 +2,8 @@
 
 **2- It is possible to hit another satellite? How much possible?**
 
+It is possible, but very unlikely. Imagine thousands of people walking on different trajectories on Earth, it is very difficult to collide. The same happens with objects in orbit
+
 **3- How the Cubesat is put in orbit?**
 
  When has a launching of something, the Cubsats "take a ride" on the rocket for being very small. They stays in a small compartment of the rocket inside a box calls [Poly-PicoSatellite Orbital Deployer](https://github.com/floripasat/documentation/wiki/Cubesat-Standard#the-deployer) (P-POD) which is the interface between the Cubesats and the Launch Vehicle. When the rocket reach the orbit, they are thrown into space by the P-POD. Other way to put a Cubsat in orbit, is when are sending supplys to the ISS, the Cubsats are received and putted  in orbit through the Space Station.
