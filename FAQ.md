@@ -2,7 +2,7 @@
 
 **2- It is possible to hit another satellite? How much possible?**
 
-It is possible, but very unlikely. Imagine thousands of people walking on different trajectories on Earth, it is very difficult to collide. The same happens with objects in orbit
+It is possible, but very unlikely. Imagine thousands of people walking on different trajectories on Earth, it is very difficult to collide. The same happens with objects in orbit.
 
 **3- How the Cubesat is put in orbit?**
 
