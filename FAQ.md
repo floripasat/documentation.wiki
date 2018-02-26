@@ -31,6 +31,6 @@ Anyone, [click here](https://github.com/floripasat/ttc/wiki/Receiving-the-Beacon
 The cost of building a CubeSat can be quite varied, depending of the complexity of structure and the system the price can reach millions of dollars. But a basic CubeSat can costs around $50.000. To launch a CubeSat the costs stays around $100.000.
 
 
-**8- What is Remove Before Fly?**
+**8- What is Remove Before Flight?**
 
 Is a security pin that cuts off all power in the system before launch, is a key that provides safety to the satellite before the flight.
