@@ -1,6 +1,6 @@
 ## General
 * [Home](https://github.com/floripasat/documentation/wiki)
-* [The Cubesat Standard](https://github.com/floripasat/documentation/wiki/Cubesat-Standard)
+* [The CubeSat Standard](https://github.com/floripasat/documentation/wiki/Cubesat-Standard)
 * [Abbreviation List](https://github.com/floripasat/documentation/wiki/Abbreviation-List)
 * [System Requirements](https://github.com/floripasat/documentation/wiki/System-Requirements)
 
