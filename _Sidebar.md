@@ -9,6 +9,11 @@
 * [Orbit Information](https://github.com/floripasat/documentation/wiki/Orbit-Information)
 * [Mission Requirements](https://github.com/floripasat/documentation/wiki/Mission-Requirements)
 
+## Modules
+* [EPS](https://github.com/floripasat/documentation/wiki/eps)
+* [OBDH](https://github.com/floripasat/documentation/wiki/obdh)
+* [TTC](https://github.com/floripasat/documentation/wiki/ttc)
+
 ## Transmission Data Information
 * [Transmission Data Decoding](https://github.com/floripasat/documentation/wiki/Transmission-Data-Decoding)
 
