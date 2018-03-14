@@ -2,7 +2,7 @@ The FloripaSat-I consists of a 1 U cubesat with seven boards stacked (OBDH, EPS,
 
 The OBDH, EPS, TT&C, battery board and interface board were developed by FloripaSat team at UFSC. The antennas, solar panels and structure modules were acquired from ISIS nanosatellite supplier.
 
-Payloads are modules that are not essential for the normal operation of the satellite. Usually are scientific experiments, cameras and other equipaments that are part of the main objective of the mission.
+Payloads are modules that are not essential for the normal operation of the satellite. Usually they are scientific experiments, cameras and other equipaments that are part of the main objective of the mission.
 
 ### Electrical Power System (EPS)
 The electrical power system main functions are to extract, store and manage electrical energy. It was designed to store the energy coming from solar panels in two lithium-ion batteries, and supply energy to all the modules of the FloripaSat. The batteries are monitored by a chip for charging and discharging them safely, and their temperatures are measured by an RTD and a chip to control a heater that keeps the batteries warmed. The EPS also has current sensors and performs voltage measurements to get information about solar panels performance. All information is managed and registered by a microcontroller. The batteries are allocated on a own board above EPS.
