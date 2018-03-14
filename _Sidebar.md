@@ -13,12 +13,12 @@
 * [Transmission Data Decoding](https://github.com/floripasat/documentation/wiki/Transmission-Data-Decoding)
 
 ## Sattelite
-#### Modules
+### Modules
 * [EPS](https://github.com/floripasat/eps/wiki)
 * [OBDH](https://github.com/floripasat/obdh/wiki)
 * [TTC](https://github.com/floripasat/ttc/wiki)
 
-#### Information
+### Information
 * [General Description](https://github.com/floripasat/documentation/wiki/Satellite-General-Description)
 * [General Characteristics](https://github.com/floripasat/documentation/wiki/General-Characteristics)
 * [Data Path Diagram](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram)
