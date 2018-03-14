@@ -3,8 +3,8 @@
 The main motivation for the FloripaSat project development is primarily to educate students in space technologies and space system engineering. This motivation has several impacts:
 * Complements the knowledge acquired in the classroom
 * Generates technical expertise for those involved
-* Capacitate the students for teamwork and leadership
-* Stimulate the Brazilian Space Program
+* Capacitates the students for teamwork and leadership
+* Stimulates the Brazilian Space Program
 
 ## Mission Objectives
 There are four mission objectives listed below.
