@@ -13,6 +13,6 @@
 |        Payload II (Joinville)  | X                 |    | 125*  | 
 | **TOTAL**   | | | **1068** |
 
-*Uncertain value. Only estimated.
+*Estimated value.
 
 
