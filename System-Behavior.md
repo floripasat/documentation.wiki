@@ -27,7 +27,7 @@ After a valid shutdown request telecommand the system will prepare itself to sto
 
 ### Antenna Deployment Mode
 
-After the setup, OBDH and TT&C will enter in the Antenna deployment mode. At first boot it's expected to both sleep for 45 minutes and then each module deploy all antennas. The following reboots both modules will skip this mode. The EPS will not enter in this mode.
+After the setup, OBDH and TT&C will enter in the Antenna deployment mode. At first boot it's expected to both sleep for 45 minutes and then each module deploy all antennas. In the following reboots, both modules will skip this mode. The EPS will not enter in this mode.
 
 [Back To Top](https://github.com/floripasat/documentation/wiki/System-Behavior#the-space-system-will-have-the-following-modes)
 
