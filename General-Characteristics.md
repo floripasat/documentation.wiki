@@ -6,7 +6,7 @@
 |        TTC Board               |    X              |     | 72 |
 |        Panel Solar             |                   | X   | 273 |
 |        Antenna                 |                   | X   | 89  |
-|        Structure               |                   | X   | 263  |
+|        Structure               |                   | X   | 263  |  % 200 of structure  + 63 of spacer
 |        Batteries Board         | X | | 21  | 
 |        Interface               | X | | 21 |
 |        Payload I (RUSH)        | X                 |    | 67  |
