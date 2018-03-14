@@ -1,4 +1,4 @@
-**1- How much time the satellite will work/live?**
+**1- How much time will the satellite work/live?**
 
 The launch is expected for 2018 and the satellite will be on orbit for about six months.
 
