@@ -9,16 +9,18 @@
 * [Orbit Information](https://github.com/floripasat/documentation/wiki/Orbit-Information)
 * [Mission Requirements](https://github.com/floripasat/documentation/wiki/Mission-Requirements)
 
-## Modules
+## Transmission Data
+* [Transmission Data Decoding](https://github.com/floripasat/documentation/wiki/Transmission-Data-Decoding)
+
+## Sattelite
+#### Modules
 * [EPS](https://github.com/floripasat/eps/wiki)
 * [OBDH](https://github.com/floripasat/obdh/wiki)
 * [TTC](https://github.com/floripasat/ttc/wiki)
 
-## Transmission Data Information
-* [Transmission Data Decoding](https://github.com/floripasat/documentation/wiki/Transmission-Data-Decoding)
-
-## Sattelite Information
+#### Information
 * [General Description](https://github.com/floripasat/documentation/wiki/Satellite-General-Description)
+* [General Characteristics](https://github.com/floripasat/documentation/wiki/General-Characteristics)
 * [Data Path Diagram](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram)
 * [Control Signals Diagram](https://github.com/floripasat/documentation/wiki/Control-Signals-Diagram)
 * [Power Buses Diagram](https://github.com/floripasat/documentation/wiki/Power-Buses-Diagram)
@@ -29,4 +31,4 @@
 * [Link Budget](https://github.com/floripasat/documentation/wiki)
 * [Telecommands](https://github.com/floripasat/documentation/wiki/Telecommands)
 
-[FAQ](https://github.com/floripasat/documentation/wiki/FAQ)
+### [FAQ](https://github.com/floripasat/documentation/wiki/FAQ)
