@@ -4,7 +4,7 @@ The FloripaSat project consists of an initiative of students from the Federal Un
 FloripaSat-I is an 1U cubesat which main goal is to involve the students in a full space mission, developing all the modules of a nanosatellite and its own ground station.
 This project is within the Brazilian Space Program, UNIESPAÇO, promoted by the Brazilian Space Agency (AEB). 
 
-On the next sections, there will be an overview of the project mission, hardware, software and transmission information.mission, space and ground systems.
+On the next sections, there will be an overview of the project mission, hardware, software and transmission information, mission, space and ground systems.
 
 ### Relevant Links
 
