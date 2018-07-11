@@ -38,11 +38,24 @@
 
 <a id="2.1.2"/> 2.1.2 The batteries shall connected to the EPS PCB using a power header( 5X2IPS1-105-01-S-D) with 10 pins (5x2).
 
+
 #### <a id="2.2"/> 2.2 Electrical Characteristics
 
-<a id="2.2.1"/> 2.2.1 TThe Power Header must have a maximum charge current of 2950 mA.
+<a id="2.2.1"/> 2.2.1 The batteries shall a Nominal Voltage of 3.78 V
 
-<a id="2.2.2"/> 2.2.2 The Power Header must have a maximum charge current of 5900 mA.
+<a id="2.2.2"/> 2.2.2 The batteries shall a minimum capacity of 2850 mAh
+
+<a id="2.2.3"/> 2.2.3 TThe Power Header must have a maximum charge current of 2950 mA.
+
+<a id="2.2.4"/> 2.2.4 The Power Header must have a maximum charge current of 5900 mA.
+
+<a id="2.2.5"/> 2.2.5 The batterie board shall connected two batteries in series and should supply up to 22.2 Wh.
+
+<a id="2.2.6"/> 2.2.6 The batteries shall a cut discharge cut-off voltage about 2.75 V.
+
+<a id="2.2.7"/> 2.2.7 The operating temperature range of the batteries should be betwenn 0 and 45 º C.
+
+
 
 
 #### <a id="2.3"/> 2.3 Mechanical Characteristics
@@ -56,3 +69,24 @@
 
 
 
+
+### 3. Solar Panel
+
+#### <a id="3.1"/> 3.1 Interface
+
+<a id="3.3.1"/> 3.3.1 The satellite shall six solar panels.
+
+<a id="3.3.2"/> 3.3.2 The solar panels shall connected two-by-two in parallel.
+
+#### <a id="3.2"/> 3.2 Electrical Characteristics
+
+<a id="3.2.1"/> 3.2.1 The solar panels shall be 30% efficiency, and between 29.8 % and 30.2 %.
+
+<a id="3.2.2"/> 3.2.2 The optimal voltage should be between 4.64 V and 4.84 V.
+
+<a id="3.2.3"/> 3.2.3 The current at optimal voltage should be between 490 mA and 508 mA.
+
+<a id="3.2.4"/> 3.2.4 The maximum power should be between 2270 mW and 2400 mW.
+
+
+#### <a id="3.3"/> 3.3 Mechanical Characteristics
