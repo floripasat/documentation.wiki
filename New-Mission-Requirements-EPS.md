@@ -111,4 +111,4 @@
 
 #### <a id="3.3"/> 3.3 Mechanical Characteristics
 
-<a id="3.3.1"/> The minimum effective cell area shall 60.36 m^2
+<a id="3.3.1"/> The minimum effective cell area shall be 60.36 m^2
