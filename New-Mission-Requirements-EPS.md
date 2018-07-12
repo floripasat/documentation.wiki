@@ -82,18 +82,20 @@
 
 #### <a id="3.1"/> 3.1 Interface
 
-<a id="3.3.1"/> 3.3.1 The satellite shall six solar panels for nano-satellite with integrated coarse sun sensor, magnetorquer and thermistor.
+<a id="3.3.1"/> 3.3.1 The satellite shall six solar panels for nano-satellite with integrated coarse sun sensor, temperature sensor magnetorquer and thermistor.
 
 <a id="3.3.2"/> 3.3.2 The solar panels shall connected two-by-two in parallel.
 
-<a id="3.3.3"/> 3.3.3 Solar Panels should connected to EPS board using Molex Picoblade connectors with 4 pins and conect as below:
+<a id="3.3.3"/> 3.3.3 Solar Panels should connected to EPS board using Molex Picoblade connectors with 4 pins and conect as shown below:
 
--	Pin 1: Panel +
--	Pin 2: Panel +
--	Pin 3: PGND
--	Pin 4: PGND
+-	Pin 1: Panel + (Solar panel positive connection)
+-	Pin 2: Panel + (Solar panel positive connection)
+-	Pin 3: PGND (Power ground)
+-	Pin 4: PGND (Power ground)
 
 <a id="3.3.4"/> 3.3.4 Each solar panel could have two solar cells connected in series.
+
+<a id="3.3.5"/> 3.3.5 Solar Panels shall 
 
 
 #### <a id="3.2"/> 3.2 Electrical Characteristics
@@ -108,7 +110,26 @@
 
 <a id="3.2.5"/> 3.2.5 Solar panels should have the operation temperature between -40 ºC and +85 º C.
 
+<a id="3.2.6"/> 3.2.6 Three of six solar panels should have magnetorquers each one will pull a maximum of 100 mA totalizing 300 mA.
+
 
 #### <a id="3.3"/> 3.3 Mechanical Characteristics
 
-<a id="3.3.1"/> The minimum effective cell area shall be 60.36 m^2
+<a id="3.3.1"/> 3.3.1 The minimum effective cell area shall be 60.36 m^2.
+
+<a id="3.3.2"/> 3.3.2 Solar palens shall be fixed in structure using 4 screws per solar panel.
+
+
+
+### 4. Kill Switches
+
+<a id="4.1"/> 4.1 Should have two kill switches to separate the solar panels and the batteries from de load during preflight and launch.
+
+<a id="4.2"/> 4.2 Kill Switch should connected to EPS board using Molex Picoblade connectors with 6 pins and conect as shown below:
+ 
+- Pin 1: Common_Kill_Switch (Mosfet gate connection)
+- Pin 2: Common_Kill_Switch (Mosfet gate connection)
+- Pin 3: No kill switch (+Vbat connection)
+- Pin 4: No kill switch (+Vbat connection)
+- Pin 5: No kill switch (PGND pull-down connection)
+- Pin 6: No kill switch (PGND pull-down connection)
