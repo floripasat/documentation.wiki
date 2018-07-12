@@ -127,7 +127,9 @@
 
 <a id="4.1"/> 4.1 Should have two kill switches to separate the solar panels and the batteries from de load during preflight and launch.
 
-<a id="4.2"/> 4.2 Kill Switch should connected to EPS board using Molex Picoblade connectors with 6 pins and connected as shown below:
+<a id="4.2"/> 4.2 Each one of kill switch use P-Channel Mosfet in parallel as a redundancy.
+ 
+<a id="4.3"/> 4.3 Kill Switch should connected to EPS board using Molex Picoblade connectors with 6 pins and connected as shown below:
  
 - Pin 1: Common_Kill_Switch (Mosfet gate connection)
 - Pin 2: Common_Kill_Switch (Mosfet gate connection)
