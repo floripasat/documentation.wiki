@@ -8,11 +8,11 @@
 
 ### **Table of Contents**
 
-### [*1. Batteries Charge Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#1-batteries-charge-board)
+### [*1. Batteries Charge Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#1-batteries-charge-board-1)
 
-### [*2. Batteries Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#2-batteries-board)
+### [*2. Batteries Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#2-batteries-board-1)
 
-### [*3. Solar Panel*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#3-solar-panel)
+### [*3. Solar Panel*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#3-solar-panel-1)
 
 ### [*4. Kill Switches*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#4-kill-switches-1)
 
