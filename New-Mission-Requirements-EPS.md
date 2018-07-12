@@ -6,6 +6,8 @@
 *- C: Could Have*
 *- W: Won't have*
 
+**Table of Contents**
+
 ### 1. Batteries Charge Board
 
 #### <a id="1.1"/> 1.1 Interface
@@ -74,19 +76,31 @@
 
 #### <a id="3.1"/> 3.1 Interface
 
-<a id="3.3.1"/> 3.3.1 The satellite shall six solar panels.
+<a id="3.3.1"/> 3.3.1 The satellite shall six solar panels for nano-satellite with integrated coarse sun sensor, magnetorquer and thermistor.
 
 <a id="3.3.2"/> 3.3.2 The solar panels shall connected two-by-two in parallel.
 
+<a id="3.3.3"/> 3.3.3 Solar Panels should connected to EPS board using Molex Picoblade connectors with 4 pins and conect as below:
+
+-	Pin 1: Panel +
+-	Pin 2: Panel +
+-	Pin 3: PGND
+-	Pin 4: PGND
+
+<a id="3.3.4"/> 3.3.4 Each solar panel could have two solar cells connected in series.
+
+
 #### <a id="3.2"/> 3.2 Electrical Characteristics
 
-<a id="3.2.1"/> 3.2.1 The solar panels shall be 30% efficiency, and between 29.8 % and 30.2 %.
+<a id="3.2.1"/> 3.2.1 Solar panels should be at least 29.8% efficient.
 
-<a id="3.2.2"/> 3.2.2 The optimal voltage should be between 4.64 V and 4.84 V.
+<a id="3.2.2"/> 3.2.2 Optimal voltage should be between 4.64 V and 4.84 V.
 
 <a id="3.2.3"/> 3.2.3 The current at optimal voltage should be between 490 mA and 508 mA.
 
-<a id="3.2.4"/> 3.2.4 The maximum power should be between 2270 mW and 2400 mW.
+<a id="3.2.4"/> 3.2.4 Maximum power should be between 2270 mW and 2400 mW.
+
+<a id="3.2.5"/> 3.2.5 Solar panels should have the operation temperature between -40 ºC and +85 º C.
 
 
 #### <a id="3.3"/> 3.3 Mechanical Characteristics
