@@ -8,11 +8,13 @@
 
 ### **Table of Contents**
 
-### [*Batteries Charge Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#1-batteries-charge-board)
+### [*1. Batteries Charge Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#1-batteries-charge-board)
 
-### [*Batteries Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#2-batteries-board)
+### [*2. Batteries Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#2-batteries-board)
 
-### [*Solar Panel*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#3-solar-panel)
+### [*3. Solar Panel*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#3-solar-panel)
+
+### [*4. Kill Switches*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#4-skill-switches)
 
 ### 1. Batteries Charge Board
 
@@ -86,7 +88,7 @@
 
 <a id="3.3.2"/> 3.3.2 The solar panels shall connected two-by-two in parallel.
 
-<a id="3.3.3"/> 3.3.3 Solar Panels should connected to EPS board using Molex Picoblade connectors with 4 pins and conect as shown below:
+<a id="3.3.3"/> 3.3.3 Solar Panels should connected to EPS board using Molex Picoblade connectors with 4 pins and connected as shown below:
 
 -	Pin 1: Panel + (Solar panel positive connection)
 -	Pin 2: Panel + (Solar panel positive connection)
@@ -125,7 +127,7 @@
 
 <a id="4.1"/> 4.1 Should have two kill switches to separate the solar panels and the batteries from de load during preflight and launch.
 
-<a id="4.2"/> 4.2 Kill Switch should connected to EPS board using Molex Picoblade connectors with 6 pins and conect as shown below:
+<a id="4.2"/> 4.2 Kill Switch should connected to EPS board using Molex Picoblade connectors with 6 pins and connected as shown below:
  
 - Pin 1: Common_Kill_Switch (Mosfet gate connection)
 - Pin 2: Common_Kill_Switch (Mosfet gate connection)
