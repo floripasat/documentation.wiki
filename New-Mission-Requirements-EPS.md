@@ -117,9 +117,13 @@
 
 #### <a id="3.3"/> 3.3 Mechanical Characteristics
 
-<a id="3.3.1"/> 3.3.1 The minimum effective cell area shall be 60.36 m^2.
+<a id="3.3.1"/> 3.3.1 The width can't exceed 98 cm even the height 98 cm.
 
-<a id="3.3.2"/> 3.3.2 Solar palens shall be fixed in structure using 4 screws per solar panel.
+<a id="3.3.2"/> 3.3.2 The minimum effective cell area shall be 60.36 m^2.
+
+<a id="3.3.3"/> 3.3.3 Solar palens shall be fixed in structure using 4 screws per solar panel.
+
+
 
 
 
