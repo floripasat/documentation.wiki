@@ -6,7 +6,7 @@
 *- C: Could Have*
 *- W: Won't have*
 
-**Table of Contents**
+### **Table of Contents**
 
 ### [*Batteries Charge Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#1-batteries-charge-board)
 
