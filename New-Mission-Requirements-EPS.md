@@ -8,6 +8,12 @@
 
 **Table of Contents**
 
+### [Batteries Charge Board](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#1-batteries-charge-board)
+
+### [Batteries Board](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#2-batteries-board)
+
+### [Solar Panel](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#3-solar-panel)
+
 ### 1. Batteries Charge Board
 
 #### <a id="1.1"/> 1.1 Interface
