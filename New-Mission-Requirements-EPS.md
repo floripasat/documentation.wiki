@@ -162,7 +162,7 @@
 
 <a id="5.1.7"/> 5.1.7 The regulators should have a operating junction temperature range of -40ºC and +125ºC.
 
-### <a id="5.2"/> 5.2 Payload
+#### <a id="5.2"/> 5.2 Payload
 
 <a id="5.2.1"/> 5.2.1 The output voltage should be 5 V and the current should be 3 A (4 A Peak).
 
@@ -170,7 +170,7 @@
 
 <a id="5.2.3"/> 5.2.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.7).
 
-### <a id="5.3"/> 5.3 OBDH and the main radio
+#### <a id="5.3"/> 5.3 OBDH and the main radio
 
 <a id="5.3.1"/> 5.3.1 The output voltage should be 3.3 V and the current should be 1 A (1.2 A Peak).
 
@@ -178,7 +178,7 @@
 
 <a id="5.3.3"/> 5.3.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.7).
 
-### <a id="5.4"/> 5.4 Power Amplifiers
+#### <a id="5.4"/> 5.4 Power Amplifiers
 
 <a id="5.4.1"/> 5.4.1 The output voltage should be 5 V and the current should be 5 A (6 A Peak).
 
