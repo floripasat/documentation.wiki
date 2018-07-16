@@ -16,7 +16,14 @@
 
 ### [*4. Kill Switches*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#4-kill-switches-1)
 
-### [*5. Hardware*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5-hardware-1)
+### [*5. Voltage Regulators*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5-voltage-regulators)
+
+### [*6. Boost Converters*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#6-boost-convertes)
+
+### [*7. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#7-heater-control-circuits)
+
+
+
 
 
 ### 1. Batteries Charge Board
