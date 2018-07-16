@@ -16,7 +16,7 @@
 
 ### [*4. Kill Switches*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#4-kill-switches-1)
 
-### [*5. Hardware*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5-hardware)
+### [*5. Hardware*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5-hardware-1)
 
 ### 1. Batteries Charge Board
 
