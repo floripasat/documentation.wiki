@@ -84,20 +84,20 @@
 
 #### <a id="3.1"/> 3.1 Interface
 
-<a id="3.3.1"/> 3.3.1 The satellite shall six solar panels for nano-satellite with integrated coarse sun sensor, temperature sensor magnetorquer and thermistor.
+<a id="3.1.1"/> 3.1.1 The satellite shall six solar panels for nano-satellite with integrated coarse sun sensor, temperature sensor magnetorquer and thermistor.
 
-<a id="3.3.2"/> 3.3.2 The solar panels shall connected two-by-two in parallel.
+<a id="3.1.2"/> 3.1.2 The solar panels shall connected two-by-two in parallel.
 
-<a id="3.3.3"/> 3.3.3 Solar Panels should connected to EPS board using Molex Picoblade connectors with 4 pins and connected as shown below:
+<a id="3.1.3"/> 3.1.3 Solar Panels should connected to EPS board using Molex Picoblade connectors with 4 pins and connected as shown below:
 
 -	Pin 1: Panel + (Solar panel positive connection)
 -	Pin 2: Panel + (Solar panel positive connection)
 -	Pin 3: PGND (Power ground)
 -	Pin 4: PGND (Power ground)
 
-<a id="3.3.4"/> 3.3.4 Each solar panel could have two solar cells connected in series.
+<a id="3.1.4"/> 3.1.4 Each solar panel could have two solar cells connected in series.
 
-<a id="3.3.5"/> 3.3.5 Solar Panels shall 
+<a id="3.1.5"/> 3.1.5 Solar Panels shall 
 
 
 #### <a id="3.2"/> 3.2 Electrical Characteristics
@@ -144,9 +144,9 @@
 
 ### 5. Hardware
 
-<a id="5.1"/> 5.1 The EPS board shall 6 integrated DC-DC regulators to supply:
+#### <a id="5.1"/> 5.1 Voltage Regulators:
 
-<a id="5.1.1"/> 5.1.1 Beacon MCU and Antenna deployment system:
+#### <a id="5.1.1"/> 5.1.1 Beacon MCU and Antenna deployment system:
 
 <a id="5.1.1.1"/> 5.1.1.1 The output voltage should be 3.3 V and the current should be 2 A (3 A Peak).
 
@@ -162,7 +162,7 @@
 
 <a id="5.1.1.7"/> 5.1.1.7 The regulators should have a operating junction temperature range of -40ºC and +125 º C.
 
-<a id="5.1.2"/> 5.1.2 Payload
+#### <a id="5.1.2"/> 5.1.2 Payload
 
 <a id="5.1.2.1"/> 5.1.2.1 The output voltage should be 5 V and the current should be 3 A (4 A Peak).
 
@@ -170,7 +170,7 @@
 
 <a id="5.1.2.3"/> 5.1.2.3 Should follow this requirements: [5.1.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.3), [5.1.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.4), [5.1.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.5), [5.1.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.6) and [5.1.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.7).
 
-<a id="5.1.3"/> 5.1.3 OBDH and the main radio
+#### <a id="5.1.3"/> 5.1.3 OBDH and the main radio
 
 <a id="5.1.3.1"/> 5.1.3.1 The output voltage should be 3.3 V and the current should be 1 A (1.2 A Peak).
 
@@ -178,7 +178,7 @@
 
 <a id="5.1.3.3"/> 5.1.3.3 Should follow this requirements: [5.1.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.3), [5.1.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.4), [5.1.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.5), [5.1.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.6) and [5.1.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.7).
 
-<a id="5.1.4"/> 5.1.4 Power Amplifiers
+#### <a id="5.1.4"/> 5.1.4 Power Amplifiers
 
 <a id="5.1.4.1"/> 5.1.4.1 The output voltage should be 5 V and the current should be 5 A (6 A Peak).
 
