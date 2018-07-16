@@ -143,74 +143,73 @@
 - Pin 5: No kill switch (PGND pull-down connection)
 - Pin 6: No kill switch (PGND pull-down connection)
 
-### 5. Hardware
 
-#### <a id="5.1"/> 5.1 Voltage Regulators:
+### <a id="5"/> 5 Voltage Regulators
 
-#### <a id="5.1.1"/> 5.1.1 Beacon MCU and Antenna deployment system:
+#### <a id="5.1"/> 5.1 Beacon MCU and Antenna deployment system:
 
-<a id="5.1.1.1"/> 5.1.1.1 The output voltage should be 3.3 V and the current should be 2 A (3 A Peak).
+<a id="5.1.1"/> 5.1.1 The output voltage should be 3.3 V and the current should be 2 A (3 A Peak).
 
-<a id="5.1.1.2"/> 5.1.1.2 This regulators should be always on.
+<a id="5.1.2"/> 5.1.2 This regulators should be always on.
 
-<a id="5.1.1.3"/> 5.1.1.3 The input voltage shall be between 5.5 V and 36 V.
+<a id="5.1.3"/> 5.1.3 The input voltage shall be between 5.5 V and 36 V.
 
-<a id="5.1.1.4"/> 5.1.1.4 This regulators shall a system Protected by Over Current Limiting, Over Voltage Protection, and Thermal Shutdown.
+<a id="5.1.4"/> 5.1.4 This regulators shall a system Protected by Over Current Limiting, Over Voltage Protection, and Thermal Shutdown.
 
-<a id="5.1.1.5"/> 5.1.1.5 This regulators shall be a high-performance voltage error amplifier.
+<a id="5.1.5"/> 5.1.5 This regulators shall be a high-performance voltage error amplifier.
 
-<a id="5.1.1.6"/> 5.1.1.6 Could have a internal Compensation minimizes external parts count.
+<a id="5.1.6"/> 5.1.6 Could have a internal Compensation minimizes external parts count.
 
-<a id="5.1.1.7"/> 5.1.1.7 The regulators should have a operating junction temperature range of -40ºC and +125ºC.
+<a id="5.1.7"/> 5.1.7 The regulators should have a operating junction temperature range of -40ºC and +125ºC.
 
-#### <a id="5.1.2"/> 5.1.2 Payload
+### <a id="5.2"/> 5.2 Payload
 
-<a id="5.1.2.1"/> 5.1.2.1 The output voltage should be 5 V and the current should be 3 A (4 A Peak).
+<a id="5.2.1"/> 5.2.1 The output voltage should be 5 V and the current should be 3 A (4 A Peak).
 
-<a id="5.1.2.2"/> 5.1.2.2 This regulator should be enabled or disabled by EPS.
+<a id="5.2.2"/> 5.2.2 This regulator should be enabled or disabled by EPS.
 
-<a id="5.1.2.3"/> 5.1.2.3 Should follow this requirements: [5.1.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.3), [5.1.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.4), [5.1.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.5), [5.1.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.6) and [5.1.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.7).
+<a id="5.2.3"/> 5.2.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.7).
 
-#### <a id="5.1.3"/> 5.1.3 OBDH and the main radio
+### <a id="5.3"/> 5.3 OBDH and the main radio
 
-<a id="5.1.3.1"/> 5.1.3.1 The output voltage should be 3.3 V and the current should be 1 A (1.2 A Peak).
+<a id="5.3.1"/> 5.3.1 The output voltage should be 3.3 V and the current should be 1 A (1.2 A Peak).
 
-<a id="5.1.3.2"/> 5.1.3.2 This regulators should be enabled or disabled by EPS.
+<a id="5.3.2"/> 5.3.2 This regulators should be enabled or disabled by EPS.
 
-<a id="5.1.3.3"/> 5.1.3.3 Should follow this requirements: [5.1.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.3), [5.1.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.4), [5.1.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.5), [5.1.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.6) and [5.1.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.7).
+<a id="5.3.3"/> 5.3.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.7).
 
-#### <a id="5.1.4"/> 5.1.4 Power Amplifiers
+### <a id="5.4"/> 5.4 Power Amplifiers
 
-<a id="5.1.4.1"/> 5.1.4.1 The output voltage should be 5 V and the current should be 5 A (6 A Peak).
+<a id="5.4.1"/> 5.4.1 The output voltage should be 5 V and the current should be 5 A (6 A Peak).
 
-<a id="5.1.4.2"/> 5.1.4.2 This regulators should be enabled or disabled by EPS.
+<a id="5.4.2"/> 5.4.2 This regulators should be enabled or disabled by EPS.
 
-<a id="5.1.4.3"/> 5.1.4.3 Should follow this requirements: [5.1.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.3), [5.1.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.4), [5.1.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.5), [5.1.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.6) and [5.1.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.1.7).
+<a id="5.4.3"/> 5.4.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.7).
 
-<a id="5.1.4.4"/> 5.1.4.4  The Beacon MCU should controls its PA regulator enable/disable function and the OBDH MCU should controls the main radio PA regulator enable/disable function.
+<a id="5.4.4"/> 5.4.4  The Beacon MCU should controls its PA regulator enable/disable function and the OBDH MCU should controls the main radio PA regulator enable/disable function.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-#### <a id="5.2"/> 5.2 Boost Converters
+### <a id="6"/> 6 Boost Converters
 
-<a id="5.2.1"/> 5.2.1 The system shall have three units, each one for each couple of solar panels.
+<a id="6.1"/> 6.1 The system shall have three units, each one for each couple of solar panels.
 
-<a id="5.2.2"/> 5.2.2 The output should be the same for all converters.
+<a id="6.2"/> 6.2 The output should be the same for all converters.
 
-<a id="5.2.3"/> 5.2.3 Each boost should have a TrenchFET Power MOSFET, N channel, as the switch and this Mosfet should be controled by a PWM signal generated by the MCU at a frequency of 500 Khz.
+<a id="6.3"/> 6.3 Each boost should have a TrenchFET Power MOSFET, N channel, as the switch and this Mosfet should be controled by a PWM signal generated by the MCU at a frequency of 500 Khz.
 
-<a id="5.2.4"/> 5.2.4 To redundace, the PCB could have a timer to generate a fixed PWM for the MPPT circuit.
-
-
-#### <a id="5.3"/> 5.3 Heater Control Circuits
-
-<a id="5.3.1"/> 5.3.1 Shall have two heater and each should be connected to a battery.
-
-<a id="5.3.2"/> 5.3.2 Should have four resistance temperature detectors (RTDs) with 1000 OH and the temperature range of -60ºC and +200ºC.
-
-<a id="5.3.3"/> 5.3.3 Should have a 24-bit analog-to-digital (ADC) to convert the voltage to digital and sent do MCU via SPI protocol.
-
-<a id="5.3.4"/> 5.3.4 Should have a drivers with a PWM frequency of 50 Khz and controlled by mosfets.
+<a id="6.4"/> 6.4 To redundace, the PCB could have a timer to generate a fixed PWM for the MPPT circuit.
 
 
-#### <a id="5.3"/> 5.3 Heater Control Circuits
+### <a id="7"/> 7 Heater Control Circuits
+
+<a id="7.1"/> 7.1 Shall have two heater and each should be connected to a battery.
+
+<a id="7.2"/> 7.2 Should have four resistance temperature detectors (RTDs) with 1000 OH and the temperature range of -60ºC and +200ºC.
+
+<a id="7.3"/> 7.3 Should have a 24-bit analog-to-digital (ADC) to convert the voltage to digital and sent do MCU via SPI protocol.
+
+<a id="7.4"/> 7.4 Should have a drivers with a PWM frequency of 50 Khz and controlled by mosfets.
+
+
+### <a id="8"/> 8 Heater Control Circuits
