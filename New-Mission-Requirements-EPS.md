@@ -22,6 +22,13 @@
 
 ### [*7. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-heater-control-circuits)
 
+### [*8. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-8-batteries-control-circuit)
+
+### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-9-microcontroller)
+
+### [*10. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-measurement-circuit)
+
+
 
 
 
@@ -232,8 +239,13 @@
 
 <a id="8.2"/> 8.2 Should have protection against: short-circuits, overvoltage and undervoltage.
 
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 
 ### <a id="9"/> 9 Microcontroller
 
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+
 ### <a id="10"/> 10 Measurement Circuit
+
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
