@@ -225,4 +225,15 @@
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### <a id="8"/> 8 Heater Control Circuits
+
+### <a id="8"/> 8 Batteries Control Circuit
+
+<a id="8.1"/> 8.1 The batteries should be controled by a chip that measures many parameters and send them to the EPS-MCU via one-wire protocol.
+
+<a id="8.2"/> 8.2 Should have protection against: short-circuits, overvoltage and undervoltage.
+
+
+
+### <a id="9"/> 9 Microcontroller
+
+### <a id="10"/> 10 Measurement Circuit
