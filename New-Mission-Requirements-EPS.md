@@ -105,7 +105,7 @@
 
 <a id="3.1.2"/> 3.1.2 The solar panels shall connected two-by-two in parallel.
 
-<a id="3.1.3"/> 3.1.3 Solar Panels should connected to EPS board using Molex Picoblade connectors with 4 pins and connected as shown below:
+<a id="3.1.3"/> 3.1.3 Solar Panels should connected to EPS board using 4-pin Molex Picoblade connectors and connected as shown below:
 
 -	Pin 1: Panel + (Solar panel positive connection)
 -	Pin 2: Panel + (Solar panel positive connection)
@@ -148,7 +148,7 @@
 
 <a id="4.2"/> 4.2 Each one of kill switch use P-Channel Mosfet in parallel as a redundancy.
  
-<a id="4.3"/> 4.3 Kill Switch should connected to EPS board using Molex Picoblade connectors with 6 pins and connected as shown below:
+<a id="4.3"/> 4.3 Kill Switch should connected to EPS board using 6-pin Molex Picoblade connectors and connected as shown below:
  
 - Pin 1: Common_Kill_Switch (Mosfet gate connection)
 - Pin 2: Common_Kill_Switch (Mosfet gate connection)
@@ -232,6 +232,11 @@
 
 <a id="7.5"/> 7.5 Should connected to the EPS Board via the 8-pin Header Pico-Blade.
 
+<a id="4.3"/> 4.3 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown below:
+- Pin 1 and Pin 2: VBus Heater 2
+- Pin 3 and Pin 4: Heater 2 Voltage
+- Pin 5 and Pin 6: VBus Heater 1
+- Pin 7 and Pin 8: Heater 1 Voltage
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
@@ -272,7 +277,7 @@
 
 #### <a id="10.1"/> 10.1 Solar Panel Cuurent 
 
-<a id="10.1.1"/> 10.1.1 
+ <a id="10.1.1"/> 10.1.1 
 
 #### <a id="10.2"/> 10.2 Solar Panel Voltage
 
