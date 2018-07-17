@@ -24,9 +24,9 @@
 
 ### [*8. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-8-batteries-control-circuit)
 
-### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-9-microcontroller)
+### [*9. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-9-microcontroller)
 
-### [*10. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-measurement-circuit)
+### [*10. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-measurement-circuit)
 
 
 
