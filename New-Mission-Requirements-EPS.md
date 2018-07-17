@@ -222,13 +222,16 @@
 
 ### <a id="7"/> 7 Heater Control Circuits
 
-<a id="7.1"/> 7.1 Shall have two heater and each should be connected to a battery.
+<a id="7.1"/> 7.1 Should have a drivers with a PWM frequency of 50 Khz and controlled by mosfets.
 
 <a id="7.2"/> 7.2 Should have four resistance temperature detectors (RTDs) with 1000 OH and the temperature range of -60ºC and +200ºC.
 
 <a id="7.3"/> 7.3 Should have a 24-bit analog-to-digital (ADC) to convert the voltage to digital and sent do MCU via SPI protocol.
 
-<a id="7.4"/> 7.4 Should have a drivers with a PWM frequency of 50 Khz and controlled by mosfets.
+<a id="7.4"/> 7.4 Shall have two heater and each should be connected to a battery.
+
+<a id="7.5"/> 7.5 Should connected to the EPS Board via the 8-pin Header Pico-Blade.
+
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
@@ -266,5 +269,17 @@
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 ### <a id="10"/> 10 Measurement Circuit
+
+<a id="10.1"/> 10.1 Solar Panel Cuurent 
+
+<a id="10.1.1"/> 10.1.1 
+
+<a id="10.2"/> 10.2 Solar Panel Voltage
+
+<a id="10.3"/> 10.3 EPS-Beacon Current
+
+<a id="10.4"/> 10.4 Boost Output Voltage
+
+<a id="10.5"/> 10.5 Main Power Bus Voltage 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
