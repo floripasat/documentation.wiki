@@ -272,7 +272,7 @@
 
 #### <a id="10.1"/> 10.1 Solar Panel Cuurent 
 
- 	<a id="10.1.1"/> 10.1.1 
+<a id="10.1.1"/> 10.1.1 
 
 #### <a id="10.2"/> 10.2 Solar Panel Voltage
 
