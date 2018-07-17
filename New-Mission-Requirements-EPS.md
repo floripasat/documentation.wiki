@@ -29,6 +29,10 @@
 ### [*10. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-measurement-circuit)
 
 
+
+
+
+
 ### 1. Batteries Charge Board
 
 #### <a id="1.1"/> 1.1 Interface
@@ -273,9 +277,10 @@
 
 #### <a id="10.1"/> 10.1 Solar Panel Current 
 
- <a id="10.1.1"/> 10.1.1 
+ <a id="10.1.1"/> 10.1.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage, a gain of 25uA/mV with the accuracy  better than  0.25%. 
 
 #### <a id="10.2"/> 10.2 Solar Panel Voltage
+
 
 #### <a id="10.3"/> 10.3 EPS-Beacon Current
 
