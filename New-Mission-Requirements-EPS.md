@@ -270,16 +270,16 @@
 
 ### <a id="10"/> 10 Measurement Circuit
 
-<a id="10.1"/> 10.1 Solar Panel Cuurent 
+#### <a id="10.1"/> 10.1 Solar Panel Cuurent 
 
-<a id="10.1.1"/> 10.1.1 
+ 	<a id="10.1.1"/> 10.1.1 
 
-<a id="10.2"/> 10.2 Solar Panel Voltage
+#### <a id="10.2"/> 10.2 Solar Panel Voltage
 
-<a id="10.3"/> 10.3 EPS-Beacon Current
+#### <a id="10.3"/> 10.3 EPS-Beacon Current
 
-<a id="10.4"/> 10.4 Boost Output Voltage
+#### <a id="10.4"/> 10.4 Boost Output Voltage
 
-<a id="10.5"/> 10.5 Main Power Bus Voltage 
+#### <a id="10.5"/> 10.5 Main Power Bus Voltage 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
