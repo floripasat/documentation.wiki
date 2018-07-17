@@ -244,25 +244,23 @@
 
 ### <a id="9"/> 9 Microcontroller
 
-<a id="9.1"/> 9.1 The follow itens shows the features of the microcontroller:
+<a id="9.1"/> 9.1 The follow itens shows the requirements of the microcontroller:
 * Low Power 16-Bit RISC CPU
-* RAM Memory
-* Flash Memory
+* A SRAM Memory of 64 + 2 KB
+* A Flash Memory of 512 KB
+* Ultra-Low-Power Consumption
+* Low Suplly Voltage Range: 3.6 V to 1.8 V
+* Full-Speed Universal Serial Bus
 * Four 16-bit timers With 3, 5, or 7 Capture/Compare Registers
 * A 12 Bit Analog to Digital Converter (ADC)
 * Two 12 Bit Digital to Analog Converters (DACs)
 * Six Universal Serial communication Interface (USCIs)
-* One Real-Time Clock (RTC)
-* Up to 74 I/O pins
-* Crystal type1
-* Crystal type2
-* Chip
-* Low Suplly Voltage Range: 3.6 V to 1.8 V
-* Ultra-Low-Power Consumption
-* Full-Speed Universal Serial Bus
+* A Real-Time Clock (RTC) Module With Supply Voltage Backup Switch
 * Six-Channel Internal DMA
-* RTC Module With Supply Voltage Backup Switch
-
+* Up to 74 I/O pins
+* A very compact SMD Tuning Fork external Crystal with a frequency of 32.768 kHz and -40ºC and +125ºC operating temperature.
+* A Crystal unit for automotive electronics with a frequency of 32 MHz and -40ºC and +125ºC operating temperature.
+* A Chip with low-noite, low-drift, very high precision-voltage reference with maximum of 3ppm/ºC of temperature drift, and a maximum 0.05% of accuracy to generate 2.5 V reference.
 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
