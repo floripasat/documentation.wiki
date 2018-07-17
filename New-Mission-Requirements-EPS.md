@@ -277,7 +277,7 @@
 
 #### <a id="10.1"/> 10.1 Solar Panel Current 
 
- <a id="10.1.1"/> 10.1.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage, a gain of 25uA/mV with the accuracy  better than  0.25%. 
+ <a id="10.1.1"/> 10.1.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage and a gain of 25uA/mV with the accuracy  better than  0.25%. 
 
 #### <a id="10.2"/> 10.2 Solar Panel Voltage
 
