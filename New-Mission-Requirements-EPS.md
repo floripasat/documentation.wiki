@@ -29,10 +29,6 @@
 ### [*10. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-measurement-circuit)
 
 
-
-
-
-
 ### 1. Batteries Charge Board
 
 #### <a id="1.1"/> 1.1 Interface
@@ -275,7 +271,7 @@
 
 ### <a id="10"/> 10 Measurement Circuit
 
-#### <a id="10.1"/> 10.1 Solar Panel Cuurent 
+#### <a id="10.1"/> 10.1 Solar Panel Current 
 
  <a id="10.1.1"/> 10.1.1 
 
