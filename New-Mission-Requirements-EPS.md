@@ -244,6 +244,27 @@
 
 ### <a id="9"/> 9 Microcontroller
 
+<a id="9.1"/> 9.1 The follow itens shows the features of the microcontroller:
+* Low Power 16-Bit RISC CPU
+* RAM Memory
+* Flash Memory
+* Four 16-bit timers With 3, 5, or 7 Capture/Compare Registers
+* A 12 Bit Analog to Digital Converter (ADC)
+* Two 12 Bit Digital to Analog Converters (DACs)
+* Six Universal Serial communication Interface (USCIs)
+* One Real-Time Clock (RTC)
+* Up to 74 I/O pins
+* Crystal type1
+* Crystal type2
+* Chip
+* Low Suplly Voltage Range: 3.6 V to 1.8 V
+* Ultra-Low-Power Consumption
+* Full-Speed Universal Serial Bus
+* Six-Channel Internal DMA
+* RTC Module With Supply Voltage Backup Switch
+
+
+
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 ### <a id="10"/> 10 Measurement Circuit
