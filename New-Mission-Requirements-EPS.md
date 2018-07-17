@@ -277,12 +277,34 @@
 
 #### <a id="10.1"/> 10.1 Solar Panel Current 
 
- <a id="10.1.1"/> 10.1.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage and a gain of 25uA/mV with the accuracy  better than  0.25%. 
+<a id="10.1.1"/> 10.1.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage. 
+
+<a id="10.1.2"/> 10.1.2 Should use:
+* RSense: 50 mΩ (0.5%)
+* Rout: 3.3 kΩ 
+* Gain: 25uA/mV
 
 #### <a id="10.2"/> 10.2 Solar Panel Voltage
 
+<a id="10.2.1"/> 10.2.1  Should use a single and dual CMOS operational amplifiers, respectively, with low-voltage, low-power, and rail-to-rail output swing capabilities.
+
+<a id="10.2.2"/> 10.2.2 Should use:
+
+* R1: 93.1 kΩ
+* R2: 100 kΩ 
+* Gain:    uA/mV
+
 
 #### <a id="10.3"/> 10.3 EPS-Beacon Current
+
+<a id="10.3.1"/> 10.3.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage. 
+
+<a id="10.3.2"/> 10.3.2 Should use:
+
+* RSense: 75 mΩ (0.5%)
+* Rout: 4.02 kΩ 
+* Gain: 25uA/mV
+
 
 #### <a id="10.4"/> 10.4 Boost Output Voltage
 
