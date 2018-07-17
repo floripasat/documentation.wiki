@@ -232,7 +232,7 @@
 
 <a id="7.5"/> 7.5 Should connected to the EPS Board via the 8-pin Header Pico-Blade.
 
-<a id="4.3"/> 4.3 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown below:
+<a id="4.3"/> 7.6 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown below:
 - Pin 1 and Pin 2: VBus Heater 2
 - Pin 3 and Pin 4: Heater 2 Voltage
 - Pin 5 and Pin 6: VBus Heater 1
