@@ -468,7 +468,7 @@ When battery charge is increasing:
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 20. Send data do Beacon
+### 20. Send data to Beacon
 
 <a id="20.1"/> 20.1 The EPS MCU shall have send a packet of data to Beacon, every 10 seconds
 
