@@ -322,23 +322,23 @@
 
 ### [*14. EPS-Beacon Current Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#14-eps-beacon-current-measurement-1)
 
-### [*15. Main Bus Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-15-main-bus-voltage-measurement-1)
+### [*15. Main Bus Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#15-main-bus-voltage-measurement-1)
 
-### [*16. Solar Panels Boosts Output Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-16-solar-panels-boosts-output-voltage-measurement-1)
+### [*16. Solar Panels Boosts Output Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#16-solar-panels-boosts-output-voltage-measurement-1)
 
-### [*17. Regulators Actuation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-17-regulator-actuation-1)
+### [*17. Regulators Actuation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#17-regulator-actuation-1)
 
-### [*18. Solar Panels Measurements Mean Calculation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-18-solar-panels-measurements-mean-calculation-1)
+### [*18. Solar Panels Measurements Mean Calculation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#18-solar-panels-measurements-mean-calculation-1)
 
-### [*19. Energy Level Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-19-energy-level-algorithm-execution-1)
+### [*19. Energy Level Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#19-energy-level-algorithm-execution-1)
 
-### [*20. Send data do Beacon*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-20-send-data-to-beacon-1)
+### [*20. Send data do Beacon*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#20-send-data-to-beacon-1)
 
-### [*21. Send data to OBDH*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-21-send-data-to-obdh-1)
+### [*21. Send data to OBDH*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#21-send-data-to-obdh-1)
 
-### [*22. Batteries Temperature Control Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-22-batteries-temperature-1)
+### [*22. Batteries Temperature Control Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#22-batteries-temperature-1)
 
-### [*23. MPPT Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-23-mppt-algorithm-execution-1)
+### [*23. MPPT Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#23-mppt-algorithm-execution-1)
 
 
 
