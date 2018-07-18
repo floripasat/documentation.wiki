@@ -314,7 +314,7 @@
 
 ## EPS Software Requirements
 
-### [*11. Solar Panels Voltages Measurements*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#1-batteries-charge-board-1)
+### [*11. Solar Panels Voltages Measurements*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#11-solar-panels-voltages-measurements-1)
 
 ### [*12. Solar Panels Current Measurements*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#2-batteries-board-1)
 
@@ -417,7 +417,7 @@
 
 When battery charge is decreasing: 
 
-* Lever 1: Up to 80% of battery charge; 
+* Lever 1: Above 80% of battery charge; 
 
 * Level 2: Between 80% and 60% of battery charge; 
 
@@ -425,11 +425,11 @@ When battery charge is decreasing:
 
 * Level 4: Between 40% and 20% of battery charge; 
 
-* Level 5: Down to 20% of battery charge. 
+* Level 5: Below 20% of battery charge. 
 
 When battery charge is increasing: 
 
-* Lever 1: Up to 85% of battery charge; 
+* Lever 1: Above 85% of battery charge; 
 
 * Level 2: Between 85% and 65% of battery charge; 
 
@@ -437,65 +437,67 @@ When battery charge is increasing:
 
 * Level 4: Between 45% and 25% of battery charge; 
 
-* Level 5: Down to 25% of battery charge. 
+* Level 5: Below 25% of battery charge. 
 
-<a id="19.2"/> 19.3 The EPS MCU shall have the following behaviors at each level: 
+<a id="19.3"/> 19.3 The EPS MCU shall have the following behaviors at each level: 
 
 * Level 1: 
 
-   OBDH Regulator: ON 
-   Payload Regulator: ON 
+  - OBDH Regulator: ON
+  - Payload Regulator: ON 
 
 * Level 2: 
 
-   OBDH Regulator: ON 
-   Payload Regulator: OFF 
+  - OBDH Regulator: ON 
+  - Payload Regulator: OFF 
 
 * Level 3: 
 
-   OBDH Regulator: ON 
-   Payload Regulator: OFF 
+  - OBDH Regulator: ON 
+  - Payload Regulator: OFF 
 
 * Level 4: 
 
-  OBDH Regulator: ON 
-  Payload Regulator: OFF 
+  - OBDH Regulator: ON 
+  - Payload Regulator: OFF 
 
 * Level 5: 
   
-   OBDH Regulator: OFF 
-   Payload Regulator: OFF 
+  -  OBDH Regulator: OFF 
+  -  Payload Regulator: OFF 
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 ### 20. Send data do Beacon
 
-<a id="20.1"/> 20.1 .
+<a id="20.1"/> 20.1 The EPS MCU shall have send a packet of data to Beacon, every 10 seconds
 
-<a id="20.2"/> 20.2 
+<a id="20.2"/> 20.2 These data must be packaged from the FSP protocol.
+
+<a id="20.3"/> 20.3 This packet shall have the following structure:
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 ### 21. Send data to OBDH
 
-<a id="21.1"/> 21.1 .
+<a id="21.1"/> 21.1 The EPS MCU shall have send a packet of data to OBDH, always when the OBDH send a request.
 
-<a id="21.2"/> 21.2 
+<a id="21.2"/> 21.2 These data must be packaged from the FSP protocol. 
+
+<a id="21.3"/> 21.3 This packet shall have the following structure:
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 ### 22. Batteries Temperature Control Algorithm Execution
 
-<a id="22.1"/> 22.1 .
+<a id="22.1"/> 22.1 The EPS MCU shall have an algorithim to control the batteries temperatures.
 
-<a id="22.2"/> 22.2 
+<a id="22.2"/> 22.2 The EPS shall be able to control the FloripaSat's batteries temperature within ±2°C steady state error from the set point. Also, EPS shall guarantee that the batteries will operate under appropriate temperature conditions (between 0°C and 45°C ). 
+
+<a id="22.3"/> 22.3 The EPS shall provide PWM signals to control the battery heating system. The period of the PWM signals must be 20 ms ± 1ms and the duty cycles should not differ from the desired value by more than 1%.
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 ### 23. MPPT Algorithm Execution
-
-<a id="23.1"/> 23.1 .
-
-<a id="23.2"/> 23.2 
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
