@@ -417,59 +417,59 @@
 
 When battery charge is decreasing: 
 
-*Lever 1: Up to 80% of battery charge; 
+* Lever 1: Up to 80% of battery charge; 
 
-*Level 2: Between 80% and 60% of battery charge; 
+* Level 2: Between 80% and 60% of battery charge; 
 
-*Level 3: Between 60% and  40% of battery charge; 
+* Level 3: Between 60% and  40% of battery charge; 
 
-*Level 4: Between 40% and 20% of battery charge; 
+* Level 4: Between 40% and 20% of battery charge; 
 
-*Level 5: Down to 20% of battery charge. 
+* Level 5: Down to 20% of battery charge. 
 
 When battery charge is increasing: 
 
-*Lever 1: Up to 85% of battery charge; 
+* Lever 1: Up to 85% of battery charge; 
 
-*Level 2: Between 85% and 65% of battery charge; 
+* Level 2: Between 85% and 65% of battery charge; 
 
-*Level 3: Between 65% and  45% of battery charge; 
+* Level 3: Between 65% and  45% of battery charge; 
 
-*Level 4: Between 45% and 25% of battery charge; 
+* Level 4: Between 45% and 25% of battery charge; 
 
-*Level 5: Down to 25% of battery charge. 
+* Level 5: Down to 25% of battery charge. 
 
 <a id="19.2"/> 19.3 The EPS MCU shall have the following behaviors at each level: 
 
-*Level 1: 
+* Level 1: 
 
-**OBDH Regulator: ON 
+** OBDH Regulator: ON 
 
-**Payload Regulator: ON 
+** Payload Regulator: ON 
 
-*Level 2: 
+* Level 2: 
 
-**OBDH Regulator: ON 
+** OBDH Regulator: ON 
 
-**Payload Regulator: OFF 
+** Payload Regulator: OFF 
 
-*Level 3: 
+* Level 3: 
 
-**OBDH Regulator: ON 
+** OBDH Regulator: ON 
 
-**Payload Regulator: OFF 
+** Payload Regulator: OFF 
 
-*Level 4: 
+* Level 4: 
 
-**OBDH Regulator: ON 
+** OBDH Regulator: ON 
 
-**Payload Regulator: OFF 
+** Payload Regulator: OFF 
 
-*Level 5: 
+* Level 5: 
 
-**OBDH Regulator: OFF 
+** OBDH Regulator: OFF 
 
-**Payload Regulator: OFF 
+** Payload Regulator: OFF 
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
