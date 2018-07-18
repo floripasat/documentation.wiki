@@ -443,33 +443,28 @@ When battery charge is increasing:
 
 * Level 1: 
 
-** OBDH Regulator: ON 
-
-** Payload Regulator: ON 
+   OBDH Regulator: ON 
+   Payload Regulator: ON 
 
 * Level 2: 
 
-** OBDH Regulator: ON 
-
-** Payload Regulator: OFF 
+   OBDH Regulator: ON 
+   Payload Regulator: OFF 
 
 * Level 3: 
 
-** OBDH Regulator: ON 
-
-** Payload Regulator: OFF 
+   OBDH Regulator: ON 
+   Payload Regulator: OFF 
 
 * Level 4: 
 
-** OBDH Regulator: ON 
-
-** Payload Regulator: OFF 
+  OBDH Regulator: ON 
+  Payload Regulator: OFF 
 
 * Level 5: 
-
-** OBDH Regulator: OFF 
-
-** Payload Regulator: OFF 
+  
+   OBDH Regulator: OFF 
+   Payload Regulator: OFF 
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
