@@ -326,13 +326,13 @@
 
 ### [*16. Solar Panels Boosts Output Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#16-solar-panels-boosts-output-voltage-measurement-1)
 
-### [*17. Regulators Actuation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#17-regulator-actuation-1)
+### [*17. Regulators Actuation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#17-regulators-actuation-1)
 
 ### [*18. Solar Panels Measurements Mean Calculation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#18-solar-panels-measurements-mean-calculation-1)
 
 ### [*19. Energy Level Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#19-energy-level-algorithm-execution-1)
 
-### [*20. Send data do Beacon*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#20-send-data-to-beacon-1)
+### [*20. Send data to Beacon*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#20-send-data-to-beacon-1)
 
 ### [*21. Send data to OBDH*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#21-send-data-to-obdh-1)
 
