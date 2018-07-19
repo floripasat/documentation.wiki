@@ -31,6 +31,9 @@
 
 
 
+- ### insert Remove Before Flight Connector
+- ### insert RTD Connector (1 and 2)
+- ### insert connections of PC104
 
 
 ### 1. Batteries Charge Board
@@ -53,7 +56,12 @@
 
 #### <a id="1.3"/> 1.3 Mechanical Characteristics
 
-<a id="1.3.1"/> 1.3.1 Its necessary use a external board to charge de batteries before the flight. [M]
+<a id="1.3.1"/> 1.3.1 Its necessary use a external board to charge de batteries before the flight and connected as shown below:
+
+-	Pin 1: Vcharging_batteries (Batteries positive charging pin) 
+-	Pin 2: Vcharging_batteries (Batteries positive charging pin) 
+-	Pin 3: PGND (Power Ground) 
+-	Pin 4: PGND (Power Ground) 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
@@ -61,18 +69,25 @@
 
 #### <a id="2.1"/> 2.1 Interface
 
-<a id="2.1.1"/> 2.1.1 The batteries shall fixed on a auxiliary board called battery board.
+<a id="2.1.1"/> 2.1.1 The nergy should harvested in two rechargeable lithium-ion batteries connected in series.
 
-<a id="2.1.2"/> 2.1.2 The batteries shall connected to the EPS PCB using a power header( 5X2IPS1-105-01-S-D) with 10 pins (5x2).
+<a id="2.1.2"/> 2.1.2  The batteries shall fixed on a auxiliary board called battery board.
+
+<a id="2.1.3"/> 2.1.3 The batteries shall connected to the EPS PCB using a power header( 5X2IPS1-105-01-S-D) with 10 pins (5x2) as shown below:
+-	Pin 1, Pin 2, Pin 3 and Pin 4: +Vbat (Batteries positive pin)
+-	Pin 5, Pin 6, Pin 7 and Pin 8: -Vbat (Batteries negative pin)
+-	Pin 9 and Pin 10: Vbat_common (Batteries middle connection)
+
+
 
 
 #### <a id="2.2"/> 2.2 Electrical Characteristics
 
-<a id="2.2.1"/> 2.2.1 The batteries shall a Nominal Voltage of 3.78 V
+<a id="2.2.1"/> 2.2.1 The batteries shall a Nominal Voltage of 3.78 V for each one (7.4 V ±200 mV for both)
 
-<a id="2.2.2"/> 2.2.2 The batteries shall a minimum capacity of 2850 mAh
+<a id="2.2.2"/> 2.2.2 The batteries shall a minimum capacity of 3Ah ± 200mAh.
 
-<a id="2.2.3"/> 2.2.3 The Power Header must have a maximum charge current of 2950 mA.
+<a id="2.2.3"/> 2.2.3 The Power Header must have a minimum charge current of 2950 mA.
 
 <a id="2.2.4"/> 2.2.4 The Power Header must have a maximum charge current of 5900 mA.
 
@@ -80,7 +95,11 @@
 
 <a id="2.2.6"/> 2.2.6 The batteries shall a cut discharge cut-off voltage about 2.75 V.
 
-<a id="2.2.7"/> 2.2.7 The operating temperature range of the batteries should be between 0 and 45ºC.
+<a id="2.2.7"/> 2.2.7 The batteries shall present a voltage difference of no higher than 25 mV before the series connection.
+
+<a id="2.2.8"/> 2.2.8 The operating temperature range of the batteries should be between 0 and 45ºC.
+
+<a id="2.2.8"/> 2.2.8 The system shall have energy levels to provide power to the satellite subsystem according  to this level.
 
 
 
@@ -101,35 +120,30 @@
 
 #### <a id="3.1"/> 3.1 Interface
 
-<a id="3.1.1"/> 3.1.1 The satellite shall six solar panels for nano-satellite with integrated coarse sun sensor, temperature sensor magnetorquer and thermistor.
+<a id="3.1.1"/> 3.1.1 The satellite shall six solar panels for nano-satellite with integrated coarse sun sensor, temperature sensor magnetorquer and thermistor  as primary source of energy.
 
 <a id="3.1.2"/> 3.1.2 The solar panels shall connected two-by-two in parallel.
 
 <a id="3.1.3"/> 3.1.3 Solar Panels should connected to EPS board using 4-pin Molex Picoblade connectors and connected as shown below:
 
--	Pin 1: Panel + (Solar panel positive connection)
--	Pin 2: Panel + (Solar panel positive connection)
--	Pin 3: PGND (Power ground)
--	Pin 4: PGND (Power ground)
+-	Pin 1: PGND (Power Ground) 
+-	Pin 2: PGND (Power Ground) 
+-	Pin 3: Panel+ (Solar panel positive connection) 
+-	Pin 4: Panel+ (Solar panel positive connection) 
 
-<a id="3.1.4"/> 3.1.4 Each solar panel could have two solar cells connected in series.
+<a id="3.2.2"/> 3.2.2 Optimal voltage should be 4.8 V ± 150 mV.
 
-<a id="3.1.5"/> 3.1.5 Solar Panels shall 
+<a id="3.2.3"/> 3.2.3 The current at optimal voltage should be 500 mA ± 50 mA.
 
-
-#### <a id="3.2"/> 3.2 Electrical Characteristics
-
-<a id="3.2.1"/> 3.2.1 Solar panels should be at least 29.8% efficient.
-
-<a id="3.2.2"/> 3.2.2 Optimal voltage should be between 4.64 V and 4.84 V.
-
-<a id="3.2.3"/> 3.2.3 The current at optimal voltage should be between 490 mA and 508 mA.
-
-<a id="3.2.4"/> 3.2.4 Maximum power should be between 2270 mW and 2400 mW.
+<a id="3.2.4"/> 3.2.4 Maximum power should be 2335 mW ±  65 mW.
 
 <a id="3.2.5"/> 3.2.5 Solar panels should have the operation temperature between -40ºC and +85ºC.
 
-<a id="3.2.6"/> 3.2.6 Three of six solar panels should have magnetorquers each one will pull a maximum of 100 mA totalizing 300 mA.
+<a id="3.2.6"/> 3.2.6 At Spectrum, AMO WRC should be minimum of 1367 W/m².
+
+<a id="3.2.7"/> 3.2.7 The EPS shall control the solar panels in order to keep the energy harvested within 95% of the maximum capability of the panel for all irradiance intensities.
+
+<a id="3.2.8"/> 3.2.8 Three of six solar panels should have magnetorquers each one will pull a maximum of 100 mA totalizing 300 mA.
 
 
 #### <a id="3.3"/> 3.3 Mechanical Characteristics
@@ -152,10 +166,10 @@
  
 - Pin 1: Common_Kill_Switch (Mosfet gate connection)
 - Pin 2: Common_Kill_Switch (Mosfet gate connection)
-- Pin 3: No kill switch (+Vbat connection)
-- Pin 4: No kill switch (+Vbat connection)
-- Pin 5: No kill switch (PGND pull-down connection)
-- Pin 6: No kill switch (PGND pull-down connection)
+- Pin 3: NO kill switch (+Vbat connection)
+- Pin 4: NO kill switch (+Vbat connection)
+- Pin 5: NC kill switch (PGND pull-down connection)
+- Pin 6: NC kill switch (PGND pull-down connection)
 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
@@ -233,10 +247,11 @@
 <a id="7.5"/> 7.5 Should connected to the EPS Board via the 8-pin Header Pico-Blade.
 
 <a id="4.3"/> 7.6 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown below:
-- Pin 1 and Pin 2: VBus Heater 2
-- Pin 3 and Pin 4: Heater 2 Voltage
-- Pin 5 and Pin 6: VBus Heater 1
-- Pin 7 and Pin 8: Heater 1 Voltage
+
+- Pin 1 and Pin 2: Vmain_powe(Heater 1 positive connection)
+- Pin 3 and Pin 4: Heater1 (Heater 1 negative connection) 
+- Pin 5 and Pin 6: Vmain_powe(Heater 2 positive connection)
+- Pin 7 and Pin 8: Heater2 (Heater 2 negative connection)
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
@@ -320,3 +335,9 @@
 <a id="10.4.1"/> 10.4.1 Should be similar than [Boos Output Voltage](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#10.4.1)
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+<a id="3.1.4"/> 3.1.4 Each solar panel could have two solar cells connected in series.
+
+
+#### <a id="3.2"/> 3.2 Electrical Characteristics
+
+<a id="3.2.1"/> 3.2.1 Solar panels should be at least 29.8% efficient.
