@@ -20,13 +20,16 @@
 
 ### [*6. Boost Converters*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-6-boost-converters)
 
-### [*7. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-heater-control-circuits)
+### [*7. Power Buses*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-power-buses)
 
-### [*8. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-8-batteries-control-circuit)
 
-### [*9. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-9-microcontroller)
+### [*8. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-heater-control-circuits)
 
-### [*10. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-measurement-circuit)
+### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-8-batteries-control-circuit)
+
+### [*10. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-9-microcontroller)
+
+### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-measurement-circuit)
 
 
 
@@ -49,7 +52,7 @@
 
 #### <a id="1.2"/> 1.2 Electrical Characteristics
 
-<a id="1.2.1"/> 1.2.1 The voltage output typical of this board should be 8.4 V with a +/- 1% Voltage Accuracy as shows on [this table](https://github.com/floripasat/eps/wiki/External-Hardware#batteries-charger).[M]
+<a id="1.2.1"/> 1.2.1 The voltage output typical of this board should be 9.4 V with a +/- 1% Voltage Accuracy as shows on [this table](https://github.com/floripasat/eps/wiki/External-Hardware#batteries-charger).[M]
 
 <a id="1.2.2"/> 1.2.2 The current output typical of this board should be 1.52 A and don't be less then 1.385 neighter bigger then 1.677 A. [M]
 
@@ -79,11 +82,9 @@
 -	Pin 9 and Pin 10: Vbat_common (Batteries middle connection)
 
 
-
-
 #### <a id="2.2"/> 2.2 Electrical Characteristics
 
-<a id="2.2.1"/> 2.2.1 The batteries shall a Nominal Voltage of 3.78 V for each one (7.4 V ±200 mV for both)
+<a id="2.2.1"/> 2.2.1 The batteries shall a Nominal Voltage of 3.78 V for each one (8.4 V ±200 mV for both)
 
 <a id="2.2.2"/> 2.2.2 The batteries shall a minimum capacity of 3Ah ± 200mAh.
 
@@ -131,6 +132,12 @@
 -	Pin 3: Panel+ (Solar panel positive connection) 
 -	Pin 4: Panel+ (Solar panel positive connection) 
 
+<a id="3.1.4"/> 3.1.4 Each solar panel could have two solar cells connected in series.
+
+#### <a id="3.2"/> 3.2 Electrical Characteristics
+
+<a id="3.2.1"/> 3.2.1 Solar panels should be at least 210.8% efficient.
+
 <a id="3.2.2"/> 3.2.2 Optimal voltage should be 4.8 V ± 150 mV.
 
 <a id="3.2.3"/> 3.2.3 The current at optimal voltage should be 500 mA ± 50 mA.
@@ -150,7 +157,7 @@
 
 <a id="3.3.1"/> 3.3.1 The width can't exceed 98 cm even the height 98 cm.
 
-<a id="3.3.2"/> 3.3.2 The minimum effective cell area shall be 60.36 m².
+<a id="3.3.2"/> 3.3.2 The minimum effective cell area shall be 60.36 m^2.
 
 <a id="3.3.3"/> 3.3.3 Solar panels shall be fixed in structure using 4 screws per solar panel.
 
@@ -222,6 +229,9 @@
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
+
+
+
 ### <a id="6"/> 6 Boost Converters
 
 <a id="6.1"/> 6.1 The system shall have three units, each one for each couple of solar panels.
@@ -234,19 +244,32 @@
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### <a id="7"/> 7 Heater Control Circuits
+### <a id="7"/> 7 Power Buses
 
-<a id="7.1"/> 7.1 Should have a drivers with a PWM frequency of 50 Khz and controlled by mosfets.
+<a id="7.1"/> 7.1 The EPS shall have 7 power buses as shows below:
+*	Main power bus (batteries voltage ± 200 mV/3A);
+*	EPS/Beacon (3V3 ± 200 mV/2A);
+*	PA Transceiver Radio (3V3 ± 200 mV/5A);
+*	PA Beacon (3V3 ± 200 mV/5A);
+*	Antenna Module (3V3 ± 200 mV/2A);
+*	OBDH/Transceiver radio/solar panel sensors (3V3 ± 200 mV/1A);
+*	RUSH (5V ± 200 mV/3A).
 
-<a id="7.2"/> 7.2 Should have four resistance temperature detectors (RTDs) with 1000 OH and the temperature range of -60ºC and +200ºC.
 
-<a id="7.3"/> 7.3 Should have a 24-bit analog-to-digital (ADC) to convert the voltage to digital and sent do MCU via SPI protocol.
 
-<a id="7.4"/> 7.4 Shall have two heater and each should be connected to a battery.
+### <a id="8"/> 8 Heater Control Circuits
 
-<a id="7.5"/> 7.5 Should connected to the EPS Board via the 8-pin Header Pico-Blade.
+<a id="8.1"/> 8.1 Should have a drivers with a PWM frequency of 50 Khz and controlled by mosfets.
 
-<a id="4.3"/> 7.6 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown below:
+<a id="8.2"/> 8.2 Should have four resistance temperature detectors (RTDs) with 1000 OH and the temperature range of -60ºC and +200ºC.
+
+<a id="8.3"/> 8.3 Should have a 24-bit analog-to-digital (ADC) to convert the voltage to digital and sent do MCU via SPI protocol.
+
+<a id="8.4"/> 8.4 Shall have two heater and each should be connected to a battery.
+
+<a id="8.5"/> 8.5 Should connected to the EPS Board via the 8-pin Header Pico-Blade.
+
+<a id="4.3"/> 8.6 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown below:
 
 - Pin 1 and Pin 2: Vmain_powe(Heater 1 positive connection)
 - Pin 3 and Pin 4: Heater1 (Heater 1 negative connection) 
@@ -256,18 +279,18 @@
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 
-### <a id="8"/> 8 Batteries Control Circuit
+### <a id="9"/> 9 Batteries Control Circuit
 
-<a id="8.1"/> 8.1 The batteries should be controlled by a chip that measures many parameters and send them to the EPS-MCU via one-wire protocol.
+<a id="9.1"/> 9.1 The batteries should be controlled by a chip that measures many parameters and send them to the EPS-MCU via one-wire protocol.
 
-<a id="8.2"/> 8.2 Should have protection against: short-circuits, overvoltage and undervoltage.
+<a id="9.2"/> 9.2 Should have protection against: short-circuits, overvoltage and undervoltage.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 
-### <a id="9"/> 9 Microcontroller
+### <a id="10"/> 10 Microcontroller
 
-<a id="9.1"/> 9.1 The follow itens shows the requirements of the microcontroller:
+<a id="10.1"/> 10.1 The follow itens shows the requirements of the microcontroller:
 * Low Power 16-Bit RISC CPU
 * A SRAM Memory of 64 + 2 KB
 * A Flash Memory of 512 KB
@@ -288,56 +311,50 @@
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### <a id="10"/> 10 Measurement Circuit
+### <a id="11"/> 11 Measurement Circuit
 
-#### <a id="10.1"/> 10.1 Solar Panel Current 
+#### <a id="11.1"/> 11.1 Solar Panel Current 
 
-<a id="10.1.1"/> 10.1.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage. 
+<a id="11.1.1"/> 11.1.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage. 
 
-<a id="10.1.2"/> 10.1.2 Should use:
+<a id="11.1.2"/> 11.1.2 Should use:
 * RSense: 50 mΩ (0.5%)
 * Rout: 3.3 kΩ 
 * Gain: 25uA/mV
 
-#### <a id="10.2"/> 10.2 Solar Panel Voltage
+#### <a id="11.2"/> 11.2 Solar Panel Voltage
 
-<a id="10.2.1"/> 10.2.1  Should use a single and dual CMOS operational amplifiers, respectively, with low-voltage, low-power, and rail-to-rail output swing capabilities.
+<a id="11.2.1"/> 11.2.1  Should use a single and dual CMOS operational amplifiers, respectively, with low-voltage, low-power, and rail-to-rail output swing capabilities.
 
-<a id="10.2.2"/> 10.2.2 Should use:
+<a id="11.2.2"/> 11.2.2 Should use:
 
 * R1: 93.1 kΩ
 * R2: 100 kΩ 
 
 
-#### <a id="10.3"/> 10.3 EPS-Beacon Current
+#### <a id="11.3"/> 11.3 EPS-Beacon Current
 
-<a id="10.3.1"/> 10.3.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage. 
+<a id="11.3.1"/> 11.3.1 Should use a high-precision, low-voltage, high-side current-sense amplifier with current output proportional to the differential input voltage. 
 
-<a id="10.3.2"/> 10.3.2 Should use:
+<a id="11.3.2"/> 11.3.2 Should use:
 
 * RSense: 75 mΩ (0.5%)
 * Rout: 4.02 kΩ 
 * Gain: 25uA/mV
 
 
-#### <a id="10.4"/> 10.4 Boost Output Voltage
-10.4.1
-<a id="10.4.1"/> 10.4.1  Should use a single and dual CMOS operational amplifiers, respectively, with low-voltage, low-power, and rail-to-rail output swing capabilities.
+#### <a id="11.4"/> 11.4 Boost Output Voltage
+11.4.1
+<a id="11.4.1"/> 11.4.1  Should use a single and dual CMOS operational amplifiers, respectively, with low-voltage, low-power, and rail-to-rail output swing capabilities.
 
-<a id="10.4.2"/> 10.4.2 Should use:
+<a id="11.4.2"/> 11.4.2 Should use:
 
 * R1: 300 kΩ
 * R2: 100 kΩ 
 
 
-#### <a id="10.5"/> 10.5 Main Power Bus Voltage 
+#### <a id="11.5"/> 11.5 Main Power Bus Voltage 
 
-<a id="10.4.1"/> 10.4.1 Should be similar than [Boos Output Voltage](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#10.4.1)
+<a id="11.4.1"/> 11.4.1 Should be similar than [Boos Output Voltage](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#11.4.1)
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
-<a id="3.1.4"/> 3.1.4 Each solar panel could have two solar cells connected in series.
-
-
-#### <a id="3.2"/> 3.2 Electrical Characteristics
-
-<a id="3.2.1"/> 3.2.1 Solar panels should be at least 29.8% efficient.
