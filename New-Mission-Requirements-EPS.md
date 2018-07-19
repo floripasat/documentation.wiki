@@ -150,7 +150,7 @@
 
 <a id="3.3.1"/> 3.3.1 The width can't exceed 98 cm even the height 98 cm.
 
-<a id="3.3.2"/> 3.3.2 The minimum effective cell area shall be 60.36 m^2.
+<a id="3.3.2"/> 3.3.2 The minimum effective cell area shall be 60.36 m².
 
 <a id="3.3.3"/> 3.3.3 Solar panels shall be fixed in structure using 4 screws per solar panel.
 
