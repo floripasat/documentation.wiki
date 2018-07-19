@@ -22,14 +22,13 @@
 
 ### [*7. Power Buses*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-power-buses)
 
-
 ### [*8. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-heater-control-circuits)
 
-### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-8-batteries-control-circuit)
+### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-9-batteries-control-circuit)
 
-### [*10. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-9-microcontroller)
+### [*10. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-microcontroller)
 
-### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-measurement-circuit)
+### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-11-measurement-circuit)
 
 
 
