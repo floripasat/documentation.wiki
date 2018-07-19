@@ -136,7 +136,7 @@
 
 #### <a id="3.2"/> 3.2 Electrical Characteristics
 
-<a id="3.2.1"/> 3.2.1 Solar panels should be at least 210.8% efficient.
+<a id="3.2.1"/> 3.2.1 Solar panels should be at least 29.8% efficient.
 
 <a id="3.2.2"/> 3.2.2 Optimal voltage should be 4.8 V ± 150 mV.
 
@@ -150,14 +150,17 @@
 
 <a id="3.2.7"/> 3.2.7 The EPS shall control the solar panels in order to keep the energy harvested within 95% of the maximum capability of the panel for all irradiance intensities.
 
-<a id="3.2.8"/> 3.2.8 Three of six solar panels should have magnetorquers each one will pull a maximum of 100 mA totalizing 300 mA.
+<a id="3.2.8"/> 3.2.8 The EPS shall have a step-up converter to charge the batteries from the solar panels with at least 75% of efficiency.
 
+<a id="3.2.9"/> 3.2.9 Three of six solar panels should have magnetorquers each one will pull a maximum of 100 mA totalizing 300 mA.
+
+<a id="3.2.10"/> 3.2.10 EPS shall have an independent circuit to control the step-up converter to charge the batteries from the solar panels in case the microcontroller fails ([Requirement 10.2](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#10.2)). The frequency of the PWM signal generated should be 500 kHz ± 5% and the duty cycle 58% ± 5%
 
 #### <a id="3.3"/> 3.3 Mechanical Characteristics
 
 <a id="3.3.1"/> 3.3.1 The width can't exceed 98 cm even the height 98 cm.
 
-<a id="3.3.2"/> 3.3.2 The minimum effective cell area shall be 60.36 m^2.
+<a id="3.3.2"/> 3.3.2 The minimum effective cell area shall be 60.36 m².
 
 <a id="3.3.3"/> 3.3.3 Solar panels shall be fixed in structure using 4 screws per solar panel.
 
@@ -247,6 +250,7 @@
 ### <a id="7"/> 7 Power Buses
 
 <a id="7.1"/> 7.1 The EPS shall have 7 power buses as shows below:
+
 *	Main power bus (batteries voltage ± 200 mV/3A);
 *	EPS/Beacon (3V3 ± 200 mV/2A);
 *	PA Transceiver Radio (3V3 ± 200 mV/5A);
@@ -259,17 +263,22 @@
 
 ### <a id="8"/> 8 Heater Control Circuits
 
-<a id="8.1"/> 8.1 Should have a drivers with a PWM frequency of 50 Khz and controlled by mosfets.
+<a id="8.1"/> 8.1 Should have a system to control the batteries temperature within ± 2 ºC steady state errpr from the set point.
 
-<a id="8.2"/> 8.2 Should have four resistance temperature detectors (RTDs) with 1000 OH and the temperature range of -60ºC and +200ºC.
+<a id="8.2"/> 8.2 EPS shall guarantee that the batteries will operate under appropriate temperature conditions (between 0°C and 45°C ).
 
-<a id="8.3"/> 8.3 Should have a 24-bit analog-to-digital (ADC) to convert the voltage to digital and sent do MCU via SPI protocol.
 
-<a id="8.4"/> 8.4 Shall have two heater and each should be connected to a battery.
+<a id="8.3"/> 8.3 Should have a drivers with a PWM frequency of 50 Khz and controlled by mosfets and the drivers’ mean output voltage must not differ by more than 5% of the desired value.
 
-<a id="8.5"/> 8.5 Should connected to the EPS Board via the 8-pin Header Pico-Blade.
+<a id="8.4"/> 8.4 Should have four resistance temperature detectors (RTDs) with 1000 OH and the temperature range of -60ºC and +200ºC.
 
-<a id="4.3"/> 8.6 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown below:
+<a id="8.5"/> 8.5 Should have a 24-bit analog-to-digital (ADC) to convert the voltage to digital and sent do MCU via SPI protocol.
+
+<a id="8.6"/> 8.6 Shall have two heater and each should be connected to a battery.
+
+<a id="8.7"/> 8.7 Should connected to the EPS Board via the 8-pin Header Pico-Blade.
+
+<a id="8.8"/> 8.8 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown below:
 
 - Pin 1 and Pin 2: Vmain_powe(Heater 1 positive connection)
 - Pin 3 and Pin 4: Heater1 (Heater 1 negative connection) 
@@ -281,9 +290,31 @@
 
 ### <a id="9"/> 9 Batteries Control Circuit
 
-<a id="9.1"/> 9.1 The batteries should be controlled by a chip that measures many parameters and send them to the EPS-MCU via one-wire protocol.
+<a id="9.1"/> 9.1 Chip
 
-<a id="9.2"/> 9.2 Should have protection against: short-circuits, overvoltage and undervoltage.
+<a id="9.1.1"/> 9.1.1 The batteries should be controlled by a chip that measures many parameters and send them to the EPS-MCU via one-wire protocol.
+
+<a id="9.1.2"/> 9.1.2 Should have protection against: short-circuits, overvoltage and undervoltage.
+
+<a id="9.1.3"/> 9.1.3 The batteries monitoring chip shall measure:
+
+*	batteries individual voltage (±5% error);
+*	batteries charging current (±5% error);
+*	batteries discharging current (±5% error);
+*	batteries average current (±5% error);
+*	batteries accumulated current (±5% error);
+*	EPS temperature (±2°C error);
+*	number of charge/discharge cycles of the batteries (0% error).
+
+<a id="9.2"/> 9.2 Protection
+
+<a id="9.2.1"/> 9.2.1 EPS Shall have batteries undervoltage protection case the batteries voltage is under 5.4 V ±10 %. 
+
+<a id="9.2.2"/> 9.2.2 EPS Shall have batteries overcurrent voltage case the batteries is over 3.3A ±5 %.
+
+<a id="9.2.3"/> 9.2.3 EPS shall be able to cut off the power delivering to all subsystems (excepting itself and the beacon transmitter) in case of critical low batteries state of charge scenarios.
+
+
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
@@ -308,6 +339,7 @@
 * A Crystal unit for automotive electronics with a frequency of 32 MHz and -40ºC and +125ºC operating temperature.
 * A Chip with low-noise, low-drift, very high precision-voltage reference with maximum of 3ppm/ºC of temperature drift, and a maximum 0.05% of accuracy to generate 2.5 V reference.
 
+<a id="10.2"/> 10.2 The EPS microcontroller shall provide PWM signals to control the step-up converter. The period of the signals must be 2 us ± 5%. The duty cycles must not differ from the desired value by more than 5%.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
