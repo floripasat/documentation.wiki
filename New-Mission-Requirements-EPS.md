@@ -46,7 +46,11 @@
 
 <a id="1.1.2"/> 1.1.2 This external board should be connected to the EPS board using wires in the headers with ground and Vcc. [S]
 
-<a id="1.1.3"/> 1.1.3 This board should have battery conditioning, temperature monitoring, charge termination, charge-status indication, and AutoComp charge-rate compensation in a single 8-pin IC. [M]
+
+<a id="1.1.3"/> 1.1.3 The EPS shall have an external connector to charge the batteries.
+
+
+<a id="1.1.4"/> 1.1.4 This board should have battery conditioning, temperature monitoring, charge termination, charge-status indication, and AutoComp charge-rate compensation in a single 8-pin IC. [M]
 
 
 #### <a id="1.2"/> 1.2 Electrical Characteristics
@@ -151,9 +155,14 @@
 
 <a id="3.2.8"/> 3.2.8 The EPS shall have a step-up converter to charge the batteries from the solar panels with at least 75% of efficiency.
 
-<a id="3.2.9"/> 3.2.9 Three of six solar panels should have magnetorquers each one will pull a maximum of 100 mA totalizing 300 mA.
+<a id="3.2.9"/> 3.2.9 The step-up converter output shall have a voltage adaptation system for measurements with an error of no more than 1.5%.
+Defined by the team.
 
-<a id="3.2.10"/> 3.2.10 EPS shall have an independent circuit to control the step-up converter to charge the batteries from the solar panels in case the microcontroller fails ([Requirement 10.2](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#10.2)). The frequency of the PWM signal generated should be 500 kHz ± 5% and the duty cycle 58% ± 5%
+<a id="3.2.10"/> 3.2.10 The step-up converter output shall be measured by the EPS microcontroller with an error of no more than 1.5%
+
+<a id="3.2.11"/> 3.2.11 Three of six solar panels should have magnetorquers each one will pull a maximum of 100 mA totalizing 300 mA.
+
+<a id="3.2.12"/> 3.2.12 EPS shall have an independent circuit to control the step-up converter to charge the batteries from the solar panels in case the microcontroller fails ([Requirement 10.2](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#10.2)). The frequency of the PWM signal generated should be 500 kHz ± 5% and the duty cycle 58% ± 5%
 
 #### <a id="3.3"/> 3.3 Mechanical Characteristics
 
@@ -180,6 +189,10 @@
 - Pin 5: NC kill switch (PGND pull-down connection)
 - Pin 6: NC kill switch (PGND pull-down connection)
 
+
+<a id="4.4"/> 4.4 Remove Before Flight
+
+<a id="4.4.1"/> 4.4.1 The RBF pin shall cut all power to the satellite once it is inserted into the satellite.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
@@ -257,8 +270,6 @@
 *	Antenna Module (3V3 ± 200 mV/2A);
 *	OBDH/Transceiver radio/solar panel sensors (3V3 ± 200 mV/1A);
 *	RUSH (5V ± 200 mV/3A).
-
-
 
 ### <a id="8"/> 8 Heater Control Circuits
 
@@ -353,6 +364,8 @@
 * Rout: 3.3 kΩ 
 * Gain: 25uA/mV
 
+<a id="11.1.3"/> 11.1.3 Every solar panel current from EPS shall be measured individually by a current sensor, with an error of no more than 1.5%.
+
 #### <a id="11.2"/> 11.2 Solar Panel Voltage
 
 <a id="11.2.1"/> 11.2.1  Should use a single and dual CMOS operational amplifiers, respectively, with low-voltage, low-power, and rail-to-rail output swing capabilities.
@@ -361,6 +374,10 @@
 
 * R1: 93.1 kΩ
 * R2: 100 kΩ 
+
+<a id="11.2.3"/> 11.2.3 Every solar panel pair shall have a voltage adaptation system for measurements with an error of no more than 1.5%.
+
+<a id="11.2.4"/> 11.2.4 Every solar panel pair adapted voltage from EPS shall be measured by the EPS microcontroller, with an error of no more than 1.5%.
 
 
 #### <a id="11.3"/> 11.3 EPS-Beacon Current
@@ -388,11 +405,13 @@
 
 <a id="11.4.1"/> 11.4.1 Should be similar than [Boos Output Voltage](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#11.4.1)
 
+<a id="11.4.2"/> 11.4.2 The main power bus shall have a voltage adaptation system for measurements with an error of no more than 1.5%.
+
+
+<a id="11.4.3"/> 11.4.3 The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.
+
+
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
-
-
-(Requirement 31)
-
 ## EPS Software Requirements
 
 ### [*12. Solar Panels Voltages Measurements*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#12-solar-panels-voltages-measurements-1)
