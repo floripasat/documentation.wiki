@@ -575,6 +575,25 @@ When battery charge is increasing:
 <a id="21.2"/> 21.2 These data must be packaged from the FSP protocol.
 
 <a id="21.3"/> 21.3 This packet shall have the following structure:
+
+| Position |               Variable              | Position |                    Variable                   |
+|:--------:|:-----------------------------------:|:--------:|:---------------------------------------------:|
+|    0-1   |           -Y Panel Current          |   28-29  |         Batteries Monitor Temperature         |
+|    2-3   |           +X Panel Current          |   30-31  |               Battery 1 Voltage               |
+|    4-5   |           -X Panel Current          |   32-33  |               Battery 2 Voltage               |
+|    6-7   |           +Z Panel Current          |   34-35  |               Batteries Current               |
+|    8-9   |           -Z Panel Current          |   36-37  |         Batteries  Accumulated Current        |
+|   10-11  |           +Y Panel Current          |    38    |              Protection Register              |
+|   12-13  |         -Y/+X Panel Voltage         |    39    |                Status Register                |
+|   14-15  |         -X/+Z Panel Voltage         |    40    |                 Cycle Counter                 |
+|   16-17  |         -Z/+Y Panel Voltage         |   41-42  |  Remaining active  absolute capacity register |
+|   18-19  | Solar Panels  Boosts Output Voltage |   43-44  | Remaining standby  absolute capacity register |
+|   20-21  |        Main Power Bus Voltage       |    45    |  Remaining active  relative capacity register |
+|   22-23  |          Beacon-EPS Current         |    46    |  Remaining standby relative capacity register |
+|   24-25  |       MCU Internal Temperature      |   47-67  |            RTD1 - RTD7 Temperatures           |
+|   26-27  |      Batteries Average  Current     |    68    |                  Energy Level                 |
+
+
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
@@ -585,6 +604,7 @@ When battery charge is increasing:
 <a id="22.2"/> 22.2 These data must be packaged from the FSP protocol. 
 
 <a id="22.3"/> 22.3 This packet shall have the following structure:
+
 
 | Position |               Variable              | Position |                    Variable                   |
 |:--------:|:-----------------------------------:|:--------:|:---------------------------------------------:|
@@ -604,6 +624,7 @@ When battery charge is increasing:
 |   26-27  |      Batteries Average  Current     |    68    |                  Energy Level                 |
 
  
+
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 ### 23. Batteries Temperature Control Algorithm Execution
