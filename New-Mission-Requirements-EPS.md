@@ -638,5 +638,9 @@ When battery charge is increasing:
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
  
 ### 24. MPPT Algorithm Execution
+
+<a id="24.1"/> 24.1 The EPS microcontroller shall provide PWM signals to control the step-up converter. The period of the signals must be 2 us ± 5%. The duty cycles must not differ from the desired value by more than 5%.
+
+<a id="24.2"/> 24.2 The EPS MCU shall have an algorithim to control the duty cycles of the PWM signal, depending on current and voltage of the solar panels to have the maximum power point.
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
