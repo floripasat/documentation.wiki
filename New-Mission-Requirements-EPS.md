@@ -30,12 +30,7 @@
 
 ### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-11-measurement-circuit)
 
-
-
-
-- ### insert Remove Before Flight Connector
-- ### insert RTD Connector (1 and 2)
-- ### insert connections of PC104
+### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-12-connectors)
 
 
 ### 1. Batteries Charge Board
@@ -409,6 +404,13 @@ Defined by the team.
 
 
 <a id="11.4.3"/> 11.4.3 The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.
+
+
+
+
+- ### insert Remove Before Flight Connector
+- ### insert RTD Connector (1 and 2)
+- ### insert connections of PC104
 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
