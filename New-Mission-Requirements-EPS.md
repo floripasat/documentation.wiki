@@ -405,12 +405,18 @@ Defined by the team.
 
 <a id="11.4.3"/> 11.4.3 The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.
 
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+## EPS Software Requirements
 
 
+#### <a id="12"/> 12 Connectors
 
-- ### insert Remove Before Flight Connector
-- ### insert RTD Connector (1 and 2)
-- ### insert connections of PC104
+<a id="12.1"/> 12.1 Before Flight Connector
+
+<a id="12.2"/> 12.2 RTD Connector (1 and 2)
+
+<a id="12.3"/> 12.3 PC104 Connector
+
 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
