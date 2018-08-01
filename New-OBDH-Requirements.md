@@ -20,7 +20,14 @@
 
 <a id="1.3.1"/>1.3.1 The setup Hardware routine shall be able to configure and incialize all the hardware modules of the OBDH microcontroler.
 
-<a id="1.3.2"/>1.3.2 The setup hardware  shall configure and incialize the following modules: [click here](https://github.com/floripasat/obdh/wiki/Software-diagrams#setup-hardware)
+<a id="1.3.2"/>1.3.2 The setup hardware  shall configure and incialize the following modules:
+- Internal Watchdog Timer
+- External Watchdog Timer 
+- Clock 
+- Serial Interface
+- ADC Module
+- GPIO's 
+
 
 <a id="1.3.3"/>1.3.3 The internal and external watchdog timer should have the following behavior: [click here](https://github.com/floripasat/obdh/wiki/Software#watchdog-configuration)
 
