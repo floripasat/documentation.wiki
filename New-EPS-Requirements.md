@@ -16,21 +16,21 @@
 
 ### [*4. Kill Switches*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#4-kill-switches-1)
 
-### [*5. Voltage Regulators*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-5-voltage-regulators-1)
+### [*5. Voltage Regulators*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-5-voltage-regulators)
 
-### [*6. Boost Converters*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-6-boost-converters-1)
+### [*6. Boost Converters*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-6-boost-converters)
 
-### [*7. Power Buses*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-power-buses-1)
+### [*7. Power Buses*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-power-buses)
 
-### [*8. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-7-heater-control-circuits-1)
+### [*8. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-7-heater-control-circuits)
 
-### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-9-batteries-control-circuit-1)
+### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-9-batteries-control-circuit)
 
-### [*10. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller-1)
+### [*10. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
 
-### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-11-measurement-circuit-1)
+### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-11-measurement-circuit)
 
-### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-12-connectors-1)
+### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-12-connectors)
 
 
 ### 1. Batteries Charge Board
