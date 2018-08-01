@@ -41,9 +41,9 @@
 
 #### <a id="1.4"/> 1.4 Update the reset counter and reset cause
 
-<a id="1.4.1"/> 1.4.1 This block must count the number of times that a reset occurred and stored in the flash memory.
+<a id="1.4.1"/> 1.4.1 This block must count the number of times that a reset occurred, and store in the flash memory.
 
-<a id="1.4.2"/> 1.4.2 This block must read from the register [SYSRSTIV](http://processors.wiki.ti.com/images/f/f9/SYSRSTIV_Register_options.png) the cause of the last reset, and stored in the flash memory.
+<a id="1.4.2"/> 1.4.2 This block must read from the register [SYSRSTIV](http://processors.wiki.ti.com/images/f/f9/SYSRSTIV_Register_options.png) the cause of the last reset, and store in the flash memory.
 
 
 #### <a id="1.5"/> 1.5 Restore the time counter
