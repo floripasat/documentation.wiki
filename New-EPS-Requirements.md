@@ -8,29 +8,29 @@
 
 ### **Table of Contents**
 
-### [*1. Batteries Charge Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#1-batteries-charge-board)
+### [*1. Batteries Charge Board*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#1-batteries-charge-board-1)
 
-### [*2. Batteries Board*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#2-batteries-board)
+### [*2. Batteries Board*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#2-batteries-board-1)
 
-### [*3. Solar Panel*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#3-solar-panel)
+### [*3. Solar Panel*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#3-solar-panel-1)
 
-### [*4. Kill Switches*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#4-kill-switches)
+### [*4. Kill Switches*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#4-kill-switches-1)
 
-### [*5. Voltage Regulators*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-5-voltage-regulators)
+### [*5. Voltage Regulators*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-5-voltage-regulators-1)
 
-### [*6. Boost Converters*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-6-boost-converters)
+### [*6. Boost Converters*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-6-boost-converters-1)
 
-### [*7. Power Buses*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-power-buses)
+### [*7. Power Buses*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-power-buses-1)
 
-### [*8. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-heater-control-circuits)
+### [*8. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-7-heater-control-circuits-1)
 
-### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-9-batteries-control-circuit)
+### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-9-batteries-control-circuit-1)
 
-### [*10. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-10-microcontroller)
+### [*10. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller-1)
 
-### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-11-measurement-circuit)
+### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-11-measurement-circuit-1)
 
-### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-12-connectors)
+### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-12-connectors-1)
 
 
 ### 1. Batteries Charge Board
@@ -420,31 +420,31 @@ Defined by the team.
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 ## EPS Software Requirements
 
-### [*13. Solar Panels Voltages Measurements*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-13-solar-panels-voltages-measurements)
+### [*13. Solar Panels Voltages Measurements*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-13-solar-panels-voltages-measurements-1)
 
-### [*14. Solar Panels Current Measurements*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#14-solar-panels-current-measurements)
+### [*14. Solar Panels Current Measurements*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#14-solar-panels-current-measurements-1)
 
-### [*15. MCU Internal Temperature Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#15-mcu-internal-temperature-measurement)
+### [*15. MCU Internal Temperature Measurement*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#15-mcu-internal-temperature-measurement-1)
 
-### [*16. EPS-Beacon Current Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#16-eps-beacon-current-measurement)
+### [*16. EPS-Beacon Current Measurement*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#16-eps-beacon-current-measurement-1)
 
-### [*17. Main Bus Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#17-main-bus-voltage-measurement)
+### [*17. Main Bus Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#17-main-bus-voltage-measurement-1)
 
-### [*18. Solar Panels Boosts Output Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#18-solar-panels-boosts-output-voltage-measurement)
+### [*18. Solar Panels Boosts Output Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#18-solar-panels-boosts-output-voltage-measurement-1)
 
-### [*19. Regulators Actuation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#19-regulators-actuation)
+### [*19. Regulators Actuation*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#19-regulators-actuation-1)
 
-### [*20. Solar Panels Measurements Mean Calculation*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#20-solar-panels-measurements-mean-calculation)
+### [*20. Solar Panels Measurements Mean Calculation*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#20-solar-panels-measurements-mean-calculation-1)
 
-### [*21. Energy Level Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#21-energy-level-algorithm-execution)
+### [*21. Energy Level Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#21-energy-level-algorithm-execution-1)
 
-### [*22. Send data to Beacon*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#22-send-data-to-beacon)
+### [*22. Send data to Beacon*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#22-send-data-to-beacon-1)
 
-### [*23. Send data to OBDH*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#23-send-data-to-obdh)
+### [*23. Send data to OBDH*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#23-send-data-to-obdh-1)
 
-### [*24. Batteries Temperature Control Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#24-batteries-temperature)
+### [*24. Batteries Temperature Control Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#24-batteries-temperature-1)
 
-### [*25. MPPT Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#25-mppt-algorithm-execution)
+### [*25. MPPT Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#25-mppt-algorithm-execution-1)
 
 
 
