@@ -45,8 +45,6 @@
 
 <a id="1.4.2"/> 1.4.2 This block must read from the register [SYSRSTIV](http://processors.wiki.ti.com/images/f/f9/SYSRSTIV_Register_options.png) the cause of the last reset, and stored in the flash memory.
 
-<a id="1.4.3"/> 1.4.3 After update the number of times that a reset ocurred and the cause of the last reset. shall store everytime informations on the flash memory.
-
 
 #### <a id="1.5"/> 1.5 Restore the time counter
 
