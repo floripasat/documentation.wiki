@@ -42,3 +42,5 @@
 #### <a id="1.4"/> 1.4 Update the reset counter and reset cause
 
 <a id="1.4.1"/> 1.4.1 
+
+### <a id="1.5"/> 1.5 Restore the time counter
