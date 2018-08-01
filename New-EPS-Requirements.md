@@ -420,11 +420,11 @@ Defined by the team.
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 ## EPS Software Requirements
 
-### [*13. Solar Panels Voltages Measurements*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#13-solar-panels-voltages-measurements-1)
+### [*13. Solar Panels Voltages Measurements*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-13-solar-panels-voltages-measurements)
 
-### [*14. Solar Panels Current Measurements*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#14-solar-panels-current-measurements-1)
+### [*14. Solar Panels Current Measurements*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#14-solar-panels-current-measurements)
 
-### [*15. MCU Internal Temperature Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#15-mcu-internal-temperature-measurement-1)
+### [*15. MCU Internal Temperature Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#15-mcu-internal-temperature-measurement)
 
 ### [*16. EPS-Beacon Current Measurement*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#16-eps-beacon-current-measurement-1)
 
