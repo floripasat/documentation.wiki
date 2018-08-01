@@ -430,21 +430,21 @@ Defined by the team.
 
 ### [*17. Main Bus Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#17-main-bus-voltage-measurement)
 
-### [*18. Solar Panels Boosts Output Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#18-solar-panels-boosts-output-voltage-measurement-1)
+### [*18. Solar Panels Boosts Output Voltage Measurement*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-18-solar-panels-boosts-output-voltage-measurement)
 
-### [*19. Regulators Actuation*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#19-regulators-actuation-1)
+### [*19. Regulators Actuation*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-19-regulators-actuation)
 
-### [*20. Solar Panels Measurements Mean Calculation*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#20-solar-panels-measurements-mean-calculation-1)
+### [*20. Solar Panels Measurements Mean Calculation*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-20-solar-panels-measurements-mean-calculation)
 
-### [*21. Energy Level Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#21-energy-level-algorithm-execution-1)
+### [*21. Energy Level Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-21-energy-level-algorithm-execution)
 
-### [*22. Send data to Beacon*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#22-send-data-to-beacon-1)
+### [*22. Send data to Beacon*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-22-send-data-to-beacon)
 
-### [*23. Send data to OBDH*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#23-send-data-to-obdh-1)
+### [*23. Send data to OBDH*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-23-send-data-to-obdh)
 
 ### [*24. Batteries Temperature Control Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-24-batteries-temperature-control-algorithm-execution)
 
-### [*25. MPPT Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#25-mppt-algorithm-execution-1)
+### [*25. MPPT Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-25-mppt-algorithm-execution)
 
 
 
