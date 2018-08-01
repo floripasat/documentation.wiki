@@ -20,7 +20,7 @@
 
 <a id="1.3.1"/>1.3.1 The setup Hardware routine shall be able to configure and incialize all the hardware modules of the OBDH microcontroler.
 
-<a id="1.3.2"/>1.3.2 The setup hardware  shall configure and incialize the following modules:
+<a id="1.3.2"/>1.3.2 The setup hardware  shall configure and inicialize the following modules, in sequence :
 - Internal Watchdog Timer
 - External Watchdog Timer 
 - Clock 
