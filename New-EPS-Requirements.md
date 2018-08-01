@@ -70,7 +70,7 @@
 
 #### <a id="2.1"/> 2.1 Interface
 
-<a id="2.1.1"/> 2.1.1 The nergy should harvested in two rechargeable lithium-ion batteries connected in series.
+<a id="2.1.1"/> 2.1.1 The energy should harvested in two rechargeable lithium-ion batteries connected in series.
 
 <a id="2.1.2"/> 2.1.2  The batteries shall fixed on a auxiliary board called battery board.
 
