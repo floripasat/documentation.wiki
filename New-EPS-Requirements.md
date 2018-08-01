@@ -20,9 +20,9 @@
 
 ### [*6. Boost Converters*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-6-boost-converters)
 
-### [*7. Power Buses*](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#-7-power-buses)
+### [*7. Power Buses*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-7-power-buses)
 
-### [*8. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-7-heater-control-circuits)
+### [*8. Heater Control Circuits*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-8-heater-control-circuits)
 
 ### [*9. Batteries Control Circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-9-batteries-control-circuit)
 
