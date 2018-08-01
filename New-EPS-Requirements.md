@@ -70,7 +70,7 @@
 
 #### <a id="2.1"/> 2.1 Interface
 
-<a id="2.1.1"/> 2.1.1 The energy should harvested in two rechargeable lithium-ion batteries connected in series.
+<a id="2.1.1"/> 2.1.1 The nergy should harvested in two rechargeable lithium-ion batteries connected in series.
 
 <a id="2.1.2"/> 2.1.2  The batteries shall fixed on a auxiliary board called battery board.
 
@@ -406,8 +406,6 @@ Defined by the team.
 <a id="11.4.3"/> 11.4.3 The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
-## EPS Software Requirements
-
 
 #### <a id="12"/> 12 Connectors
 
@@ -453,7 +451,7 @@ Defined by the team.
 
 
 
-### 13. Solar Panels Voltages Measurements
+### <a id="13"/> 13. Solar Panels Voltages Measurements
 
 <a id="13.1"/> 13.1 The EPS MCU shall read from the internal ADC module, the voltage provided by solar panels.
 
@@ -461,7 +459,7 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 14. Solar Panels Current Measurements
+### <a id="14"/> 14. Solar Panels Current Measurements
 
 <a id="14.1"/> 14.1 The EPS MCU shall read from the internal ADC module, the current provided by solar panels.
 
@@ -469,7 +467,7 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 15. MCU Internal Temperature Measurement
+### <a id="15"/> 15. MCU Internal Temperature Measurement
 
 <a id="15.1"/> 15.1 The EPS MCU shall read from the internal ADC module, the  temperature  provided by the MCU internal temperature sensor
 
@@ -477,7 +475,7 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 16. EPS-Beacon Current Measurement
+### <a id="16"/> 16. EPS-Beacon Current Measurement
 
 <a id="16.1"/> 16.1 The EPS MCU shall read from internal ADC module, the voltage proportional to the EPS-Beacon regulator output current.
 
@@ -485,7 +483,7 @@ Defined by the team.
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 17. Main Bus Voltage Measurement
+### <a id="17"/> 17. Main Bus Voltage Measurement
 
 <a id="17.1"/> 17.1 The EPS MCU shall read from internal ADC module, the voltage provided by the Main Bus Voltage.
 
@@ -493,7 +491,7 @@ Defined by the team.
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 18. Solar Panels Boosts Output Voltage Measurement
+### <a id="18"/> 18. Solar Panels Boosts Output Voltage Measurement
 
 <a id="18.1"/> 18.1 The EPS MCU shall read from internal ADC module, the voltage provided by the Solar Panels Boosts.
 
@@ -501,7 +499,7 @@ Defined by the team.
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 19. Regulators Actuation
+### <a id="19"/> 19. Regulators Actuation
 
 <a id="19.1"/> 19.1 The EPS MCU must be able to activate and deactivate the OBDH regulator through the pin P1.2.
 
@@ -509,7 +507,7 @@ Defined by the team.
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 20. Solar Panels Measurements Mean Calculation
+### <a id="11"/> 20. Solar Panels Measurements Mean Calculation
 
 <a id="20.1"/> 20.1 The EPS MCU shall calculate every 1 second, the mean of the solar panels voltage, with a sample of 10 values.
 
@@ -517,7 +515,7 @@ Defined by the team.
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 21. Energy Level Algorithm Execution
+### <a id="21"/> 21. Energy Level Algorithm Execution
 
 <a id="21.1"/> 21.1 The EPS MCU shall have an algorithm to control the power consumption of the satellite on different levels of battery charge.
 
@@ -576,7 +574,7 @@ When battery charge is increasing:
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 22. Send data to Beacon
+### <a id="22"/> 22. Send data to Beacon
 
 <a id="22.1"/> 22.1 The EPS MCU shall have send a packet of data to Beacon, every 10 seconds
 
@@ -605,7 +603,7 @@ When battery charge is increasing:
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 23. Send data to OBDH
+### <a id="23"/> 23. Send data to OBDH
 
 <a id="23.1"/> 23.1 The EPS MCU shall have send a packet of data to OBDH, always when the OBDH send a request.
 
@@ -635,7 +633,7 @@ When battery charge is increasing:
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### 24. Batteries Temperature Control Algorithm Execution
+### <a id="24"/> 24. Batteries Temperature Control Algorithm Execution
 
 <a id="24.1"/> 24.1 The EPS MCU shall have an algorithim to control the batteries temperatures.
 
@@ -645,7 +643,7 @@ When battery charge is increasing:
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
  
-### 25. MPPT Algorithm Execution
+### <a id="25"/> 25. MPPT Algorithm Execution
 
 <a id="25.1"/> 25.1 The EPS microcontroller shall provide PWM signals to control the step-up converter. The period of the signals must be 2 us ± 5%. The duty cycles must not differ from the desired value by more than 5%.
 
