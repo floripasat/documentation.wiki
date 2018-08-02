@@ -48,7 +48,7 @@
 
 #### <a id="1.5"/> 1.5 Restore the time counter
 
-<a id="1.5.1"/> 1.5.2 The OBDH should redeem the last value of the time counter after a reset.
+<a id="1.5.1"/> 1.5.1 The OBDH should redeem the last value of the time counter after a reset.
 
 ### 2. IMU
  
