@@ -192,7 +192,7 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### <a id="5"/> 5 Voltage Regulators
+### <a id="5"/> 5. Voltage Regulators
 
 #### <a id="5.1"/> 5.1 Beacon MCU and Antenna deployment system:
 
@@ -243,7 +243,7 @@ Defined by the team.
 
 
 
-### <a id="6"/> 6 Boost Converters
+### <a id="6"/> 6. Boost Converters
 
 <a id="6.1"/> 6.1 The system shall have three units, each one for each couple of solar panels.
 
@@ -255,7 +255,7 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### <a id="7"/> 7 Power Buses
+### <a id="7"/> 7. Power Buses
 
 <a id="7.1"/> 7.1 The EPS shall have 7 power buses as shows below:
 
@@ -267,7 +267,7 @@ Defined by the team.
 *	OBDH/Transceiver radio/solar panel sensors (3V3 ± 200 mV/1A);
 *	RUSH (5V ± 200 mV/3A).
 
-### <a id="8"/> 8 Heater Control Circuits
+### <a id="8"/> 8. Heater Control Circuits
 
 <a id="8.1"/> 8.1 Should have a system to control the batteries temperature within ± 2 ºC steady state errpr from the set point.
 
@@ -294,7 +294,7 @@ Defined by the team.
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 
-### <a id="9"/> 9 Batteries Control Circuit
+### <a id="9"/> 9. Batteries Control Circuit
 
 <a id="9.1"/> 9.1 Chip
 
@@ -325,7 +325,7 @@ Defined by the team.
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
 
-### <a id="10"/> 10 Microcontroller
+### <a id="10"/> 10. Microcontroller
 
 <a id="10.1"/> 10.1 The follow itens shows the requirements of the microcontroller:
 * Low Power 16-Bit RISC CPU
@@ -349,7 +349,7 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### <a id="11"/> 11 Measurement Circuit
+### <a id="11"/> 11. Measurement Circuit
 
 #### <a id="11.1"/> 11.1 Solar Panel Current 
 
@@ -408,17 +408,91 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-### <a id="12"/> 12 Connectors
+<a id="12.1"/> 12.1 Remove Before Flight Connector
 
-<a id="12.1"/> 12.1 Before Flight Connector
+<a id="12.1.1"/> 12.1.1 The sattelite should use a Remove Before Flight using 4-pin Header Picoblade connectors and connected as shown below:
+ 
+- Pin 1: +RBF (Connected to +Vbat)
+- Pin 2: +RBF (Connected to +Vbat)
+- Pin 3: -RBF (Connected to mosfet gate)
+- Pin 4: -RBF (Connected to mosfet gate)
 
-<a id="12.2"/> 12.2 RTD Connector (1 and 2)
+
+<a id="12.2"/> 12.2 RTD Connectors
+
+<a id="12.2.1"/> 12.2.1 The sattelite should use a RTD1 using 8-pin Header Picoblade connectors and connected as shown below:
+
+- Pin 1: RTD6 (RTD6 positive connection)
+- Pin 2: RTD common (RTD negative connection)
+- Pin 3: RTD2 (RTD2 positive connection)
+- Pin 4: RTD common (RTD negative connection)
+- Pin 5: RTD3 (RTD3 positive connection)
+- Pin 6: RTD common (RTD negative connection)
+- Pin 7: NTC (Batteries charger NTC connection)
+- Pin 8: RTD common (RTD negative connection)
+
+
+<a id="12.2.2"/> 12.2.2 The sattelite should use a RTD2 using 8-pin Header Picoblade connectors and connected as shown below:
+
+- Pin 1: RTD0 (RTD0 positive connection)
+- Pin 2: RTD common (RTD negative connection)
+- Pin 3: RTD1 (RTD1 positive connection)
+- Pin 4: RTD common (RTD negative connection)
+- Pin 5: RTD4 (RTD4 positive connection)
+- Pin 6: RTD common (RTD negative connection)
+- Pin 7: RTD5 (RTD5 positive connection)
+- Pin 8: RTD common (RTD negative connection)
+
 
 <a id="12.3"/> 12.3 PC104 Connector
 
+<a id="12.3.1"/> 12.3.1 The sattelite should use a PC104 connector to connect to another boards and connected as shown below:
 
+
+#### H1 (internal)
+- Pin 1: GND
+- Pin 2: GND
+- Pin 3: GND
+- Pin 4: GND
+- Pin 10: Beacon PA regulator enable
+- Pin 12: Main Radio PA regulator enable 
+- Pin 29: GND
+- Pin 30: GND
+- Pin 31: GND
+- Pin 32: GND
+- Pin 41: BUS0 SDA
+- Pin 43: BUS0 SCL 
+- Pin 45: OBDH regulator output 
+- Pin 46: OBDH regulator output
+- Pin 47: Payload regulator output
+- Pin 48: Payload regulator output 
+- Pin 49: Main radio PA regulator output
+- Pin 50: Main radio PA regulator output 
+- Pin 51: Beacon PA regulator output 
+- Pin 52: Beacon PA regulator output
+
+#### H2 (external)
+
+- Pin 1: GND
+- Pin 2: GND
+- Pin 3: GND
+- Pin 4: GND
+- Pin 5: BUS6
+- Pin 25: Payload regulator output 
+- Pin 26: Payload regulator output 
+- Pin 27: EPS-Beacon regulator output 
+- Pin 28: EPS-Beacon regulator output 
+- Pin 29: GND
+- Pin 30: GND
+- Pin 31: GND
+- Pin 32: GND
+- Pin 35: Antenna regulator output
+- Pin 36: Antenna regulator output  
+- Pin 45: Main power bus 
+- Pin 46: Main power bus 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+
 ## EPS Software Requirements
 
 ### [*13. Solar Panels Voltages Measurements*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-13-solar-panels-voltages-measurements)
