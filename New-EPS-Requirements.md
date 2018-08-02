@@ -30,9 +30,9 @@
 
 ### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-11-measurement-circuit)
 
-### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#eps-software-requirements-1)
+### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#connectors)
 
-## [EPS Software Requirements](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#eps-software-requirements-2)
+## [EPS Software Requirements](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#eps-software-requirements-1)
 
 ### 1. Batteries Charge Board
 
