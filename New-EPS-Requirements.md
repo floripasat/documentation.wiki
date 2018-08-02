@@ -1,6 +1,4 @@
-## New Mission Requirements EPS
-
-
+## EPS Hardware Requirements
 
 *Legend:*
 *- M: Must Have*
