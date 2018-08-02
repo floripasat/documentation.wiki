@@ -32,7 +32,7 @@
 
 ### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-12-connectors)
 
-## [EPS Software Requirements](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#eps-software-requirements)
+## [EPS Software Requirements](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#eps-software-requirements-2)
 
 ### 1. Batteries Charge Board
 
@@ -408,7 +408,7 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-#### <a id="12"/> 12 Connectors
+### <a id="12"/> 12 Connectors
 
 <a id="12.1"/> 12.1 Before Flight Connector
 
