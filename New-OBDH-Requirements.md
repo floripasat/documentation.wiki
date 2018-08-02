@@ -58,22 +58,25 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="1.5.1"/> 1.5.1 The OBDH should redeem the last value of the time counter after a reset.
 
-### 2. Microcontroller
 
-<a id="2.1"/> 2.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
+### 2. IMU
 
-### 3. IMU
+<a id="2.1"/> 2.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Precossor (DMP).
 
-<a id="3.1"/> 3.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Precossor (DMP).
+<a id="2.2"/> 2.2 Should transfer Data to microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
 
-<a id="3.2"/> 3.2 Should transfer Data to microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
+<a id="2.3"/> 2.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
 
-<a id="3.3"/> 3.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
+<a id="2.4"/> 2.4 The scale of gyroscope should be ±250.
 
-<a id="3.4"/> 3.4 The scale of gyroscope should be ±250.
+<a id="2.5"/> 2.5 The scale of accelerometer should be ±16.
 
-<a id="3.5"/> 3.5 The scale of accelerometer should be ±16.
+<a id="2.6"/> 2.6 The scale of magnetometer should be ±4800μT.
 
-<a id="3.6"/> 3.6 The scale of magnetometer should be ±4800μT.
+<a id="2.7"/> 2.7 The VDD operating range could be 3.4 V ro 3.6 V.
 
-<a id="3.7"/> 3.7 The VDD operating range could be 3.4 V ro 3.6 V.
+
+### 3. Microcontroller
+
+<a id="3.1"/> 3.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
+
