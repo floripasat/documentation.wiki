@@ -45,7 +45,7 @@ This structures can be viewed in [here](https://github.com/floripasat/obdh/wiki/
 
 <a id="1.3.6"/>1.3.6 The ADC module should have the following behavior: [click here](https://github.com/floripasat/obdh/wiki/Software#adc-configuration)
 
-<a id="1.3.7"/>1.3.7 The GPIO must be set as follows: [click here](https://github.com/floripasat/obdh/wiki/Software#other-gpio-configuration)
+<a id="1.3.7"/>1.3.7 The GPIO must be set as follows: [click here](https://github.com/floripasat/obdh/wiki/Software#other-gpio-configuration) (não completo)
 
 #### <a id="1.4"/> 1.4 Update the reset counter and reset cause
 
