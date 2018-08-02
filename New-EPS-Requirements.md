@@ -448,10 +448,6 @@ Defined by the team.
 ### [*25. MPPT Algorithm Execution*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-25-mppt-algorithm-execution)
 
 
-
-
-
-
 ### <a id="13"/> 13. Solar Panels Voltages Measurements
 
 <a id="13.1"/> 13.1 The EPS MCU shall read from the internal ADC module, the voltage provided by solar panels.
