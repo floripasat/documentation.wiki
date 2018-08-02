@@ -30,7 +30,7 @@
 
 ### [*11. Measurement-circuit*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-11-measurement-circuit)
 
-### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#connectors)
+### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-12-connectors)
 
 ## [EPS Software Requirements](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#eps-software-requirements-1)
 
