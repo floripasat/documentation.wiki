@@ -4,4 +4,4 @@
 
 <a id="1.2"/> 1.2 The width of the satellite should be 100.0±0.1 mm for the x, y and z axes.
 
-<a id="1.3"/> 1.3
+<a id="1.3"/> 1.3 The width ...
