@@ -408,7 +408,7 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-<a id="12.2"/> 12.2 RTD Connectors
+### <a id="12"/> 12. Connectors
 
 #### <a id="12.1"/> 12.1 Remove Before Flight Connector
 
