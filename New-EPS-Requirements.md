@@ -53,7 +53,7 @@
 
 <a id="1.2.1"/> 1.2.1 The voltage output typical of this board should be 9.4 V with a +/- 1% Voltage Accuracy as shows on [this table](https://github.com/floripasat/eps/wiki/External-Hardware#batteries-charger).[M]
 
-<a id="1.2.2"/> 1.2.2 The current output typical of this board should be 1.52 A and don't be less then 1.385 neighter bigger then 1.677 A. [M]
+<a id="1.2.2"/> 1.2.2 The current output typical of this board should be 1.52 A and don't be less than 1.385 neither bigger than 1.677 A. [M]
 
 
 #### <a id="1.3"/> 1.3 Mechanical Characteristics
