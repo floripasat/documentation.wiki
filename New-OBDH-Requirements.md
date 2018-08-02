@@ -14,7 +14,15 @@
 
 <a id="1.1"/> 1.1 The Boot must be the first routine when the OBDH is turned on.
 
-<a id="1.2"/> 1.2 The Boot shall have the following structure [click here](https://github.com/floripasat/obdh/wiki/Software-diagrams#boot)
+<a id="1.2"/> 1.2 The Boot shall have the following structure, in execution order:
+
+- Setup Hardware.
+- Update the reset counter and reset cause.
+- Restore the time counter
+
+This structures can be viewed in [here](https://github.com/floripasat/obdh/wiki/Software-diagrams).
+
+
 
 #### <a id="1.3"/> 1.3 Setup Hardware:
 
