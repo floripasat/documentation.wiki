@@ -18,7 +18,7 @@
 
 - Setup Hardware.
 - Update the reset counter and reset cause.
-- Restore the time counter
+- Restore the time counter.
 
 
 These structures can be visualized [here](https://github.com/floripasat/obdh/wiki/Software-diagrams).
