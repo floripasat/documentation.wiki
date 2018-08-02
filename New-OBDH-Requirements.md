@@ -20,7 +20,8 @@
 - Update the reset counter and reset cause.
 - Restore the time counter
 
-This structures can be viewed in [here](https://github.com/floripasat/obdh/wiki/Software-diagrams).
+
+These structures can be visualized [here](https://github.com/floripasat/obdh/wiki/Software-diagrams).
 
 
 
