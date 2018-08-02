@@ -52,7 +52,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="1.4.1"/> 1.4.1 The OBDH should count the number of times that a reset occurred, and store in the flash memory.
 
-<a id="1.4.2"/> 1.4.2 The OBDH should identify what the cause of the reset based on this [table].(https://github.com/floripasat/obdh/wiki/Software#reset-cause-and-counter). 
+<a id="1.4.2"/> 1.4.2 The OBDH should identify what the cause of the reset based on this [table](https://github.com/floripasat/obdh/wiki/Software#reset-cause-and-counter). 
 
 #### <a id="1.5"/> 1.5 Restore the time counter
 
