@@ -408,7 +408,9 @@ Defined by the team.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
 
-<a id="12.1"/> 12.1 Remove Before Flight Connector
+<a id="12.2"/> 12.2 RTD Connectors
+
+#### <a id="12.1"/> 12.1 Remove Before Flight Connector
 
 <a id="12.1.1"/> 12.1.1 The sattelite should use a Remove Before Flight using 4-pin Header Picoblade connectors and connected as shown below:
  
@@ -418,7 +420,7 @@ Defined by the team.
 - Pin 4: -RBF (Connected to mosfet gate)
 
 
-<a id="12.2"/> 12.2 RTD Connectors
+#### <a id="12.2"/> 12.2 RTD Connectors
 
 <a id="12.2.1"/> 12.2.1 The sattelite should use a RTD1 using 8-pin Header Picoblade connectors and connected as shown below:
 
@@ -444,7 +446,7 @@ Defined by the team.
 - Pin 8: RTD common (RTD negative connection)
 
 
-<a id="12.3"/> 12.3 PC104 Connector
+#### <a id="12.3"/> 12.3 PC104 Connector
 
 <a id="12.3.1"/> 12.3.1 The sattelite should use a PC104 connector to connect to another boards and connected as shown below:
 
