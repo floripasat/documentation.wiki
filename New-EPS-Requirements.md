@@ -1,4 +1,6 @@
-## EPS Software Requirements
+## New Mission Requirements EPS
+
+
 
 *Legend:*
 *- M: Must Have*
@@ -65,7 +67,7 @@
 -	Pin 3: PGND (Power Ground) 
 -	Pin 4: PGND (Power Ground) 
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### 2. Batteries Board
 
@@ -114,7 +116,7 @@
 <a id="2.3.3"/> 2.3.3 A mechanical holder shall placed over the batteries and screwed to the board.
 
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### 3. Solar Panel
 
@@ -158,7 +160,7 @@ Defined by the team.
 
 <a id="3.2.11"/> 3.2.11 Three of six solar panels should have magnetorquers each one will pull a maximum of 100 mA totalizing 300 mA.
 
-<a id="3.2.12"/> 3.2.12 EPS shall have an independent circuit to control the step-up converter to charge the batteries from the solar panels in case the microcontroller fails ([Requirement 10.2](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#10.2)). The frequency of the PWM signal generated should be 500 kHz ± 5% and the duty cycle 58% ± 5%
+<a id="3.2.12"/> 3.2.12 EPS shall have an independent circuit to control the step-up converter to charge the batteries from the solar panels in case the microcontroller fails ([Requirement 10.2](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements10.2)). The frequency of the PWM signal generated should be 500 kHz ± 5% and the duty cycle 58% ± 5%
 
 #### <a id="3.3"/> 3.3 Mechanical Characteristics
 
@@ -168,7 +170,7 @@ Defined by the team.
 
 <a id="3.3.3"/> 3.3.3 Solar panels shall be fixed in structure using 4 screws per solar panel.
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### 4. Kill Switches
 
@@ -190,7 +192,7 @@ Defined by the team.
 
 <a id="4.4.1"/> 4.4.1 The RBF pin shall cut all power to the satellite once it is inserted into the satellite.
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="5"/> 5. Voltage Regulators
 
@@ -216,7 +218,7 @@ Defined by the team.
 
 <a id="5.2.2"/> 5.2.2 This regulator should be enabled or disabled by EPS.
 
-<a id="5.2.3"/> 5.2.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.7).
+<a id="5.2.3"/> 5.2.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.7).
 
 #### <a id="5.3"/> 5.3 OBDH and the main radio
 
@@ -224,7 +226,7 @@ Defined by the team.
 
 <a id="5.3.2"/> 5.3.2 This regulators should be enabled or disabled by EPS.
 
-<a id="5.3.3"/> 5.3.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.7).
+<a id="5.3.3"/> 5.3.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.7).
 
 #### <a id="5.4"/> 5.4 Power Amplifiers
 
@@ -232,13 +234,13 @@ Defined by the team.
 
 <a id="5.4.2"/> 5.4.2 This regulators should be enabled or disabled by EPS.
 
-<a id="5.4.3"/> 5.4.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#5.1.7).
+<a id="5.4.3"/> 5.4.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.7).
 
 <a id="5.4.4"/> 5.4.4  The Beacon MCU should controls its PA regulator enable/disable function and the OBDH MCU should controls the main radio PA regulator enable/disable function.
 
 
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 
 
@@ -253,7 +255,7 @@ Defined by the team.
 
 <a id="6.4"/> 6.4 To redundancy, the PCB could have a timer to generate a fixed PWM for the MPPT circuit.
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="7"/> 7. Power Buses
 
@@ -291,7 +293,7 @@ Defined by the team.
 - Pin 5 and Pin 6: Vmain_powe(Heater 2 positive connection)
 - Pin 7 and Pin 8: Heater2 (Heater 2 negative connection)
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 
 ### <a id="9"/> 9. Batteries Control Circuit
@@ -322,7 +324,7 @@ Defined by the team.
 
 
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 
 ### <a id="10"/> 10. Microcontroller
@@ -347,7 +349,7 @@ Defined by the team.
 
 <a id="10.2"/> 10.2 The EPS microcontroller shall provide PWM signals to control the step-up converter. The period of the signals must be 2 us ± 5%. The duty cycles must not differ from the desired value by more than 5%.
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="11"/> 11. Measurement Circuit
 
@@ -399,14 +401,14 @@ Defined by the team.
 
 #### <a id="11.5"/> 11.5 Main Power Bus Voltage 
 
-<a id="11.4.1"/> 11.4.1 Should be similar than [Boos Output Voltage](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#11.4.1)
+<a id="11.4.1"/> 11.4.1 Should be similar than [Boos Output Voltage](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements11.4.1)
 
 <a id="11.4.2"/> 11.4.2 The main power bus shall have a voltage adaptation system for measurements with an error of no more than 1.5%.
 
 
 <a id="11.4.3"/> 11.4.3 The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="12"/> 12. Connectors
 
@@ -493,7 +495,7 @@ Defined by the team.
 - Pin 45: Main power bus 
 - Pin 46: Main power bus 
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ## EPS Software Requirements
 
@@ -530,7 +532,7 @@ Defined by the team.
 
 <a id="13.2"/> 13.2 This read shall happen every 100 milliseconds.
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="14"/> 14. Solar Panels Current Measurements
 
@@ -538,7 +540,7 @@ Defined by the team.
 
 <a id="14.2"/> 14.2 This read shall happen every 100 milliseconds.
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="15"/> 15. MCU Internal Temperature Measurement
 
@@ -546,7 +548,7 @@ Defined by the team.
 
 <a id="15.2"/> 15.2 This read shall happen every 1 second. 
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="16"/> 16. EPS-Beacon Current Measurement
 
@@ -554,7 +556,7 @@ Defined by the team.
 
 <a id="16.2"/> 16.2 This read shall happen every 1 second.
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="17"/> 17. Main Bus Voltage Measurement
 
@@ -562,7 +564,7 @@ Defined by the team.
 
 <a id="17.2"/> 17.2 This read shall happen every 1 second.
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="18"/> 18. Solar Panels Boosts Output Voltage Measurement
 
@@ -570,7 +572,7 @@ Defined by the team.
 
 <a id="18.2"/> 18.2 This read shall happen every 1 second.
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="19"/> 19. Regulators Actuation
 
@@ -578,7 +580,7 @@ Defined by the team.
 
 <a id="19.2"/> 19.2 The EPS MCU must be able to activate and deactivate the payload regulator through the pin P1.3.
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="11"/> 20. Solar Panels Measurements Mean Calculation
 
@@ -586,7 +588,7 @@ Defined by the team.
 
 <a id="20.2"/> 20.2 The EPS MCU shall calculate every 1 second, the mean of the solar panels current, with a sample of 10 values.
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="21"/> 21. Energy Level Algorithm Execution
 
@@ -645,7 +647,7 @@ When battery charge is increasing:
   -  OBDH Regulator: OFF 
   -  Payload Regulator: OFF 
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="22"/> 22. Send data to Beacon
 
@@ -674,7 +676,7 @@ When battery charge is increasing:
 
 
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="23"/> 23. Send data to OBDH
 
@@ -704,7 +706,7 @@ When battery charge is increasing:
 
  
 
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 ### <a id="24"/> 24. Batteries Temperature Control Algorithm Execution
 
@@ -714,7 +716,7 @@ When battery charge is increasing:
 
 <a id="24.3"/> 24.3 The EPS shall provide PWM signals to control the battery heating system. The period of the PWM signals must be 20 ms ± 1ms and the duty cycles should not differ from the desired value by more than 1%.
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
  
 ### <a id="25"/> 25. MPPT Algorithm Execution
 
@@ -722,4 +724,4 @@ When battery charge is increasing:
 
 <a id="25.2"/> 25.2 The EPS MCU shall have an algorithim to control the duty cycles of the PWM signal, depending on current and voltage of the solar panels to have the maximum power point.
  
-[Back to Top](https://github.com/floripasat/documentation/wiki/New-Mission-Requirements-EPS#)
+[Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
