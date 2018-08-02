@@ -32,6 +32,7 @@
 
 ### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-12-connectors)
 
+###[Software](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-12-connectors)
 
 ### 1. Batteries Charge Board
 
