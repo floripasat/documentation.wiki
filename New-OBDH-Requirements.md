@@ -61,6 +61,33 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 ### 2. Deploy Antenna
 
+<a id="2.1"/> 2.1 The OBDH should start the deploy antenna routine, after the boot.
+
+<a id="2.1"/> 2.1 The Deploy Antena should execute in order three tasks:
+ - Verify deployment status block
+ - Hybernate block
+ - Start deploy block
+
+These structures can be visualized [here](https://github.com/floripasat/obdh/wiki/Software-diagrams).
+
+#### <a id="2.2"/> 2.2 "Verify deployment status" should have the following requirements:
+
+<a id="2.2.1"/> 2.2.1 This Block should ensure that the deploy antenna process occurs just one time, in the entire mission.
+
+<a id="2.2.2"/> 2.2.2 If the deploy antenna process already occurred, the hibernate and the deployment process must be ignored.
+
+
+#### <a id="2.3"/> 2.3 "Hibernate" should have the following requirements:
+
+<a id="2.3.1"/> 2.3.1 In this block the OBDH should enter in Low Power Mode.
+
+<a id="2.3.2"/> 2.3.2 The OBDH should stays in hibernate mode for 45 minutes.
+
+
+#### <a id="2.4"/> 2.4 "Start deploy" should have the following requirements:
+
+<a id="2.4.1"/> 2.4.1 This block should ensure that, the four antennas will be deployed.
+
 
 ### 3. IMU
 
