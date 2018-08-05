@@ -10,7 +10,7 @@
 
 ### [*1. Boot*](https://github.com/floripasat/obdh/wiki/Software#boot)
 ### [*2. Deploy Antenna*](https://github.com/floripasat/obdh/wiki/Software#deploy-antenna)
-### [*3 Create tasks] (https://github.com/floripasat/obdh/wiki/Software#tasks)
+### [*3. Create tasks*](https://github.com/floripasat/obdh/wiki/Software#tasks)
 
 ### 1. Boot
 
