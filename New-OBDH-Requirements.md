@@ -10,7 +10,7 @@
 
 ### [*1. Boot*](https://github.com/floripasat/obdh/wiki/Software#boot)
 ### [*2. Deploy Antenna*](https://github.com/floripasat/obdh/wiki/Software#deploy-antenna)
-### [*3. Create tasks*](https://github.com/floripasat/obdh/wiki/Software#tasks)
+### [*3. Tasks*](https://github.com/floripasat/obdh/wiki/Software#tasks)
 
 ### 1. Boot
 
@@ -88,6 +88,31 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 #### <a id="2.4"/> 2.4 "Start deploy" should have the following requirements:
 
 <a id="2.4.1"/> 2.4.1 This block should ensure that, the four antennas will be deployed.
+
+### 3. Tasks
+
+#### <a id="3.1"/> 3.1 The Watchdog timer Task should have the following requirements:
+
+<a id="3.1.1"/> 3.1.1 This task should reset the counter of the internal and external watchdog timer.
+
+#### <a id="3.2"/> 3.2 The Housekeeping task should have the following requirements:(not completed)
+
+<a id="3.2.1"/> 3.2.1 Should read the following informations:
+
+- MCU temperature
+- Supply Voltage
+- Supply Current
+- Fault Flags
+- Reset Counter
+- Time Counter
+
+<a id="3.2.2"/> 3.2.2 Should update the time counting.
+
+<a id="3.2.3"/> 3.2.3 Should receive the Modules Status.
+
+<a id="3.2.4"/> 3.2.4 Should send acquired data through queues to be stored in memory.
+
+
 
 
 ### 4. IMU
