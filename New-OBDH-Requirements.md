@@ -175,30 +175,31 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="4.5"/> 4.5 This time counter shoud be stored in a non-volatile memory, to be recovered when a reset occurs.
 
 
-### 5. IMU
+### 5. Memory Organization
 
-<a id="5.1"/> 4.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Precossor (DMP).
-
-<a id="5.2"/> 4.2 Should transfer Data to microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
-
-<a id="5.3"/> 4.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
-
-<a id="5.4"/> 5.4 The scale of gyroscope should be ±250.
-
-<a id="5.5"/> 5.5 The scale of accelerometer should be ±16.
-
-<a id="5.6"/> 5.6 The scale of magnetometer should be ±4800μT.
-
-<a id="5.7"/> 5.7 The VDD operating range could be 3.4 V ro 3.6 V.
+<a id="5.1"/> 5.1 The Non-volatile memory should have the following [structure](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
 
 
-### 6. Microcontroller
+### 6. IMU
 
-<a id="6.1"/> 6.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
+<a id="6.1"/> 6.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Precossor (DMP).
 
-### 7. Memory Organization
+<a id="6.2"/> 6.2 Should transfer Data to microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
 
-<a id="7.1"/> 7.1 The Non-volatile memory should have the following [structure](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
+<a id="6.3"/> 6.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
+
+<a id="6.4"/> 6.4 The scale of gyroscope should be ±250.
+
+<a id="6.5"/> 6.5 The scale of accelerometer should be ±16.
+
+<a id="6.6"/> 6.6 The scale of magnetometer should be ±4800μT.
+
+<a id="6.7"/> 6.7 The VDD operating range could be 3.4 V ro 3.6 V.
+
+
+### 7. Microcontroller
+
+<a id="7.1"/> 7.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
 
 
 
