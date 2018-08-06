@@ -172,8 +172,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="4.4"/> 4.4 Once the position reach the last address of Segment B, the next write should occurs in the beginning of the segment, composing a circular memory.
 
-<a id="4.5"/> 4.5 This time counter shoud be stored in a non-volatile memory. To be recovered when a reset occurs.
-
+<a id="4.5"/> 4.5 This time counter shoud be stored in a non-volatile memory, to be recovered when a reset occurs.
 
 
 ### 5. IMU
