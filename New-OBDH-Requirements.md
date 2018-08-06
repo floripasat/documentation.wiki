@@ -113,9 +113,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.2.2"/> 3.2.2 Should update the time counting.
 
-<a id="3.2.3"/> 3.2.3 Should receive the Modules Status.
-
-<a id="3.2.4"/> 3.2.4 Should send acquired data through queues to be stored in memory.
+<a id="3.2.3"/> 3.2.3 Should send acquired data through queues to be stored in memory.
 
 
 
