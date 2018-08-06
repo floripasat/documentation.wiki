@@ -144,6 +144,24 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.3.3"/> 3.3.3 Should send the EPS data package in the memory.
 
+#### <a id="3.3.4"/> 3.3.4 The Sun Sensor Current Measure task should have the following requirements:
+
+<a id="3.3.4.1"/> 3.3.4.1. The OBDH should have a Current Sensing module composed by three Rail to Rail Op Amps ([TLV341AIDBVR](http://www.ti.com/lit/ds/symlink/tlv341.pdf)) for the sun sensors readings and a Current Sense amplifier ([MAX9934TAUA+](http://www.digikey.com/product-detail/en/maxim-integrated/MAX9934TAUA-/MAX9934TAUA--ND/2239130)) for the OBDH total current consumption.
+
+<a id="3.3.4.2"/> 3.3.4.2. The OBDH shall read the Solar Panels Currents over a SPI interface (SPI_1).
+
+<a id="3.3.4.3"/> 3.3.4.3. It shall also read the temperature and the sun sensors of each of the three Solar Panels.
+
+<a id="3.3.4.3.1"/> 3.3.4.3.1 Each Solar Panel should have an 1-axis gyroscope, a sun sensor and a temperature sensor.
+
+<a id="3.3.4.4"/> 3.3.4.4. It shall have a measurement reading every 30 seconds.
+
+<a id="3.3.4.5"/> 3.3.4.5. The currents shall be measured by the MAX9934TAUA+ current sense amplifier in the EPS board. 
+
+<a id="3.3.4.5.1"/> 3.3.4.5.1. The MAX9934TAUA+ should work between 2.5 to 3.6V.
+
+<a id="3.3.4.5.2"/> 3.3.4.5.2. The MAX9934TAUA+ gain should be 25µA/mV.
+
 ### 4. Time Counter
 
 <a id="4.1"/> 4.1 The OBDH should have a 32-bit counter allocated in the Memory Segment B of microcontroller.
