@@ -140,7 +140,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.3.2"/> 3.3.2 Should update the energy level of the satellite.
 
-<a id="3.3.3"/> 3.3.3 Should send the EPS data package for the memory.
+<a id="3.3.3"/> 3.3.3 Should send the EPS data package in the memory.
 
 
 
