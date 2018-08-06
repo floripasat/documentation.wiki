@@ -99,12 +99,17 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.2.1"/> 3.2.1 Should read the following informations:
 
-- MCU temperature
-- Supply Voltage
-- Supply Current
-- Fault Flags
-- Reset Counter
-- Time Counter
+* MCU temperature
+* Supply Voltage
+* Supply Current
+* Clock Fault Flags
+* Reset Cause
+* System modules status:
+
+  - EPS status
+  - Payload's Status
+  - Memory status
+  - IMU status
 
 <a id="3.2.2"/> 3.2.2 Should update the time counting.
 
