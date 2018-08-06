@@ -95,7 +95,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.1.1"/> 3.1.1 This task should reset the counter of the internal and external watchdog timer.
 
-#### <a id="3.2"/> 3.2 The Housekeeping task should have the following requirements:(not completed)
+#### <a id="3.2"/> 3.2 The Housekeeping task should have the following requirements:
 
 <a id="3.2.1"/> 3.2.1 Should read the following informations:
 
