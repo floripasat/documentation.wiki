@@ -11,6 +11,8 @@
 ### [*1. Boot*](https://github.com/floripasat/obdh/wiki/Software#boot)
 ### [*2. Deploy Antenna*](https://github.com/floripasat/obdh/wiki/Software#deploy-antenna)
 ### [*3. Tasks*](https://github.com/floripasat/obdh/wiki/Software#tasks)
+### [*4. Time Counter*](https://github.com/floripasat/obdh/wiki/Software#time-counter)
+
 
 ### 1. Boot
 
@@ -142,32 +144,44 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.3.3"/> 3.3.3 Should send the EPS data package in the memory.
 
+### 4. Time Counter
+
+<a id="4.1"/> 4.1 The OBDH should have a 32-bit counter allocated in the Memory Segment B of microcontroller.
+
+<a id="4.2"/> 4.2 This counter should be incremented each time that a minute is completed.
+
+<a id="4.3"/> 4.3 The counter (4 bytes) should be stored along 32 sequential positions of the Segment B (128 bytes).
+
+<a id="4.4"/> 4.4 Once the position reach the last address of Segment B, the next write should occurs in the beginning of the segment, composing a circular memory.
+
+<a id="4.5"/> 4.5 This time counter shoud be stored in a non-volatile memory. To be recovered when a reset occurs.
 
 
-### 4. IMU
 
-<a id="4.1"/> 4.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Precossor (DMP).
+### 5. IMU
 
-<a id="4.2"/> 4.2 Should transfer Data to microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
+<a id="5.1"/> 4.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Precossor (DMP).
 
-<a id="4.3"/> 4.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
+<a id="5.2"/> 4.2 Should transfer Data to microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
 
-<a id="4.4"/> 4.4 The scale of gyroscope should be ±250.
+<a id="5.3"/> 4.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
 
-<a id="4.5"/> 4.5 The scale of accelerometer should be ±16.
+<a id="5.4"/> 5.4 The scale of gyroscope should be ±250.
 
-<a id="4.6"/> 4.6 The scale of magnetometer should be ±4800μT.
+<a id="5.5"/> 5.5 The scale of accelerometer should be ±16.
 
-<a id="4.7"/> 4.7 The VDD operating range could be 3.4 V ro 3.6 V.
+<a id="5.6"/> 5.6 The scale of magnetometer should be ±4800μT.
+
+<a id="5.7"/> 5.7 The VDD operating range could be 3.4 V ro 3.6 V.
 
 
-### 5. Microcontroller
+### 6. Microcontroller
 
-<a id="5.1"/> 5.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
+<a id="6.1"/> 6.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
 
-### 6. Memory Organization
+### 7. Memory Organization
 
-<a id="5.1"/> 6.1 The Non-volatile memory should have the following [structure](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
+<a id="7.1"/> 7.1 The Non-volatile memory should have the following [structure](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
 
 
 
