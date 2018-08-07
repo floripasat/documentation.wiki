@@ -170,9 +170,9 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="6.3"/> 6.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
 
-<a id="6.4"/> 6.4 The scale of gyroscope should be ±250.
+<a id="6.4"/> 6.4 The scale of gyroscope should be ±250º/s.
 
-<a id="6.5"/> 6.5 The scale of accelerometer should be ±16.
+<a id="6.5"/> 6.5 The scale of accelerometer should be ±16g.
 
 <a id="6.6"/> 6.6 The scale of magnetometer should be ±4800μT.
 
