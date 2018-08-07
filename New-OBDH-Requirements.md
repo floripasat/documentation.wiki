@@ -213,13 +213,23 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="9.3"/> 9.3. The OBDH shall control the regulator on the EPS board through the GPIOs. 
 
-<a id="9.4"/> 9.4. The pins used to the connections should be the H1_18(ENABLE_PAYLOAD_0) to the first payload and H1_20(ENABLE_PAYLOAD_1) to the second.
+<a id="9.4"/> 9.4. The pins used to the connections should be as:
+
+| Position | Pin  |    Pin Name    |
+|:--------:|:----:|:--------------:|
+|    H1    |  18  |ENABLE_PAYLOAD_0|
+|    H1    |  20  |ENABLE_PAYLOAD_1|
 
 ### <a id="10"/> 10. Beacon Interface
 
-<a id="10.1"/> 10.1. The Beacon shall connect itself to the OBDH's and TTC's MCUs through 4 GPIOs, which are the H2_11(BUS3_MOSI), H2_12(BUS3_SCLK), H2_13(BUS3_GPIO3) and H2_14(BUS3_MISO).
+<a id="10.1"/> 10.1. The Beacon shall connect itself to the OBDH's and TTC's MCUs through 4 GPIOs, which are:
 
-
+| Position | Pin  | Pin Name |
+|:--------:|:----:|:--------:|
+|    H2    |  11  | BUS3_MOSI|
+|    H2    |  12  | BUS3_SCLK|
+|    H2    |  13  |BUS3_GPIO3|
+|    H2    |  14  | BUS3_MISO|
 
 ## Requirements OBDH Hardware
 
