@@ -205,4 +205,10 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="8.4"/> 8.4. The OBDH shall read the Solar Panels Currents over a SPI interface (SPI_1).
 
+### <a id="9"/> 9. Payloads Interface
 
+<a id="9.1"/> The OBDH shall use the I²C-bus (I²C_0) shared with EPS.
+
+<a id="9.2"/> The Payloads shall be supplied through the GPIOs, one to each Payload.
+
+<a id="9.3"/> The OBDH shall controll the regulator on the EPS board through the GPIOs. 
