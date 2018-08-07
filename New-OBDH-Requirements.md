@@ -297,7 +297,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="13.3"/> 13.3 The current drivers should control the Magnetorquers from Gomspace's NanoPower P110 solar panels.
 
-<a id="13.4"/> 13.4 The current drivers should be connectec to the Magnetorquers' pins, which are:
+<a id="13.4"/> 13.4 The current drivers should be connectec to the Magnetorquers' power pins, which are:
 
 | Position | Pin  |     Pin Name     |
 |:--------:|:----:|:----------------:|
