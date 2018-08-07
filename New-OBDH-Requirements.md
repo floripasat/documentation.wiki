@@ -211,4 +211,4 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="9.2"/> 9.2. The Payloads shall be supplied through the GPIOs, one to each Payload.
 
-<a id="9.3"/> 9.3. The OBDH shall controll the regulator on the EPS board through the GPIOs. 
+<a id="9.3"/> 9.3. The OBDH shall control the regulator on the EPS board through the GPIOs. 
