@@ -176,7 +176,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="6.6"/> 6.6 The scale of magnetometer should be ±4800μT.
 
-<a id="6.7"/> 6.7 The VDD operating range could be 3.4 V ro 3.6 V.
+<a id="6.7"/> 6.7 The VDD operating range could be 3.4 V to 3.6 V.
 
 
 ### 7. Microcontroller
