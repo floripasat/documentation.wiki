@@ -213,6 +213,8 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="9.3"/> 9.3. The OBDH shall control the regulator on the EPS board through the GPIOs. 
 
+<a id="9.4"/> 9.4. The pins used to the connections should be the H1_18 to the first payload and H1_20 to the second.
+
 
 
 ## Requirements OBDH Hardware
