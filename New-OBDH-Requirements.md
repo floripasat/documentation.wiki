@@ -212,3 +212,12 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="9.2"/> 9.2. The Payloads shall be supplied through the GPIOs, one to each Payload.
 
 <a id="9.3"/> 9.3. The OBDH shall control the regulator on the EPS board through the GPIOs. 
+
+
+
+## Requirements OBDH Hardware
+
+### <a id="16"/> 16. Watchdog External 
+
+<a id="16.1"/> 16.1 To provide a redundace Watchdog timer, should have a external watchdog together with the microcontroller. 
+
