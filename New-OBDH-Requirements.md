@@ -231,6 +231,17 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 |    H2    |  13  |BUS3_GPIO3|
 |    H2    |  14  | BUS3_MISO|
 
+### <a id="11"/> 11. EPS Interface
+
+<a id="11.1"/> 11.1. The communication between OBDH and the EPS shall be done through an I²C protocol.
+
+<a id="11.2"/> 11.2. The connections should be made by the following pins:
+
+| Position | Pin  | Pin Name |
+|:--------:|:----:|:--------:|
+|    H1    |  41  | I2C0_SDA |
+|    H1    |  43  | I2C0_SCL |
+
 ## Requirements OBDH Hardware
 
 ### <a id="16"/> 16. Watchdog External 
