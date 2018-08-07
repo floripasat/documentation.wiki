@@ -162,6 +162,9 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="5.1"/> 5.1 The Non-volatile memory should have the following [structure](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
 
 
+
+## Requirements OBDH Hardware
+
 ### 6. IMU
 
 <a id="6.1"/> 6.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Precossor (DMP).
@@ -286,7 +289,20 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 |:--------:|:----:|:--------------:|
 |    H1    |  12  | EN_R_PA_Transc |
 
-## Requirements OBDH Hardware
+### <a id="13"/> 13. Current Drivers
+
+<a id="13.1"/> 13.1 The current drivers shall be two H-bridges ([DRV8833](http://www.ti.com/lit/ds/symlink/drv8833.pdf)).
+
+<a id="13.2"/> 13.2 The current drivers shall operate between 2,7 and 10,8 V.
+
+<a id="13.3"/> 13.3 The current drivers should control the Magnetorquers from Gomspace's NanoPower P110 solar panels.
+
+<a id="13.4"/> 13.4 The current drivers should be connectec to the Magnetorquers' pins, which are:
+
+| Position | Pin  |     Pin Name     |
+|:--------:|:----:|:----------------:|
+|    H2    |  45  | VCC_MAGNETORQUER |
+|    H2    |  46  | VCC_MAGNETORQUER |
 
 ### <a id="16"/> 16. Watchdog External 
 
