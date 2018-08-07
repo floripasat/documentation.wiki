@@ -231,6 +231,8 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 |    H2    |  13  |BUS3_GPIO3|
 |    H2    |  14  | BUS3_MISO|
 
+<a id="10.2"/> 10.2. The frequency should be 145,9 MHz.
+
 ### <a id="11"/> 11. EPS Interface
 
 <a id="11.1"/> 11.1. The communication between OBDH and the EPS shall be done through an I²C protocol.
