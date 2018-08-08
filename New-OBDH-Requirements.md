@@ -308,3 +308,19 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="16.1"/> 16.1 To provide a redundace Watchdog timer, should have a external watchdog together with the microcontroller. 
 
+
+### 17. Memory
+
+<a id="17.1"/> 17.1 The non-volatile memory shall retain memory even when unpowered.
+
+<a id="17.2"/> 17.2 The non-volatile memory shall have, in total, at least 1GB of storage.
+
+<a id="17.3"/> 17.3 The non-volatile memory shall store data from the whole satellite.
+
+<a id="17.4"/> 17.4 The non-volatile memory shall use a micro SD card.
+
+<a id="17.5"/> 17.5 The non-volatile memory shall use A [Molex 5031821852] (http://www.molex.com/pdm_docs/sd/5031821852_sd.pdf) micro SD socket.
+
+<a id="17.6"/> 17.6 The non-volatile memory shall use 3 Nor Flash [IS25LP128-JBLE] (https://github.com/floripasat/obdh/wiki/www.issi.com/WW/pdf/IS25LP032-064-128.pdf) memory ICs.
+
+<a id="17.7"/> 17.7 The non-volatile memory shall have a redundant secondary non-volatile memory of at least 32MB, in case the primary stops working.
