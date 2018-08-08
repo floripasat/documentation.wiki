@@ -178,11 +178,27 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 
 #### <a id="3.6"/> 3.6 The Beacon interface task should have the following requirements:
-<a id="3.6"/> 3.6.1 Must be responsible for exchanging messages with the Beacon module.
 
-<a id="3.6"/> 3.6.2 Implement SPI software, implemented in software.
+<a id="3.6.1"/> 3.6.1 Should send to Beacon module the following data:
 
-<a id="3.6"/> 3.6.3 How messages should send some data to be transmitted along the warning signal.
+| Information | Length (Bytes) |
+|:------------------------------------------|:--|
+| Satellite ID: "FLORIPASAT" | 10 |
+| Batteries voltages | 4 |
+| Batteries tempearatures | 6 |
+| Total charge of batteries | 2 |
+| Solar panels currents | 12 |
+| Solar panels voltages | 6 |
+| Overall status of the satellite | 2 |
+| Accelerometer and gyroscope | 12 |
+| Time since boot | 4 |
+| Number of OBDH module resets since launch | 2 |
+
+<a id="3.6.2"/> 3.6.2 Should send to beacon the following commands:
+ - Shutdown command
+ - Request antenna mutex
+
+<a id="3.6.3"/> 3.6.3  This communication should be done over SPI protocol.
 
 #### <a id="3.7"/> 3.7 The IMU interface task should have the following requirements:
 
