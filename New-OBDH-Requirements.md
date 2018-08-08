@@ -13,7 +13,6 @@
 ### [*3. Tasks*](https://github.com/floripasat/obdh/wiki/Software#tasks)
 ### [*4. Time Counter*](https://github.com/floripasat/obdh/wiki/Software#time-counter)
 
-
 ### 1. Boot
 
 <a id="1.1"/> 1.1 The Boot must be the first routine when the OBDH is turned on.
@@ -33,7 +32,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="1.3.1"/>1.3.1 The setup Hardware routine shall be able to configure and incialize all the hardware modules of the OBDH microcontroler.
 
-<a id="1.3.2"/>1.3.2 The setup hardware  shall configure and inicialize the following modules, in sequence :
+<a id="1.3.2"/>1.3.2 The setup hardware  shall configure and initialize the following modules, in sequence :
 - Internal Watchdog Timer
 - External Watchdog Timer 
 - Clock 
@@ -146,15 +145,15 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 ### 4. Time Counter
 
-<a id="4.1"/> 4.1 The OBDH should have a 32-bit counter allocated in the Memory Segment B of microcontroller.
+<a id="4.1"/> 4.1 The OBDH should have a 32-bit counter allocated in the Memory Segment B of the microcontroller.
 
 <a id="4.2"/> 4.2 This counter should be incremented each time that a minute is completed.
 
 <a id="4.3"/> 4.3 The counter (4 bytes) should be stored along 32 sequential positions of the Segment B (128 bytes).
 
-<a id="4.4"/> 4.4 Once the position reach the last address of Segment B, the next write should occurs in the beginning of the segment, composing a circular memory.
+<a id="4.4"/> 4.4 Once the position reaches the last address of Segment B, the next write should occur at the beginning of the segment, composing a circular memory.
 
-<a id="4.5"/> 4.5 This time counter shoud be stored in a non-volatile memory, to be recovered when a reset occurs.
+<a id="4.5"/> 4.5 This time counter should be stored in a non-volatile memory, to be recovered when a reset occurs.
 
 
 ### 5. Memory Organization
@@ -167,9 +166,9 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 ### 6. IMU
 
-<a id="6.1"/> 6.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Precossor (DMP).
+<a id="6.1"/> 6.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Processor (DMP).
 
-<a id="6.2"/> 6.2 Should transfer Data to microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
+<a id="6.2"/> 6.2 Should transfer Data to the microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
 
 <a id="6.3"/> 6.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
 
@@ -204,7 +203,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="8.2.2"/> 8.2.2 The MAX9934TAUA+ gain should be 25µA/mV.
 
-<a id="8.3"/> 8.3 Each Solar Panel should have an 1-axis gyroscope, a sun sensor and a temperature sensor.
+<a id="8.3"/> 8.3 Each Solar Panel should have a 1-axis gyroscope, a sun sensor, and a temperature sensor.
 
 <a id="8.4"/> 8.4 The OBDH shall read the Solar Panels Currents over a SPI interface (SPI_1).
 
@@ -297,7 +296,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="13.3"/> 13.3 The current drivers should control the Magnetorquers from Gomspace's NanoPower P110 solar panels.
 
-<a id="13.4"/> 13.4 The current drivers should be connectec to the Magnetorquers' power pins, which are:
+<a id="13.4"/> 13.4 The current drivers should be connected to the Magnetorquers' power pins, which are:
 
 | Position | Pin  |     Pin Name     |
 |:--------:|:----:|:----------------:|
@@ -306,7 +305,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 ### <a id="16"/> 16. Watchdog External 
 
-<a id="16.1"/> 16.1 To provide a redundace Watchdog timer, should have a external watchdog together with the microcontroller. 
+<a id="16.1"/> 16.1 To provide a redundant Watchdog timer, should have an external watchdog together with the microcontroller. 
 
 
 ### 17. Memory
@@ -319,7 +318,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="17.4"/> 17.4 The non-volatile memory shall use a micro SD card.
 
-<a id="17.5"/> 17.5 The non-volatile memory shall use A [Molex 5031821852](http://www.molex.com/pdm_docs/sd/5031821852_sd.pdf) micro SD socket.
+<a id="17.5"/> 17.5 The non-volatile memory shall use a [Molex 5031821852](http://www.molex.com/pdm_docs/sd/5031821852_sd.pdf) micro SD socket.
 
 <a id="17.6"/> 17.6 The non-volatile memory shall use 3 Nor Flash [IS25LP128-JBLE](https://github.com/floripasat/obdh/wiki/www.issi.com/WW/pdf/IS25LP032-064-128.pdf) memory ICs.
 
