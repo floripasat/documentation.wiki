@@ -141,6 +141,13 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.3.3"/> 3.3.3 Should send the EPS data package in the memory.
 
+#### <a id="3.4"/> 3.4 The Store data task should have the following requirements:
+
+<a id="3.4.1"/> 3.4.1 Should read the status memory, and send over queue to housekeeping task.
+
+
+
+
 ### 4. Time Counter
 
 <a id="4.1"/> 4.1 The OBDH should have a 32-bit counter allocated in the Memory Segment B of the microcontroller.
