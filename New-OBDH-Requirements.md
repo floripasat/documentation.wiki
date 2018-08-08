@@ -167,7 +167,14 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="3.4.1"/> 3.4.1 This data should be send to a non-volatile memory.
 
 #### <a id="3.5"/> 3.5 The Solar panels interface task should have the following requirements:
-(fazer)
+
+<a id="3.5.1"/> 3.5.1 Should read data from the following sensors presenting in solar panels:
+ - Photodiodes
+ - Magnetorquers
+ - Gyroscopes
+ - Temperature sensor
+
+<a id="3.5.2"/> 3.5.2 This data must be sent to the solar panel queue, and wait to be stored in memory.
 
 
 #### <a id="3.6"/> 3.6 The Beacon interface task should have the following requirements:
