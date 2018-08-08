@@ -167,6 +167,18 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.4.1"/> 3.4.1 This data should be send to a non-volatile memory.
 
+#### <a id="3.5"/> 3.5 The Solar panels interface task should have the following requirements:
+(fazer)
+
+
+#### <a id="3.6"/> 3.6 The Beacon interface task should have the following requirements:
+(fazer)
+
+
+#### <a id="3.6"/> 3.6 The Link interface task should have the following requirements:
+(fazer)
+
+
 ### 4. Time Counter
 
 <a id="4.1"/> 4.1 The OBDH should have a 32-bit counter allocated in the Memory Segment B of the microcontroller.
