@@ -145,8 +145,27 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.4.1"/> 3.4.1 Should read the status memory, and send over queue to housekeeping task.
 
+<a id="3.4.1"/> 3.4.1 Should read and packet the following data from the queue:
 
+| Data                 | Length [bytes] |
+|----------------------|:--------------:|
+| Packet Flags         | 2              |
+| OBDH Status          | 6              |
+| IMU                  | 24             |
+| OBDH Misc            | 6              |
+| OBDH Uptime          | 4              |
+| Solar Panels Sensors | 12             |
+| Main Radio           | 19             |
+| Solar Panels         | 18             |
+| EPS Misc             | 8              |
+| Battery Monitor      | 21             |
+| Temperatures         | 21             |
+| Energy Level         | 1              |
+| Australia            | 40             |
+| Joinville            | 7              |
+| TOTAL                | 187            |
 
+<a id="3.4.1"/> 3.4.1 This data should be send to a non-volatile memory.
 
 ### 4. Time Counter
 
