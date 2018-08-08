@@ -181,7 +181,10 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 (fazer)
 
 
-#### <a id="3.7"/> 3.7 The Link interface task should have the following requirements:
+#### <a id="3.7"/> 3.7 The IMU interface task should have the following requirements:
+(fazer)
+
+#### <a id="3.8"/> 3.8 The Link interface task should have the following requirements:
 (fazer)
 
 
