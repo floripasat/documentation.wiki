@@ -49,8 +49,6 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="1.3.6"/>1.3.6 The ADC module should have the following behavior: [click here](https://github.com/floripasat/obdh/wiki/Software#adc-configuration)
 
-<a id="1.3.7"/>1.3.7 The GPIO must be set as follows: [click here](https://github.com/floripasat/obdh/wiki/Software#other-gpio-configuration) (não completo)
-
 #### <a id="1.4"/> 1.4 Update the reset counter and reset cause
 
 <a id="1.4.1"/> 1.4.1 The OBDH should count the number of times that a reset occurred, and store in the flash memory.
