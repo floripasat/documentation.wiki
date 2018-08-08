@@ -37,8 +37,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 - External Watchdog Timer 
 - Clock 
 - Serial Interface
-- ADC Module
-- GPIO's 
+- ADC Module 
 
 
 <a id="1.3.3"/>1.3.3 The internal and external watchdog timer should have the following behavior: [click here](https://github.com/floripasat/obdh/wiki/Software#watchdog-configuration)
