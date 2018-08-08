@@ -178,15 +178,25 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 
 #### <a id="3.6"/> 3.6 The Beacon interface task should have the following requirements:
-(fazer)
+<a id="3.6"/> 3.6.1 Must be responsible for exchanging messages with the Beacon module.
 
+<a id="3.6"/> 3.6.2 Implement SPI software, implemented in software.
+
+<a id="3.6"/> 3.6.3 How messages should send some data to be transmitted along the warning signal.
 
 #### <a id="3.7"/> 3.7 The IMU interface task should have the following requirements:
-(fazer)
+
+<a id="3.7"/> 3.7.1 View all two IMUs inside.
+
+<a id="3.7"/> 3.7.2 Data shall have been given for altitude control in the ADCS module.
 
 #### <a id="3.8"/> 3.8 The Link interface task should have the following requirements:
-(fazer)
 
+<a id="3.8"/> 3.8.1 OBDH has developed all the information acquired in a non-volatile memory.
+
+<a id="3.8"/> 3.8.2 The total memory capacity must be at least 1 GB.
+
+<a id="3.8"/> 3.8.3 Must be a non-volatile free alternative of less than 32MB, which must be used to counteract the operation.
 
 ### 4. Time Counter
 
