@@ -145,7 +145,6 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.3.3"/> 3.3.3 Should send the EPS data package in the memory.
 
-<a id="3.3.4"/> 3.3.4  This communication should be done over I²C protocol.
 
 #### <a id="3.4"/> 3.4 The Store data task should have the following requirements:
 
