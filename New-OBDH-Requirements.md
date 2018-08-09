@@ -153,7 +153,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.4.1"/> 3.4.1 Should read the status memory, and send over queue to housekeeping task.
 
-<a id="3.4.1"/> 3.4.1 Should read and packet the following data from the queue:
+<a id="3.4.1"/> 3.4.1 Should read and package the following data from the queue:
 
 | Data                 | Length [bytes] |
 |----------------------|:--------------:|
