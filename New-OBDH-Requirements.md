@@ -251,6 +251,19 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 ## Requirements OBDH Hardware
 
+### **Table of Contents**
+
+### [*7. IMU*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#7-imu)
+### [*8. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#8-microcontroller)
+### [*9. Sun Sensor Current Measure*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#9-sun-sensor-current-measure)
+### [*10. Payloads Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-10-payloads-interface)
+### [*11. Beacon Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-11-beacon-interface)
+### [*12. EPS Interface](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-12-eps-interface)
+### [*13. Telemetry Radio Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-13-telemetry-radio-interface)
+### [*14. Current Drivers*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-14-current-drivers)
+### [*15. Watchdog External*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-15-watchdog-external)
+### [*16. Memory*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#16-memory)
+
 ### 7. IMU
 
 <a id="7.1"/> 7.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Processor (DMP).
