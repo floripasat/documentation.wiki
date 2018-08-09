@@ -50,7 +50,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 #### <a id="1.4"/> 1.4 Update the reset counter and reset cause
 
-<a id="1.4.1"/> 1.4.1 The OBDH should count the number of times that a reset occurred, and store in the flash memory.
+<a id="1.4.1"/> 1.4.1 The OBDH should count the number of times that a reset occurred, and store in a non-volatile memory.
 
 <a id="1.4.2"/> 1.4.2 The OBDH should identify what the cause of the reset based on this [table](https://github.com/floripasat/obdh/wiki/Software#reset-cause-and-counter). 
 
@@ -113,6 +113,11 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.2.3"/> 3.2.3 Should send acquired data through queues to be stored in memory.
 
+<a id="3.2.4"/> 3.2.4 Should do a periodic reset every 12 hours.
+
+<a id="3.2.4"/> 3.2.4 Should count the time to return to Normal Mode after receiving a Shutdown Command
+
+
 #### <a id="3.3"/> 3.3 The EPS interface task should have the following requirements:
 
 <a id="3.3.1"/> 3.3.1 The OBDH shall receive a data package from EPS board with the following structure:
@@ -139,6 +144,8 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="3.3.2"/> 3.3.2 Should update the energy level of the satellite.
 
 <a id="3.3.3"/> 3.3.3 Should send the EPS data package in the memory.
+
+<a id="3.3.4"/> 3.3.4  This communication should be done over I²C protocol.
 
 #### <a id="3.4"/> 3.4 The Store data task should have the following requirements:
 
