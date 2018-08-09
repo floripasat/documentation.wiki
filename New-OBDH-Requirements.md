@@ -202,9 +202,15 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 #### <a id="3.7"/> 3.7 The IMU interface task should have the following requirements:
 
-<a id="3.7"/> 3.7.1 View all two IMUs inside.
+<a id="3.7.1"/> 3.7.1 Shoul read data from imu.
 
-<a id="3.7"/> 3.7.2 Data shall have been given for altitude control in the ADCS module.
+<a id="3.7.2"/> 3.7.2 Should send the IMU status to the housekeeping task.
+
+<a id="3.7.3"/> 3.7.3 Should send the IMU data to the store data task.
+
+<a id="3.7.4"/> 3.7.4 This communication should be done over I²C protocol.
+
+
 
 #### <a id="3.8"/> 3.8 The Link interface task should have the following requirements:
 
