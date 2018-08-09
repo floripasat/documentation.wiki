@@ -13,7 +13,7 @@
 ### [*3. Tasks*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#3-tasks-1)
 ### [*4. Time Counter*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#4-time-counter-1)
 ### [*5. Memory Organization*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#5-memory-organization)
-### [*6. Operating System*]()
+### [*6. Operating System*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#6-operating-system-1)
 
 
 ### 1. Boot
