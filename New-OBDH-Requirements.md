@@ -421,3 +421,8 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="16.6"/> 16.6 The non-volatile memory shall use 3 Nor Flash [IS25LP128-JBLE](https://github.com/floripasat/obdh/wiki/www.issi.com/WW/pdf/IS25LP032-064-128.pdf) memory ICs.
 
 <a id="16.7"/> 16.7 The non-volatile memory shall have a redundant secondary non-volatile memory of at least 32MB, in case the primary stops working.
+
+
+### <a id="17"/> 17. Electrical Characteristics
+
+<a id="17.1"/> 17.1 The voltage input should be 3.3 V ± 0.1 V.
