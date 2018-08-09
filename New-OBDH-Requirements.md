@@ -13,8 +13,6 @@
 ### [*3. Tasks*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#3-tasks-1)
 ### [*4. Time Counter*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#4-time-counter-1)
 ### [*5. Memory Organization*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#5-memory-organization)
-### [*6. Operating System*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#6-operating-system-1)
-
 
 ### 1. Boot
 
@@ -247,12 +245,6 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 ### 5. Memory Organization
 
 <a id="5.1"/> 5.1 The Non-volatile memory should have the following [structure](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
-
-### 6. Operating System
-
-
-
-
 
 
 ## Requirements OBDH Hardware
