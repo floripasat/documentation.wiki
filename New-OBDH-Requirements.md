@@ -253,7 +253,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 ### **Table of Contents**
 
-### [*7. IMU*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-7-imu)
+### [*7. IMU*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#7-imu)
 ### [*8. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#8-microcontroller)
 ### [*9. Sun Sensor Current Measure*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#9-sun-sensor-current-measure)
 ### [*10. Payloads Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-10-payloads-interface)
@@ -264,7 +264,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 ### [*15. Watchdog External*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-15-watchdog-external)
 ### [*16. Memory*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#16-memory)
 
-### 7. IMU
+### <a id="7"/> 7. IMU
 
 <a id="7.1"/> 7.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Processor (DMP).
 
@@ -281,11 +281,11 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="7.7"/> 7.7 The VDD operating range could be 3.4 V to 3.6 V.
 
 
-### 8. Microcontroller
+### <a id="8"/> 8. Microcontroller
 
 <a id="8.1"/> 8.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
 
-### 9. Sun Sensor Current Measure:
+### <a id="9"/> 9. Sun Sensor Current Measure:
     
 #### <a id="9.1"/> 9.1 The OBDH should have a Current Sensing module composed by three Rail to Rail Op Amps ([TLV341AIDBVR](http://www.ti.com/lit/ds/symlink/tlv341.pdf)) for the sun sensors readings and a Current Sense amplifier ([MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf)) for the OBDH total current consumption.
 
