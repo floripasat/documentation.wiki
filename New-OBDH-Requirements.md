@@ -211,7 +211,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 #### <a id="3.7"/> 3.7 The IMU interface task should have the following requirements:
 
-<a id="3.7.1"/> 3.7.1 Shoul read data from IMU.
+<a id="3.7.1"/> 3.7.1 Should read data from IMU.
 
 <a id="3.7.2"/> 3.7.2 Should send the IMU status to the housekeeping task.
 
@@ -258,7 +258,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 ### [*9. Sun Sensor Current Measure*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#9-sun-sensor-current-measure)
 ### [*10. Payloads Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-10-payloads-interface)
 ### [*11. Beacon Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-11-beacon-interface)
-### [*12. EPS Interface](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-12-eps-interface)
+### [*12. EPS Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-12-eps-interface)
 ### [*13. Telemetry Radio Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-13-telemetry-radio-interface)
 ### [*14. Current Drivers*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-14-current-drivers)
 ### [*15. Watchdog External*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-15-watchdog-external)
