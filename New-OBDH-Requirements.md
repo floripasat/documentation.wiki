@@ -222,11 +222,14 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 #### <a id="3.8"/> 3.8 The Link interface task should have the following requirements:
 
-<a id="3.8"/> 3.8.1 OBDH has developed all the information acquired in a non-volatile memory.
+<a id="3.8.1"/> 3.8.1 When the ground station send a telecommand, the OBDH should recognize,decode and execute the telecommand.
 
-<a id="3.8"/> 3.8.2 The total memory capacity must be at least 1 GB.
+<a id="3.8.2"/> 3.8.2 Should change the period that a telemetry package is send to the GRS, depending of the energy level:
+- Energy level 1 or 2 : 60s
+- Energy level 1 or 3 : 120s
+- Other levels : No send the telemetry package
 
-<a id="3.8"/> 3.8.3 Must be a non-volatile free alternative of less than 32MB, which must be used to counteract the operation.
+<a id="3.8.3"/> 3.8.3 Should send the telemetry packet to the radio modules to be sent to earth.
 
 ### 4. Time Counter
 
