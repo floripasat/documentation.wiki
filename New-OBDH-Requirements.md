@@ -8,10 +8,13 @@
 
 ### **Table of Contents**
 
-### [*1. Boot*](https://github.com/floripasat/obdh/wiki/Software#boot)
-### [*2. Deploy Antenna*](https://github.com/floripasat/obdh/wiki/Software#deploy-antenna)
-### [*3. Tasks*](https://github.com/floripasat/obdh/wiki/Software#tasks)
-### [*4. Time Counter*](https://github.com/floripasat/obdh/wiki/Software#time-counter)
+### [*1. Boot*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#1-boot-1)
+### [*2. Deploy Antenna*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#2-deploy-antenna-1)
+### [*3. Tasks*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#3-tasks-1)
+### [*4. Time Counter*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#4-time-counter-1)
+### [*5. Memory Organization*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#5-memory-organization)
+### [*6. Operating System*]()
+
 
 ### 1. Boot
 
@@ -242,71 +245,73 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="5.1"/> 5.1 The Non-volatile memory should have the following [structure](https://github.com/floripasat/obdh/wiki/Software#non-volatile-memory-organization).
 
+### 6. Operating System
+
 
 
 ## Requirements OBDH Hardware
 
-### 6. IMU
+### 7. IMU
 
-<a id="6.1"/> 6.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Processor (DMP).
+<a id="7.1"/> 7.1 Should have two IMU with a 3-Axis gyroscope, a 3-Axis accelerometer, a 3-Axis magnetometer and a Digital Motion Processor (DMP).
 
-<a id="6.2"/> 6.2 Should transfer Data to the microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
+<a id="7.2"/> 7.2 Should transfer Data to the microcontroller via an I2C bus and are useful for the Attitude Control and Determination System (ADCS).
 
-<a id="6.3"/> 6.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
+<a id="7.3"/> 7.3 Shall have three 16-bit analog-to-digital (ADCs) for digitizing the gyroscope outputs, three 16-bit ADCs for digitizing the accelerometer outputs, and three 16-bit ADCs for digitizing the magnetometer outputs. 
 
-<a id="6.4"/> 6.4 The scale of gyroscope should be ±250º/s.
+<a id="7.4"/> 7.4 The scale of gyroscope should be ±250º/s.
 
-<a id="6.5"/> 6.5 The scale of accelerometer should be ±16g.
+<a id="7.5"/> 7.5 The scale of accelerometer should be ±16g.
 
-<a id="6.6"/> 6.6 The scale of magnetometer should be ±4800μT.
+<a id="7.6"/> 7.6 The scale of magnetometer should be ±4800μT.
 
-<a id="6.7"/> 6.7 The VDD operating range could be 3.4 V to 3.6 V.
+<a id="7.7"/> 7.7 The VDD operating range could be 3.4 V to 3.6 V.
 
 
-### 7. Microcontroller
+### 8. Microcontroller
 
-<a id="7.1"/> 7.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
+<a id="8.1"/> 8.1 Should follow [this requirements.](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller)
 
-### 8. Sun Sensor Current Measure:
+### 9. Sun Sensor Current Measure:
     
-#### <a id="8.1"/> 8.1 The OBDH should have a Current Sensing module composed by three Rail to Rail Op Amps ([TLV341AIDBVR](http://www.ti.com/lit/ds/symlink/tlv341.pdf)) for the sun sensors readings and a Current Sense amplifier ([MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf)) for the OBDH total current consumption.
+#### <a id="9.1"/> 9.1 The OBDH should have a Current Sensing module composed by three Rail to Rail Op Amps ([TLV341AIDBVR](http://www.ti.com/lit/ds/symlink/tlv341.pdf)) for the sun sensors readings and a Current Sense amplifier ([MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf)) for the OBDH total current consumption.
 
-<a id="8.1.1"/> 8.1.1 The TLV341AIDBVR should work between 1.8V to 5V.
+<a id="9.1.1"/> 9.1.1 The TLV341AIDBVR should work between 1.8V to 5V.
 
-<a id="8.1.2"/> 8.1.2 The TLV341AIDBVR should have a 1.7mV as maximum low offset.
+<a id="9.1.2"/> 9.1.2 The TLV341AIDBVR should have a 1.7mV as maximum low offset.
 
-<a id="8.1.3"/> 8.1.3 The TLV341AIDBVR should have from -0.2V to 0.5V as input voltage.
+<a id="9.1.3"/> 9.1.3 The TLV341AIDBVR should have from -0.2V to 0.5V as input voltage.
 
-<a id="8.1.4"/> 8.1.4 The TLV341AIDBVR should have 0.3mV as input offset voltage.
+<a id="9.1.4"/> 9.1.4 The TLV341AIDBVR should have 0.3mV as input offset voltage.
 
-#### <a id="8.2"/> 8.2 The currents shall be measured by the [MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf) current sense amplifier in the EPS board. 
+#### <a id="9.2"/> 9.2 The currents shall be measured by the [MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf) current sense amplifier in the EPS board. 
 
-<a id="8.2.1"/> 8.2.1 The MAX9934TAUA+ should work between 2.5 to 3.6V.
+<a id="9.2.1"/> 9.2.1 The MAX9934TAUA+ should work between 2.5 to 3.6V.
 
-<a id="8.2.2"/> 8.2.2 The MAX9934TAUA+ gain should be 25µA/mV.
+<a id="9.2.2"/> 9.2.2 The MAX9934TAUA+ gain should be 25µA/mV.
 
-<a id="8.3"/> 8.3 Each Solar Panel should have a 1-axis gyroscope, a sun sensor, and a temperature sensor.
+<a id="9.3"/> 9.3 Each Solar Panel should have a 1-axis gyroscope, a sun sensor, and a temperature sensor.
 
-<a id="8.4"/> 8.4 The OBDH shall read the Solar Panels Currents over a SPI interface (SPI_1).
+<a id="9.4"/> 9.4 The OBDH shall read the Solar Panels Currents over a SPI interface (SPI_1).
 
-### <a id="9"/> 9. Payloads Interface
+### <a id="10"/> 10. Payloads Interface
 
-<a id="9.1"/> 9.1 The OBDH shall use the I²C-bus (I²C_0) shared with EPS.
+<a id="10.1"/> 10.1 The OBDH shall use the I²C-bus (I²C_0) shared with EPS.
 
-<a id="9.2"/> 9.2 The Payloads shall be supplied through the GPIOs, one to each Payload.
+<a id="10.2"/> 10.2 The Payloads shall be supplied through the GPIOs, one to each Payload.
 
-<a id="9.3"/> 9.3 The OBDH shall control the regulator on the EPS board through the GPIOs. 
+<a id="10.3"/> 10.3 The OBDH shall control the regulator on the EPS board through the GPIOs. 
 
-<a id="9.4"/> 9.4 The pins used to the connections should be as:
+<a id="10.4"/> 10.4 The pins used to the connections should be as:
 
 | Position | Pin  |    Pin Name    |
 |:--------:|:----:|:--------------:|
 |    H1    |  18  |ENABLE_PAYLOAD_0|
 |    H1    |  20  |ENABLE_PAYLOAD_1|
 
-### <a id="10"/> 10. Beacon Interface
+### <a id="11"/> 11. Beacon Interface
 
-<a id="10.1"/> 10.1 The Beacon shall connect itself to the OBDH's and TTC's MCUs through 4 GPIOs, which are:
+<a id="11.1"/> 11.1 The Beacon shall connect itself to the OBDH's and TTC's MCUs through 4 GPIOs, which are:
 
 | Position | Pin  | Pin Name |
 |:--------:|:----:|:--------:|
@@ -315,22 +320,22 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 |    H2    |  13  |BUS3_GPIO3|
 |    H2    |  14  | BUS3_MISO|
 
-<a id="10.2"/> 10.2 The frequency should be 145,9 MHz.
+<a id="11.2"/> 11.2 The frequency should be 145,9 MHz.
 
-### <a id="11"/> 11. EPS Interface
+### <a id="12"/> 12. EPS Interface
 
-<a id="11.1"/> 11.1 The communication between OBDH and the EPS shall be done through an I²C protocol.
+<a id="12.1"/> 12.1 The communication between OBDH and the EPS shall be done through an I²C protocol.
 
-<a id="11.2"/> 11.2 The connections should be made by the following pins:
+<a id="12.2"/> 12.2 The connections should be made by the following pins:
 
 | Position | Pin  | Pin Name |
 |:--------:|:----:|:--------:|
 |    H1    |  41  | I2C0_SDA |
 |    H1    |  43  | I2C0_SCL |
 
-### <a id="12"/> 12. Telemetry Radio Interface
+### <a id="13"/> 13. Telemetry Radio Interface
 
-#### <a id="12.1"/> 12.1 The OBDH's MCU shall communicate with the [NiceRF's RF4463F30 radio](http://nicerf.com/Upload/ueditor/files/2018-04-17/RF4463F30%201W%20High%20Power%20Wireless%20Transceiver%20Module%20V2.1-5ad068ea-7e54-454b-ae09-b18180290364.pdf) by a SPI bus with the following pins:
+#### <a id="13.1"/> 13.1 The OBDH's MCU shall communicate with the [NiceRF's RF4463F30 radio](http://nicerf.com/Upload/ueditor/files/2018-04-17/RF4463F30%201W%20High%20Power%20Wireless%20Transceiver%20Module%20V2.1-5ad068ea-7e54-454b-ae09-b18180290364.pdf) by a SPI bus with the following pins:
 
 | Position | Pin  | Pin Name  |
 |:--------:|:----:|:---------:|
@@ -339,23 +344,23 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 |    H1    |  39  | SPI0_MOSI |
 |    H1    |  40  | SPI0_CSn  |
 
-<a id="12.1.1"/> 12.1.1 The NiceRF's RF4463F30 radio should operate with 3,3 to 6,5 V as input voltage in the TTC board, specifically with 5 V.
+<a id="13.1.1"/> 13.1.1 The NiceRF's RF4463F30 radio should operate with 3,3 to 6,5 V as input voltage in the TTC board, specifically with 5 V.
 
-<a id="12.1.2"/> 12.1.2 The NiceRF's RF4463F30 radio should transmit and receive data in 64 or 128 bytes.
+<a id="13.1.2"/> 13.1.2 The NiceRF's RF4463F30 radio should transmit and receive data in 64 or 128 bytes.
 
-<a id="12.1.3"/> 12.1.3 The NiceRF's RF4463F30 radio should be compatible to the ISIS' antenna.
+<a id="13.1.3"/> 13.1.3 The NiceRF's RF4463F30 radio should be compatible to the ISIS' antenna.
 
-<a id="12.1.4"/> 12.1.4 The NiceRF's RF4463F30 radio should have a frequency between 142 and 1050 MHz, specifically 437,9 MHz.
+<a id="13.1.4"/> 13.1.4 The NiceRF's RF4463F30 radio should have a frequency between 142 and 1050 MHz, specifically 437,9 MHz.
 
-#### <a id="12.1.5"/> 12.1.5 The NiceRF's RF4463F30 radio should use the [Si4463](https://www.silabs.com/documents/public/data-sheets/Si4464-63-61-60.pdf) radio module.
+#### <a id="13.1.5"/> 13.1.5 The NiceRF's RF4463F30 radio should use the [Si4463](https://www.silabs.com/documents/public/data-sheets/Si4464-63-61-60.pdf) radio module.
 
-<a id="12.1.5.1"/> 12.1.5.1 The Si4463 radio should work between 1,8 to 3,6 V.
+<a id="13.1.5.1"/> 13.1.5.1 The Si4463 radio should work between 1,8 to 3,6 V.
 
-<a id="12.1.5.2"/> 12.1.5.2 The Si4463 radio should have a frequency between 119 and 1050 MHz, specifically 437,9 MHz. 
+<a id="13.1.5.2"/> 13.1.5.2 The Si4463 radio should have a frequency between 119 and 1050 MHz, specifically 437,9 MHz. 
 
-<a id="12.1.5.3"/> 12.1.5.3 The Si4463 radio should also be compatible to the ISIS' antenna.
+<a id="13.1.5.3"/> 13.1.5.3 The Si4463 radio should also be compatible to the ISIS' antenna.
 
-<a id="12.2"/> 12.2 The OBDH and the TTC Board shall also be connected by more 4 GPIOs pins to monitor interruptions, reset the radio and assume other generic functions, which are: 
+<a id="13.2"/> 13.2 The OBDH and the TTC Board shall also be connected by more 4 GPIOs pins to monitor interruptions, reset the radio and assume other generic functions, which are: 
 
 | Position | Pin |   Pin Name   |
 |:--------:|:---:|:------------:|
@@ -364,44 +369,44 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 |    H1    |  9  | Transc_GPIO2 |
 |    H1    |  11 | Transc_RST   |
 
-<a id="12.3"/> 12.3 The OBDH and the TTC Board shall also be connected by one last pin where the OBDH controls the regulator, located on the EPS board, that supplies the radio, which is:
+<a id="13.3"/> 13.3 The OBDH and the TTC Board shall also be connected by one last pin where the OBDH controls the regulator, located on the EPS board, that supplies the radio, which is:
 
 | Position | Pin  |    Pin Name    |
 |:--------:|:----:|:--------------:|
 |    H1    |  12  | EN_R_PA_Transc |
 
-### <a id="13"/> 13. Current Drivers
+### <a id="14"/> 14. Current Drivers
 
-<a id="13.1"/> 13.1 The current drivers shall be two H-bridges ([DRV8833](http://www.ti.com/lit/ds/symlink/drv8833.pdf)).
+<a id="14.1"/> 14.1 The current drivers shall be two H-bridges ([DRV8833](http://www.ti.com/lit/ds/symlink/drv8833.pdf)).
 
-<a id="13.2"/> 13.2 The current drivers shall operate between 2,7 and 10,8 V.
+<a id="14.2"/> 14.2 The current drivers shall operate between 2,7 and 10,8 V.
 
-<a id="13.3"/> 13.3 The current drivers should control the Magnetorquers from Gomspace's NanoPower P110 solar panels.
+<a id="14.3"/> 14.3 The current drivers should control the Magnetorquers from Gomspace's NanoPower P110 solar panels.
 
-<a id="13.4"/> 13.4 The current drivers should be connected to the Magnetorquers' power pins, which are:
+<a id="14.4"/> 14.4 The current drivers should be connected to the Magnetorquers' power pins, which are:
 
 | Position | Pin  |     Pin Name     |
 |:--------:|:----:|:----------------:|
 |    H2    |  45  | VCC_MAGNETORQUER |
 |    H2    |  46  | VCC_MAGNETORQUER |
 
-### <a id="16"/> 16. Watchdog External 
+### <a id="15"/> 15. Watchdog External 
 
-<a id="16.1"/> 16.1 To provide a redundant Watchdog timer, should have an external watchdog together with the microcontroller. 
+<a id="15.1"/> 15.1 To provide a redundant Watchdog timer, should have an external watchdog together with the microcontroller. 
 
 
-### 17. Memory
+### 16. Memory
 
-<a id="17.1"/> 17.1 The non-volatile memory shall retain memory even when unpowered.
+<a id="16.1"/> 16.1 The non-volatile memory shall retain memory even when unpowered.
 
-<a id="17.2"/> 17.2 The non-volatile memory shall have, in total, at least 1GB of storage.
+<a id="16.2"/> 16.2 The non-volatile memory shall have, in total, at least 1GB of storage.
 
-<a id="17.3"/> 17.3 The non-volatile memory shall store data from the whole satellite.
+<a id="16.3"/> 16.3 The non-volatile memory shall store data from the whole satellite.
 
-<a id="17.4"/> 17.4 The non-volatile memory shall use a micro SD card.
+<a id="16.4"/> 16.4 The non-volatile memory shall use a micro SD card.
 
-<a id="17.5"/> 17.5 The non-volatile memory shall use a [Molex 5031821852](http://www.molex.com/pdm_docs/sd/5031821852_sd.pdf) micro SD socket.
+<a id="16.5"/> 16.5 The non-volatile memory shall use a [Molex 5031821852](http://www.molex.com/pdm_docs/sd/5031821852_sd.pdf) micro SD socket.
 
-<a id="17.6"/> 17.6 The non-volatile memory shall use 3 Nor Flash [IS25LP128-JBLE](https://github.com/floripasat/obdh/wiki/www.issi.com/WW/pdf/IS25LP032-064-128.pdf) memory ICs.
+<a id="16.6"/> 16.6 The non-volatile memory shall use 3 Nor Flash [IS25LP128-JBLE](https://github.com/floripasat/obdh/wiki/www.issi.com/WW/pdf/IS25LP032-064-128.pdf) memory ICs.
 
-<a id="17.7"/> 17.7 The non-volatile memory shall have a redundant secondary non-volatile memory of at least 32MB, in case the primary stops working.
+<a id="16.7"/> 16.7 The non-volatile memory shall have a redundant secondary non-volatile memory of at least 32MB, in case the primary stops working.
