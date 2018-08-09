@@ -262,7 +262,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 ### [*13. Telemetry Radio Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-13-telemetry-radio-interface)
 ### [*14. Current Drivers*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-14-current-drivers)
 ### [*15. Watchdog External*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-15-watchdog-external)
-### [*16. Memory*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#16-memory)
+### [*16. Memory*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-16-memory)
 
 ### <a id="7"/> 7. IMU
 
@@ -408,7 +408,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="15.1"/> 15.1 To provide a redundant Watchdog timer, should have an external watchdog together with the microcontroller. 
 
 
-### 16. Memory
+### <a id="16"/> 16. Memory
 
 <a id="16.1"/> 16.1 The non-volatile memory shall retain memory even when unpowered.
 
