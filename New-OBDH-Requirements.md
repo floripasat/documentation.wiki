@@ -253,9 +253,9 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 ### **Table of Contents**
 
-### [*7. IMU*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#7-imu)
-### [*8. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#8-microcontroller)
-### [*9. Sun Sensor Current Measure*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#9-sun-sensor-current-measure)
+### [*7. IMU*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-7-imu)
+### [*8. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-8-microcontroller)
+### [*9. Sun Sensor Current Measure*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-9-sun-sensor-current-measure)
 ### [*10. Payloads Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-10-payloads-interface)
 ### [*11. Beacon Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-11-beacon-interface)
 ### [*12. EPS Interface*](https://github.com/floripasat/documentation/wiki/New-OBDH-Requirements#-12-eps-interface)
