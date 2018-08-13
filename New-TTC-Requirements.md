@@ -1,1 +1,26 @@
-sa
+## EPS Hardware Requirements
+
+
+### **Table of Contents**
+
+### [*1. Radio Modules*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#1-Radio-Modules-1)
+
+
+
+### 1. Radio Modules
+
+<a id="1.1"/> 1.1  TTC should use a RF Module embedded with amplifier and LNA circuit to increase the output power up to 31 dBm
+
+<a id="1.2"/> 1.2 The sensitivity should have up to -126 dBm
+
+<a id="1.3"/> 1.3 The maximum output power shall be +30 dBm
+
+<a id="1.4"/> 1.4 Operating Range Temperature shall have -40 ~ +85 °C
+
+<a id="1.5"/> 1.5 Should have a working voltage range of 3.3 to 6.5 V and typical is 5 V
+
+<a id="1.5"/> 1.5  Radio Modules shall be capable to have a Baudrate of 1,2 Kbps to beacon and 2,4 kbps to transceiver 
+
+<a id="1.6"/> 1.6 The Radio Modules shall have GFSK Modulation of feature
+
+<a id="1.7"/> 1.7 Radio Modules shall have 145,9 Mhz to operate the beacon and 437,9 Mhz to eperate the Transceiver 
