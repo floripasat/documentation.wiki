@@ -66,4 +66,19 @@
 
 ### <a id="4"/> 4. Beacon 
 
-<a id="4.1"/> 4.1 .
+<a id="4.1"/> 4.1 beacon shall transmit on the frequency of 145,9 Mhz.
+Defined by the team, based on available spectrum allocation to Amateur communication.
+
+<a id="4.1"/> 4.2 Beacon must transmit periodic beacon messages at an interval of 10 seconds, except when in hibernation or shutdown mode.
+Allows ground stations to track and receive satellite data even if telecommand was not sent to the satellite.
+
+<a id="4.1"/> 4.3 beacon shall transmit packets using the NGHam and AX.25 protocols.
+Defined by the team.
+
+<a id="4.1"/> 4.4 A same beacon packet must be transmitted in both NGHam and AX.25 protocols.
+Defined by the team.
+
+<a id="4.1"/> 4.5 Between the beacon packets transmissions, the beacon MCU and radio must operate in low power mode, to save energy. Defined by the team.
+
+<a id="4.1"/> 4.6 All the beacon critical data, like time control and antenna deployment status, must be stored in a non-volatile memory.
+Defined by the team.
