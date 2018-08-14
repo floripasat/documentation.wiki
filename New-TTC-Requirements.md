@@ -61,7 +61,8 @@
 
 ### **Table of Contents**
 
-### [*4. Beacon *]
+### [*4. Beacon *](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#4-Beacon-4)
+
 
 ### <a id="4"/> 4. Beacon 
 
