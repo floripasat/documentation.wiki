@@ -4,7 +4,7 @@
 ### **Table of Contents**
 
 ### [*1. Radio Modules*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#1-radio-modules-1)
-### [*2. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#2-Microcontroller-1)
+### [*2. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#2-microcontroller-1)
 
 
 ### 1. Radio Modules
