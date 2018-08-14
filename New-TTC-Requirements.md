@@ -5,7 +5,7 @@
 
 ### [*1. Radio Modules*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#1-radio-modules-1)
 ### [*2. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#2-microcontroller-1)
-### [*3. Electrical Characteristics*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#3-electrical-characteristics-1)
+### [*3. Electrical Characteristics*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#2-electrical-characteristics-1)
 
 
 ### 1. Radio Modules
@@ -53,3 +53,4 @@
 
 <a id="3.2"/> 3.2 The beacon radio module should operate at 5V and 500 mA.
 
+<a id="3.3"/> 3.3 TTC should be connected to EPS and anothers modules using PC104 and follow [this requirement](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-123-pc104-connector).
