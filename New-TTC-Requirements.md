@@ -91,6 +91,8 @@ Defined by the team, based on link budget analysis.
 
 <a id="4.1"/> 4.9 beacon must be able to receive a 24 hour shutdown command from the OBDH module.
 
+<a id="4.1"/> 4.10 The Downlink transmissions shall be done once at a time (telemetry or beacon)
+
 
 
 
@@ -123,7 +125,14 @@ Defined by the team.
 
 <a id="5.1"/> 5.11 PAs (Power amplifiers) must just only be activated during transmissions. When they are not in operation, they must be turned off.
 
-<a id="5.1"/> 5.12
+<a id="5.1"/> 5.12  shall have the capability to receive and execute a shutdown telecommand, to cease all
+transmissions.
+
+<a id="5.1"/> 5.13 The Communications module shall be able to receive telecommands and respond to them.
+
+<a id="5.1"/> 5.14
+
+
 
 
 
