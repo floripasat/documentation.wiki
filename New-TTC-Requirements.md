@@ -3,8 +3,8 @@
 
 ### **Table of Contents**
 
-### [*1. Radio Modules*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#1-Radio-Modules-1)
-
+### [*1. Hardware*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#1-Hardware)
+### [*2. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#2-Microcontroller)
 
 
 ### 1. Radio Modules
@@ -24,3 +24,10 @@
 <a id="1.6"/> 1.6 The Radio Modules shall have GFSK Modulation of feature
 
 <a id="1.7"/> 1.7 Radio Modules shall have 145,9 Mhz to operate the beacon and 437,9 Mhz to eperate the Transceiver 
+
+
+### 2. Microcontroller
+
+<a id="2.1"/> 2.1 The Microcontroller should follow [this requirements](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-10-microcontroller).
+
+
