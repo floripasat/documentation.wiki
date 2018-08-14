@@ -51,5 +51,5 @@
 
 <a id="3.1"/> 3.1 The telemetry module should operate at 5V and 500 mA.
 
-<a id="3.2"/> 3.2 The beacon radio module should operate at 5V and 500.
+<a id="3.2"/> 3.2 The beacon radio module should operate at 5V and 500 mA.
 
