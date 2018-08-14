@@ -1,4 +1,4 @@
-## EPS Hardware Requirements
+## TTC Hardware Requirements
 
 
 ### **Table of Contents**
