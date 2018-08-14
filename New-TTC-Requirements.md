@@ -62,6 +62,7 @@
 ### **Table of Contents**
 
 ### [*4. Beacon *](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#4-Beacon-4)
+### [*5. Initialization *](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#5-Initialization-5)
 
 
 ### <a id="4"/> 4. Beacon 
@@ -82,3 +83,47 @@ Defined by the team.
 
 <a id="4.1"/> 4.6 All the beacon critical data, like time control and antenna deployment status, must be stored in a non-volatile memory.
 Defined by the team.
+
+<a id="4.1"/> 4.7 beacon shall transmit data at a baud rate of 1200 bps.
+Defined by the team, based on link budget analysis.
+
+<a id="4.1"/> 4.8 The payload from the packets transmitted by the beacon must contain at least the satellite ID 
+
+<a id="4.1"/> 4.9 beacon must be able to receive a 24 hour shutdown command from the OBDH module.
+
+
+
+
+
+### <a id="5"/> 5. Initialization
+
+<a id="5.1"/> 5.1 The FloripaSat shall have a physical device to inhibit radio frequency (RF) transmission.
+Compliance with CDS 3.3.9. 
+
+<a id="5.1"/> 5.2 No CubeSats shall generate or transmit any RF signal from the time of integration into the PPOD through 45 minutes after on-orbit deployment from the P-POD.
+Compliance with CDS.
+
+<a id="5.1"/> 5.3 transceiver shall transmit and receive on the frequency of 437,9 Mhz.
+
+<a id="5.1"/> 5.4 shall modulate and demodulate information using GFSK.
+
+<a id="5.1"/> 5.5  transceiver must receive signals from ground stations and demodulate them.
+
+<a id="5.1"/> 5.6 must interface with OBDH, exchanging encoded raw data received or to be transmitted.
+
+<a id="5.1"/> 5.7 must interface with OBDH using the SPI protocol (@2 KHz).
+Defined by the team.
+
+<a id="5.1"/> 5.8 radio must modulate raw data received from OBDH using GFSK, prior to transmission, and demodulate received data and forward raw data to OBDH.
+
+<a id="5.1"/> 5.9 transceiver shall transmit and receive data at a baud rate of 2400 bps.
+
+<a id="5.1"/> 5.10 must receive the batteries voltages from the EPS module at every 10 seconds.
+Defined by the team.
+
+<a id="5.1"/> 5.11 PAs (Power amplifiers) must just only be activated during transmissions. When they are not in operation, they must be turned off.
+
+<a id="5.1"/> 5.12
+
+
+
