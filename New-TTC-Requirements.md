@@ -5,7 +5,7 @@
 
 ### [*1. Radio Modules*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#1-radio-modules-1)
 ### [*2. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#2-microcontroller-1)
-### [*3. Electrical Characteristics*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#2-electrical-characteristics-1)
+### [*3. Electrical Characteristics*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#3-electrical-characteristics-1)
 
 
 ### 1. Radio Modules
