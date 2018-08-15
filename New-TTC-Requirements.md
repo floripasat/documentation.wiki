@@ -3,6 +3,8 @@
 
 ### **Table of Contents**
 
+### [*4. Beacon*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#4-Beacon-4)
+### [*5. Initialization*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#5-Initialization-5)
 ### [*1. Radio Modules*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#1-radio-modules-1)
 ### [*2. Microcontroller*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#2-microcontroller-1)
 ### [*3. Electrical Characteristics*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#3-electrical-characteristics-1)
