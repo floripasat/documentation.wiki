@@ -65,7 +65,7 @@
 ### [*5. Initialization*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#5-Initialization-5)
 
 
-### <a id="4"/> 4. Beacon 
+### 4. Beacon 
 
 <a id="4.1"/> 4.1 beacon shall transmit on the frequency of 145,9 Mhz.
 Defined by the team, based on available spectrum allocation to Amateur communication.
@@ -97,7 +97,7 @@ Defined by the team, based on link budget analysis.
 
 
 
-### <a id="5"/> 5. Initialization
+### 5. Initialization
 
 <a id="5.1"/> 5.1 The FloripaSat shall have a physical device to inhibit radio frequency (RF) transmission.
 Compliance with CDS 3.3.9. 
