@@ -62,7 +62,8 @@
 ### **Table of Contents**
 
 ### [*4. Beacon*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#4-Beacon-4)
-### [*5. Initialization*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#5-Initialization-5)
+### [*5. Initialization\Operation*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#5-Initialization\Operation-5)
+### [*5. Telemetry*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#6-Telemetry-6)
 
 
 ### 4. Beacon 
@@ -97,7 +98,7 @@ Defined by the team, based on link budget analysis.
 
 
 
-### 5. Initialization
+### 5. Initialization\Operation
 
 <a id="5.1"/> 5.1 The FloripaSat shall have a physical device to inhibit radio frequency (RF) transmission.
 Compliance with CDS 3.3.9. 
@@ -121,16 +122,24 @@ Defined by the team.
 <a id="5.1"/> 5.9 transceiver shall transmit and receive data at a baud rate of 2400 bps.
 
 <a id="5.1"/> 5.10 must receive the batteries voltages from the EPS module at every 10 seconds.
-Defined by the team.
+
 
 <a id="5.1"/> 5.11 PAs (Power amplifiers) must just only be activated during transmissions. When they are not in operation, they must be turned off.
 
-<a id="5.1"/> 5.12  shall have the capability to receive and execute a shutdown telecommand, to cease all
+
+### 6. Telemetry
+
+<a id="6.1"/> 6.1  should responsible to make the communication between the earth (A ground station) and the satellite.
+
+
+<a id="6.1"/> 6.2 should be bidirectional data link to receive telecommands from the earth and transmit all the requested data.
+
+<a id="6.1"/> 6.3  The Communications module shall be able to receive telecommands and respond to them.
+
+
+<a id="6.1"/> 6.4 shall have the capability to receive and execute a shutdown telecommand, to cease all
 transmissions.
 
-<a id="5.1"/> 5.13 The Communications module shall be able to receive telecommands and respond to them.
-
-<a id="5.1"/> 5.14
 
 
 
