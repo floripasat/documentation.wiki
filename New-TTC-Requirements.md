@@ -61,70 +61,64 @@
 
 ### **Table of Contents**
 
-### [*4. Beacon*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#4-Beacon-4)
-### [*5. Initialization\Operation*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#5-Initialization\Operation-5)
+### [*4. Main*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#4-Beacon-4)
+### [*5. Initialization*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#5-Initialization\Operation-5)
 ### [*5. Telemetry*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#6-Telemetry-6)
 
 
-### 4. Beacon 
+<a id="4"/>4. Main 
 
-<a id="4.1"/> 4.1 beacon shall transmit on the frequency of 145,9 Mhz.
-Defined by the team, based on available spectrum allocation to Amateur communication.
+ 
 
-<a id="4.1"/> 4.2 Beacon must transmit periodic beacon messages at an interval of 10 seconds, except when in hibernation or shutdown mode.
-Allows ground stations to track and receive satellite data even if telecommand was not sent to the satellite.
+<a id="4.1"/>4.1 The main software structure of the TT&C, shall initialize and configure the drivers to be used. 
 
-<a id="4.1"/> 4.3 beacon shall transmit packets using the NGHam and AX.25 protocols.
-Defined by the team.
+ 
 
-<a id="4.1"/> 4.4 A same beacon packet must be transmitted in both NGHam and AX.25 protocols.
-Defined by the team.
+<a id="4.2"/>4.2 After the initialization the main program must enter in a infinite loop, and all the tasks must be performed through a hardware interrupt. 
 
-<a id="4.1"/> 4.5 Between the beacon packets transmissions, the beacon MCU and radio must operate in low power mode, to save energy. Defined by the team.
+ 
 
-<a id="4.1"/> 4.6 All the beacon critical data, like time control and antenna deployment status, must be stored in a non-volatile memory.
-Defined by the team.
+<a id="5"/>5. Inicialization 
 
-<a id="4.1"/> 4.7 beacon shall transmit data at a baud rate of 1200 bps.
-Defined by the team, based on link budget analysis.
+ 
 
-<a id="4.1"/> 4.8 The payload from the packets transmitted by the beacon must contain at least the satellite ID 
+<a id="5.1"/>5.1 The watchdog timer shall reset the MCU every 16 seconds. 
 
-<a id="4.1"/> 4.9 beacon must be able to receive a 24 hour shutdown command from the OBDH module.
+ 
 
-<a id="4.1"/> 4.10 The Downlink transmissions shall be done once at a time (telemetry or beacon)
+<a id="5.2"/>5.2 The CPU... 
 
+ 
 
+<a id="5.3"/>5.3 The timer interrupt must be set to generate an interrupt every second, and count to be the system time reference. 
 
+<a id="5.3.1"/>5.3.1 This time must be store in a non-volatile memory, for the system redeem this information when a reset occurs, and continue the counting of the time. 
 
+ 
 
-### 5. Initialization\Operation
+<a id="5.4"/>5.4 The TT&C must ensure that have a communication with the EPS board. 
 
-<a id="5.1"/> 5.1 The FloripaSat shall have a physical device to inhibit radio frequency (RF) transmission.
-Compliance with CDS 3.3.9. 
+<a id="5.4.1"/>5.4.1 This communication must be through the UART bus. 
 
-<a id="5.1"/> 5.2 No CubeSats shall generate or transmit any RF signal from the time of integration into the PPOD through 45 minutes after on-orbit deployment from the P-POD.
-Compliance with CDS.
+<a id="5.4.2"/>5.4.2 Must be configured at a transfer rate of 4800 bps. 
 
-<a id="5.1"/> 5.3 transceiver shall transmit and receive on the frequency of 437,9 Mhz.
+ 
 
-<a id="5.1"/> 5.4 shall modulate and demodulate information using GFSK.
+<a id="5.5"/>5.5 The TT&C must ensure that have a communication with the OBDH board. 
 
-<a id="5.1"/> 5.5  transceiver must receive signals from ground stations and demodulate them.
+<a id="5.5.1"/>5.5.1 This communication must be through the SPI bus 
 
-<a id="5.1"/> 5.6 must interface with OBDH, exchanging encoded raw data received or to be transmitted.
+<a id="5.5.2"/>5.5.2 Must be configured at a transfer rate of 2400 bps. 
 
-<a id="5.1"/> 5.7 must interface with OBDH using the SPI protocol (@2 KHz).
-Defined by the team.
+ 
 
-<a id="5.1"/> 5.8 radio must modulate raw data received from OBDH using GFSK, prior to transmission, and demodulate received data and forward raw data to OBDH.
+5.6 The antenna must be inicialized 
 
-<a id="5.1"/> 5.9 transceiver shall transmit and receive data at a baud rate of 2400 bps.
-
-<a id="5.1"/> 5.10 must receive the batteries voltages from the EPS module at every 10 seconds.
+5.7 The radio modules must be inicialized. 
 
 
-<a id="5.1"/> 5.11 PAs (Power amplifiers) must just only be activated during transmissions. When they are not in operation, they must be turned off.
+
+
 
 
 ### 6. Telemetry
