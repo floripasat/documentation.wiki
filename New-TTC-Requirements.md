@@ -66,7 +66,7 @@
 ### [*5. Telemetry*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#6-Telemetry-6)
 
 
-<a id="4"/>### 4. Main 
+### <a id="4"/> 4. Main 
 
  
 
@@ -78,7 +78,7 @@
 
  
 
-<a id="5"/>### 5. Inicialization 
+### <a id="5"/> 5. Inicialization 
 
  
 
