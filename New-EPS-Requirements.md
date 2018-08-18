@@ -237,7 +237,7 @@
 
 <a id="8.6"/> 8.6 Shall have two heaters and each should be connected to a battery.
 
-<a id="8.8"/> 8.8 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown on [this table](https://github.com/floripasat/eps/wiki/Interfaces#batteries-heaters-connector)
+<a id="8.7"/> 8.7 Heaters should be connected to EPS board using 8-pin Header Picoblade connectors and connected as shown on [this table](https://github.com/floripasat/eps/wiki/Interfaces#batteries-heaters-connector)
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
@@ -252,19 +252,19 @@
 
 <a id="9.1.3"/> 9.1.3 The batteries monitoring chip shall measure:
 
-*	batteries individual voltage (±5% error);
-*	batteries charging current (±5% error);
+*	batteries individual voltage (up to 4.6 ± 0.23 V);
+*	batteries charging current (up to 5.12 ± 0.256 A);
 *	batteries discharging current (±5% error);
-*	batteries average current (±5% error);
+*	batteries average current (up to 5.12 ± 0.256 A);
 *	batteries accumulated current (±5% error);
-*	EPS temperature (±2°C error);
-*	number of charge/discharge cycles of the batteries (0% error).
+*	EPS temperature (-128  to 128   ± 2 ºC with ±2°C error);
+*	number of charge/discharge cycles of the batteries (up to 512 cycles).
 
 <a id="9.2"/> 9.2 Protection
 
 <a id="9.2.1"/> 9.2.1 EPS Shall have batteries undervoltage protection case the batteries voltage is under 5.4 V ±10 %. 
 
-<a id="9.2.2"/> 9.2.2 EPS Shall have batteries overcurrent voltage case the batteries is over 3.3A ±5 %.
+<a id="9.2.2"/> 9.2.2 EPS Shall have batteries overcurrent voltage case the batteries is over 3.3 A ±5 %.
 
 <a id="9.2.3"/> 9.2.3 EPS shall be able to cut off the power delivering to all subsystems (excepting itself and the beacon transmitter) in case of critical low batteries state of charge scenarios.
 
@@ -280,7 +280,7 @@
 * A SRAM Memory of 64 + 2 KB
 * A Flash Memory of 512 KB
 * Ultra-Low-Power Consumption
-* Low Suplly Voltage Range: 3.6 V to 1.8 V
+* Low Supply Voltage Range: 3.6 V to 1.8 V
 * Full-Speed Universal Serial Bus
 * Four 16-bit timers With 3, 5, or 7 Capture/Compare Registers
 * A 12 Bit Analog to Digital Converter (ADC)
@@ -336,7 +336,7 @@
 
 
 #### <a id="11.4"/> 11.4 Boost Output Voltage
-11.4.1
+
 <a id="11.4.1"/> 11.4.1  Should use a single and dual CMOS operational amplifiers, respectively, with low-voltage, low-power, and rail-to-rail output swing capabilities.
 
 <a id="11.4.2"/> 11.4.2 Should use:
@@ -347,12 +347,12 @@
 
 #### <a id="11.5"/> 11.5 Main Power Bus Voltage 
 
-<a id="11.4.1"/> 11.4.1 Should be similar than [Boos Output Voltage](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements11.4.1)
+<a id="11.5.1"/> 11.5.1 Should be similar than [Boos Output Voltage](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements11.4.1)
 
-<a id="11.4.2"/> 11.4.2 The main power bus shall have a voltage adaptation system for measurements with an error of no more than 1.5%.
+<a id="11.5.2"/> 11.5.2 The main power bus shall have a voltage adaptation system for measurements with an error of no more than 1.5%.
 
 
-<a id="11.4.3"/> 11.4.3 The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.
+<a id="11.5.3"/> 11.5.3 The main power bus voltage shall be measured by the EPS microcontroller with an error of no more than 1.5%.
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
@@ -360,86 +360,21 @@
 
 #### <a id="12.1"/> 12.1 Remove Before Flight Connector
 
-<a id="12.1.1"/> 12.1.1 The sattelite should use a Remove Before Flight using 4-pin Header Picoblade connectors and connected as shown below:
- 
-- Pin 1: +RBF (Connected to +Vbat)
-- Pin 2: +RBF (Connected to +Vbat)
-- Pin 3: -RBF (Connected to mosfet gate)
-- Pin 4: -RBF (Connected to mosfet gate)
+<a id="12.1.1"/> 12.1.1 The satellite should use a Remove Before Flight using 4-pin Header Picoblade connectors and connected as shown on [this table](https://github.com/floripasat/eps/wiki/Interfaces#remove-before-flight-connector).
+
+*P.S.: With  flight Model, should Swap  the pin 2 by pin 3. So 2 RBF jumpers can be used*
 
 
 #### <a id="12.2"/> 12.2 RTD Connectors
 
-<a id="12.2.1"/> 12.2.1 The sattelite should use a RTD1 using 8-pin Header Picoblade connectors and connected as shown below:
+<a id="12.2.1"/> 12.2.1 The satellite should use a RTD1 using 8-pin Header Picoblade connectors and connected as shown on [this table](https://github.com/floripasat/eps/wiki/Interfaces#rtd1-connector).
 
-- Pin 1: RTD6 (RTD6 positive connection)
-- Pin 2: RTD common (RTD negative connection)
-- Pin 3: RTD2 (RTD2 positive connection)
-- Pin 4: RTD common (RTD negative connection)
-- Pin 5: RTD3 (RTD3 positive connection)
-- Pin 6: RTD common (RTD negative connection)
-- Pin 7: NTC (Batteries charger NTC connection)
-- Pin 8: RTD common (RTD negative connection)
-
-
-<a id="12.2.2"/> 12.2.2 The sattelite should use a RTD2 using 8-pin Header Picoblade connectors and connected as shown below:
-
-- Pin 1: RTD0 (RTD0 positive connection)
-- Pin 2: RTD common (RTD negative connection)
-- Pin 3: RTD1 (RTD1 positive connection)
-- Pin 4: RTD common (RTD negative connection)
-- Pin 5: RTD4 (RTD4 positive connection)
-- Pin 6: RTD common (RTD negative connection)
-- Pin 7: RTD5 (RTD5 positive connection)
-- Pin 8: RTD common (RTD negative connection)
+<a id="12.2.2"/> 12.2.2 The sattelite should use a RTD2 using 8-pin Header Picoblade connectors and connected as shown on [this table](https://github.com/floripasat/eps/wiki/Interfaces#rtd2-connector).
 
 
 #### <a id="12.3"/> 12.3 PC104 Connector
 
-<a id="12.3.1"/> 12.3.1 The satellite should use a PC104 connector to connect to other boards and connected as shown below:
-
-
-#### H1 (internal)
-- Pin 1: GND
-- Pin 2: GND
-- Pin 3: GND
-- Pin 4: GND
-- Pin 10: Beacon PA regulator enable
-- Pin 12: Main Radio PA regulator enable 
-- Pin 29: GND
-- Pin 30: GND
-- Pin 31: GND
-- Pin 32: GND
-- Pin 41: BUS0 SDA
-- Pin 43: BUS0 SCL 
-- Pin 45: OBDH regulator output 
-- Pin 46: OBDH regulator output
-- Pin 47: Payload regulator output
-- Pin 48: Payload regulator output 
-- Pin 49: Main radio PA regulator output
-- Pin 50: Main radio PA regulator output 
-- Pin 51: Beacon PA regulator output 
-- Pin 52: Beacon PA regulator output
-
-#### H2 (external)
-
-- Pin 1: GND
-- Pin 2: GND
-- Pin 3: GND
-- Pin 4: GND
-- Pin 5: BUS6
-- Pin 25: Payload regulator output 
-- Pin 26: Payload regulator output 
-- Pin 27: EPS-Beacon regulator output 
-- Pin 28: EPS-Beacon regulator output 
-- Pin 29: GND
-- Pin 30: GND
-- Pin 31: GND
-- Pin 32: GND
-- Pin 35: Antenna regulator output
-- Pin 36: Antenna regulator output  
-- Pin 45: Main power bus 
-- Pin 46: Main power bus 
+<a id="12.3.1"/> 12.3.1 The satellite should use a PC104 connector to connect to other boards and connected as shown on [this table](https://github.com/floripasat/eps/wiki/Interfaces#pc104).
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
