@@ -293,7 +293,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="9.1.4"/> 9.1.4 The TLV341AIDBVR should have 0.3mV as input offset voltage.
 
-#### <a id="9.2"/> 9.2 The currents shall be measured by the [MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf) current sense amplifier in the EPS board. 
+#### <a id="9.2"/> 9.2 The currents shall be measured by the [MAX9934TAUA+](https://datasheets.maximintegrated.com/en/ds/MAX9934.pdf) current sense amplifier.
 
 <a id="9.2.1"/> 9.2.1 The MAX9934TAUA+ should work between 2.5 to 3.6V.
 
@@ -305,13 +305,11 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 ### <a id="10"/> 10. Payloads Interface
 
-<a id="10.1"/> 10.1 The OBDH shall use the I²C-bus (I²C_0) shared with EPS.
+<a id="10.1"/> 10.1 The OBDH shall use the [BUS0](https://github.com/floripasat/documentation/wiki/Data-Path-Diagram#bus-0---main-ic-bus-of-the-satellite) to exchange data with payloads.
 
-<a id="10.2"/> 10.2 The Payloads shall be supplied through the GPIOs, one to each Payload.
+<a id="10.2"/> 10.2 The Payloads shall be enabled through the GPIOs, one to each Payload.
 
-<a id="10.3"/> 10.3 The OBDH shall control the regulator on the EPS board through the GPIOs. 
-
-<a id="10.4"/> 10.4 The pins used to the connections should be as:
+<a id="10.2.1"/> 10.2.1 The pins used to the connections should be as:
 
 | Position | Pin  |    Pin Name    |
 |:--------:|:----:|:--------------:|
