@@ -144,7 +144,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.3.2"/> 3.3.2 Should update the energy level of the satellite.
 
-<a id="3.3.3"/> 3.3.3 Should send the EPS data package in the memory.
+<a id="3.3.3"/> 3.3.3 Should send the EPS data package to the “store data task”.
 
 
 #### <a id="3.4"/> 3.4 The Store data task should have the following requirements:
@@ -177,7 +177,6 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.5.1"/> 3.5.1 Should read data from the following sensors presenting in solar panels:
  - Photodiodes
- - Magnetorquers
  - Gyroscopes
  - Temperature sensor
 
@@ -190,7 +189,6 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 | Information | Length (Bytes) |
 |:------------------------------------------|:--|
-| Satellite ID: "FLORIPASAT" | 10 |
 | Batteries voltages | 4 |
 | Batteries tempearatures | 6 |
 | Total charge of batteries | 2 |
@@ -225,7 +223,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 <a id="3.8.2"/> 3.8.2 Should change the period that a telemetry package is send to the GRS, depending of the energy level:
 - Energy level 1 or 2 : 60s
 - Energy level 1 or 3 : 120s
-- Other levels : No send the telemetry package
+- Other levels : Do not send telemetry packages
 
 <a id="3.8.3"/> 3.8.3 Should send the telemetry packet to the radio modules to be sent to earth.
 
