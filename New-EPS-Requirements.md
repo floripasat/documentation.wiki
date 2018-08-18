@@ -611,4 +611,4 @@ When battery charge is increasing:
 
 * Put what kinds of situations EPS enable or disabled OBDH or Payloud modules.
 
-	
+*Modify item 24.3 and explain PI Controler and not PWM.
