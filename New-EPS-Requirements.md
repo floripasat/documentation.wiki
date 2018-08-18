@@ -175,7 +175,7 @@
 
 <a id="5.2.1"/> 5.2.1 The output voltage should be 5 V with a maximum current of 3 A.
 
-<a id="5.2.2"/> 5.2.2 This regulator should be enabled or disabled by EPS.
+<a id="5.2.2"/> 5.2.2 This regulator should be enabled or disabled by EPS through the pin P1.3.
 
 <a id="5.2.3"/> 5.2.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.7).
 
@@ -183,7 +183,7 @@
 
 <a id="5.3.1"/> 5.3.1 The output voltage should be 3.3 V with a maximum current of 1 A.
 
-<a id="5.3.2"/> 5.3.2 This regulators should be enabled or disabled by EPS.
+<a id="5.3.2"/> 5.3.2 This regulators should be enabled or disabled by EPS through the pin P1.2.
 
 <a id="5.3.3"/> 5.3.3 Should follow this requirements: [5.1.3](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.3), [5.1.4](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.4), [5.1.5](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.5), [5.1.6](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.6) and [5.1.7](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements5.1.7).
 
@@ -417,7 +417,7 @@
 
 ### <a id="14"/> 14. Solar Panels Current Measurements
 
-<a id="14.1"/> 14.1 The EPS MCU shall read from the internal ADC module, the current provided by solar panels.
+<a id="14.1"/> 14.1 The EPS MCU shall read from the internal ADC module, the current provided by solar panels. 
 
 <a id="14.2"/> 14.2 This read shall happen every 100 milliseconds.
 
@@ -503,30 +503,20 @@ When battery charge is increasing:
 
 <a id="21.3"/> 21.3 The EPS MCU shall have the following behaviors at each level: 
 
-* Level 1: 
+| Level |  BTI  |  GTR  |  TTI  |  PE  |  ROA  |
+|:-----:|:-----:|:-----:|:-----:|:----:|:-----:|
+|  L1   |  10s  |  on   |  60s  |  on  |   on  |
+|  L2   |  10s  |  on   |  60s  | off  |   on  |
+|  L3   |  20s  |  on   |  120s | off  |   on  |
+|  L4   |  30s  |  on   |  off  | off  |   on  |
+|  L5   |  30s  |  off  |  off  | off  |  off  |
 
-  - OBDH Regulator: ON
-  - Payload Regulator: ON 
+* (BTI) Beacon signal Transmission Interval. 
+* (GTR) Enable/Disable General Telecommands Reception
+* (TTI) Transceiver periodic telemetry signal Transmission Interval
+* (PE) Enable/Disable Payloads Experiment
+* (ROA) Turn on/off Regulators of OBDH, Antenna module
 
-* Level 2: 
-
-  - OBDH Regulator: ON 
-  - Payload Regulator: OFF 
-
-* Level 3: 
-
-  - OBDH Regulator: ON 
-  - Payload Regulator: OFF 
-
-* Level 4: 
-
-  - OBDH Regulator: ON 
-  - Payload Regulator: OFF 
-
-* Level 5: 
-  
-  -  OBDH Regulator: OFF 
-  -  Payload Regulator: OFF 
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
@@ -591,11 +581,9 @@ When battery charge is increasing:
 
 ### <a id="24"/> 24. Batteries Temperature Control Algorithm Execution
 
-<a id="24.1"/> 24.1 The EPS MCU shall have an algorithm to control the batteries temperatures.
+<a id="24.1"/> 24.1 The EPS shall be able to control the FloripaSat's batteries temperature within ±2°C steady state error from the set point. Also, EPS shall guarantee that the batteries will operate under appropriate temperature conditions (between 0°C and 45°C ). 
 
-<a id="24.2"/> 24.2 The EPS shall be able to control the FloripaSat's batteries temperature within ±2°C steady state error from the set point. Also, EPS shall guarantee that the batteries will operate under appropriate temperature conditions (between 0°C and 45°C ). 
-
-<a id="24.3"/> 24.3 The EPS shall provide PWM signals to control the battery heating system. The period of the PWM signals must be 20 ms ± 1ms and the duty cycles should not differ from the desired value by more than 1%.
+<a id="24.2"/> 24.2 The EPS shall provide PWM signals to control the battery heating system. The period of the PWM signals must be 20 ms ± 1ms and the duty cycles should not differ from the desired value by more than 1%.
  
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
  
@@ -608,14 +596,19 @@ When battery charge is increasing:
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
 
-Outstanding
+### TO DO:
+* Modify the item of: 3.2.8 The EPS shall have a step-up converter to charge the batteries from the solar panels with at least 75% of efficiency;  3.2.9 The step-up converter output shall have a voltage adaptation system for measurements with an error of no more than 1.5%. Defined by the team;  3.2.10 The step-up converter output shall be measured by the EPS microcontroller with an error of no more than 1.5%
 
-3.2.8 The EPS shall have a step-up converter to charge the batteries from the solar panels with at least 75% of efficiency.
-3.2.9 The step-up converter output shall have a voltage adaptation system for measurements with an error of no more than 1.5%. Defined by the team.
-3.2.10 The step-up converter output shall be measured by the EPS microcontroller with an error of no more than 1.5%
+* reformulate item 4.2
 
-reformulate item 4.2
+* 4.4 Remove Before Flight
 
-4.4 Remove Before Flight
+* Complete item  9.1.3 with current of discharging and batteries accumulated.
+
+* Remove some itens from 10.1 
+
+* Put the resolution of item 14.1
+
+* Put what kinds of situations EPS enable or disabled OBDH or Payloud modules.
 
 	
