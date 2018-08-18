@@ -351,21 +351,6 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 |    H1    |  39  | SPI0_MOSI |
 |    H1    |  40  | SPI0_CSn  |
 
-<a id="13.1.1"/> 13.1.1 The NiceRF's RF4463F30 radio should operate with 3,3 to 6,5 V as input voltage in the TTC board, specifically with 5 V.
-
-<a id="13.1.2"/> 13.1.2 The NiceRF's RF4463F30 radio should transmit and receive data in 64 or 128 bytes.
-
-<a id="13.1.3"/> 13.1.3 The NiceRF's RF4463F30 radio should be compatible to the ISIS' antenna.
-
-<a id="13.1.4"/> 13.1.4 The NiceRF's RF4463F30 radio should have a frequency between 142 and 1050 MHz, specifically 437,9 MHz.
-
-#### <a id="13.1.5"/> 13.1.5 The NiceRF's RF4463F30 radio should use the [Si4463](https://www.silabs.com/documents/public/data-sheets/Si4464-63-61-60.pdf) radio module.
-
-<a id="13.1.5.1"/> 13.1.5.1 The Si4463 radio should work between 1,8 to 3,6 V.
-
-<a id="13.1.5.2"/> 13.1.5.2 The Si4463 radio should have a frequency between 119 and 1050 MHz, specifically 437,9 MHz. 
-
-<a id="13.1.5.3"/> 13.1.5.3 The Si4463 radio should also be compatible to the ISIS' antenna.
 
 <a id="13.2"/> 13.2 The OBDH and the TTC Board shall also be connected by more 4 GPIOs pins to monitor interruptions, reset the radio and assume other generic functions, which are: 
 
@@ -376,7 +361,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 |    H1    |  9  | Transc_GPIO2 |
 |    H1    |  11 | Transc_RST   |
 
-<a id="13.3"/> 13.3 The OBDH and the TTC Board shall also be connected by one last pin where the OBDH controls the regulator, located on the EPS board, that supplies the radio, which is:
+<a id="13.3"/> 13.3 The OBDH and the TTC Board shall also be connected by one last pin where the OBDH controls the regulator, located on the EPS board, that supplies the radio, which is: 
 
 | Position | Pin  |    Pin Name    |
 |:--------:|:----:|:--------------:|
