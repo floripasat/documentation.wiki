@@ -32,36 +32,24 @@
 
 ### [*12. Connectors*](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements#-12-connectors)
 
-### 1. Batteries Charge Board
+### 1. Batteries Charger
 
-#### <a id="1.1"/> 1.1 Interface
+<a id="1.1"/> 1.1 Its necessary use a external board to charge the batteries before the flight. [M][I]
 
-<a id="1.1.1"/> 1.1.1 Its necessary use a external board to charge the batteries before the flight. [M]
+<a id="1.2"/> 1.2 The EPS shall have an external connector to charge the batteries that support 3 A and shall have pins redundancy.The connector shall have 2 pins for ground power and 2 pins for Vcharging_batteries  .[M][I][R]
 
-<a id="1.1.2"/> 1.1.2 This external board should be connected to the EPS board using wires in the headers with ground and Vcc. [S]
-
-
-<a id="1.1.3"/> 1.1.3 The EPS shall have an external connector to charge the batteries.
+<a id="1.3"/> 1.3 Its necessary charging safely and using charging methods for lithium-ion batteries.[M][T]
 
 
-<a id="1.1.4"/> 1.1.4 This board should have battery conditioning, temperature monitoring, charge termination, charge-status indication, and AutoComp charge-rate compensation in a single 8-pin IC. [M]
+<a id="1.4"/> 1.4  Charging method for lithium-ion batteries shall have three stage:[M][A][T]
 
+* When batteries voltage are under 5.6 -6 V shall have use "a conditioning" stage. The  batteries are charged with a 0.1C current limit until it reach 6V.
 
-#### <a id="1.2"/> 1.2 Electrical Characteristics
+* CC stage: The batteries are connected to a current-limited power supply, limited to 0.5C - 0.7C, until the cells voltage reach 8.2V.
+* CV stage: When the batteries reach 8.4V.  The charger shall acts as a voltage limited power supply. The batteries voltage remain at 8.4V while the charge current drops gradually until charge current is between 0.03C and 0.1C of the labeled capacity.
 
-<a id="1.2.1"/> 1.2.1 The voltage output typical of this board should be 9.4 V with a +/- 1% Voltage Accuracy as shows on [this table](https://github.com/floripasat/eps/wiki/External-Hardware#batteries-charger).[M]
+<a id="1.5"/> 1.5 The board to charger should have battery conditioning, temperature monitoring, charge termination, charge-status indication, and AutoComp charge-rate compensation with this charger parameters: [this table](https://github.com/floripasat/eps/wiki/External-Hardware#batteries-charger). [C][A]
 
-<a id="1.2.2"/> 1.2.2 The current output typical of this board should be 1.52 A and don't be less than 1.385 neither bigger than 1.677 A. [M]
-
-
-#### <a id="1.3"/> 1.3 Mechanical Characteristics
-
-<a id="1.3.1"/> 1.3.1 Its necessary use a external board to charge de batteries before the flight and connected as shown below:
-
--	Pin 1: Vcharging_batteries (Batteries positive charging pin) 
--	Pin 2: Vcharging_batteries (Batteries positive charging pin) 
--	Pin 3: PGND (Power Ground) 
--	Pin 4: PGND (Power Ground) 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
 
@@ -69,47 +57,52 @@
 
 #### <a id="2.1"/> 2.1 Interface
 
-<a id="2.1.1"/> 2.1.1 The nergy should harvested in two rechargeable lithium-ion batteries connected in series.
+<a id="2.1.1"/> 2.1.1 The energy should stored in two rechargeable lithium-ion batteries connected in series. [S][I][A]
 
-<a id="2.1.2"/> 2.1.2  The batteries shall fixed on a auxiliary board called battery board.
+<a id="2.1.2"/> 2.1.2 The batteries must be cylindrical of 18650 size.
 
-<a id="2.1.3"/> 2.1.3 The batteries shall connected to the EPS PCB using a power header( 5X2IPS1-105-01-S-D) with 10 pins (5x2) as shown below:
--	Pin 1, Pin 2, Pin 3 and Pin 4: +Vbat (Batteries positive pin)
--	Pin 5, Pin 6, Pin 7 and Pin 8: -Vbat (Batteries negative pin)
--	Pin 9 and Pin 10: Vbat_common (Batteries middle connection)
+<a id="2.1.3"/> 2.1.3  The batteries shall fixed on a auxiliary board called battery board. [M][I][A]
+
+<a id="2.1.4"/> 2.1.4 The batteries shall connected to the EPS PCB in three connections; Batteries positive voltage, batteries negative voltage and Batteries middle connection. The connector shall be a power header, shall support until 6 A and shall have pins redundancy. [C][I][R].
 
 
 #### <a id="2.2"/> 2.2 Electrical Characteristics
 
-<a id="2.2.1"/> 2.2.1 The batteries shall a Nominal Voltage of 3.78 V for each one (8.4 V ±200 mV for both)
+<a id="2.2.1"/> 2.2.1 The batteries shall a nominal voltage of 3.78 V for each one (7.56 V ±200 mV for both)
 
-<a id="2.2.2"/> 2.2.2 The batteries shall a minimum capacity of 3Ah ± 200mAh.
+<a id="2.2.2"/> 2.2.2 The batteries shall a minimum capacity of 2850mAh ± 200mAh.
 
-<a id="2.2.3"/> 2.2.3 The Power Header must have a minimum charge current of 2950 mA.
+<a id="2.2.3"/> 2.2.3 The batteries shall have a  nominal capacity of 2950mAh (1C)
 
-<a id="2.2.4"/> 2.2.4 The Power Header must have a maximum charge current of 5900 mA.
+<a id="2.2.4"/> 2.2.4. Batteries charging method must be: CC-CV (constant voltage with limited current)
 
-<a id="2.2.5"/> 2.2.5 The batteries board shall connect two batteries in series and should supply up to 22.2 Wh.
+<a id="2.2.5"/> 2.2.5 The Power Header must have a maximum charge current of 2950 mA.
 
-<a id="2.2.6"/> 2.2.6 The batteries shall a cut discharge cut-off voltage about 2.75 V.
+<a id="2.2.6"/> 2.2.6 The Power Header must have a maximum discharge current of 5900 mA.
 
-<a id="2.2.7"/> 2.2.7 The batteries shall present a voltage difference of no higher than 25 mV before the series connection.
+<a id="2.2.7"/> 2.2.7 The batteries board shall connect two batteries in series and should supply up to 25 Wh.
 
-<a id="2.2.8"/> 2.2.8 The operating temperature range of the batteries should be between 0 and 45ºC.
+<a id="2.2.8"/> 2.2.8 The EPS shall have a cut-off protection when a battery cell reaches 2.75 V or less.
 
-<a id="2.2.8"/> 2.2.8 The system shall have energy levels to provide power to the satellite subsystem according  to this level.
+<a id="2.2.9"/> 2.2.9 The batteries shall present a voltage difference of no higher than 25 mV before the series connection.
 
+<a id="2.2.10"/> 2.2.10 The operating temperature range of the batteries should be : 
+* Charge : 0 to 45℃ 
 
+* Discharge: -20 to 50℃
+
+<a id="2.2.11"/> 2.2.11 The system shall have energy levels to provide power to the satellite subsystem according  to this level.
 
 
 #### <a id="2.3"/> 2.3 Mechanical Characteristics
 
+<a id="2.3.1"/> 2.3.1 The batteries board shall have four holes 3.5mm size to fix EPS board with screws and isolators.
 
-<a id="2.3.1"/> 2.3.1 The batteries shall fixed in the batteries board by a 18650 battery holder.
+<a id="2.3.2"/> 2.3.2 The batteries shall be soldered in the batteries board by a 18650 battery holder.
 
-<a id="2.3.2"/> 2.3.2 The battery holder should hold the batteries when have vibration on the satellite.
+<a id="2.3.3"/> 2.3.3 The battery holder should hold the batteries when have vibration on the satellite  defined in the section 2.4.1 of [this Handbook](http://aerospacebiz.jaxa.jp/wp-content/uploads/2016/07/jem_handbook_eng.pdf#%5B%7B%22num%22%3A48%2C%22gen%22%3A0%7D%2C%7B%22name%22%3A%22XYZ%22%7D%2C82%2C662%2C0%5D).
 
-<a id="2.3.3"/> 2.3.3 A mechanical holder shall placed over the batteries and screwed to the board.
+<a id="2.3.4"/> 2.3.4 A mechanical holder shall placed over the batteries and screwed to the board.
 
 
 [Back to Top](https://github.com/floripasat/documentation/wiki/New-EPS-Requirements)
