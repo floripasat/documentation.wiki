@@ -143,6 +143,21 @@
 
 * (BTI) Beacon signal Transmission Interval. 
 
+<a id="6.4.2"/> 6.4.2 The beacon packet shoud be the following structure:
+
+| Information | Length (Bytes) |
+|:------------------------------------------|:--|
+| Satellite ID: "FLORIPASAT" | 10 |
+| Batteries voltages | 4 |
+| Batteries tempearatures | 6 |
+| Total charge of batteries | 2 |
+| Solar panels currents | 12 |
+| Solar panels voltages | 6 |
+| Overall status of the satellite | 2 |
+| Accelerometer and gyroscope | 12 |
+| Time since boot | 4 |
+| Number of OBDH module resets since launch | 2 |
+
 
 
 
