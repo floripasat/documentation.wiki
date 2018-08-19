@@ -129,7 +129,7 @@
 
 <a id="6.3"/> 6.3 TT&C Should receive data from EPS, whenever requested. 
 
-<a id="6.4"/> 6.4 TT&C Should be responsible to transmitted to GRS the beacon packet of data, containing the data from the EPS or the OBDH module.
+<a id="6.4"/> 6.4 TT&C Should be responsible to transmitted to GRS the beacon packet of data, containing the data from the EPS and the OBDH module.
 
 <a id="6.4.1"/> 6.4.1 This beacon packet should be transmitted periodically, and the frequency that is transmitted should vary with energy level:
 
@@ -143,7 +143,7 @@
 
 * (BTI) Beacon signal Transmission Interval. 
 
-<a id="6.4.2"/> 6.4.2 The beacon packet shoud be the following structure:
+<a id="6.4.2"/> 6.4.2 The beacon packet shoud have the following structure:
 
 | Information | Length (Bytes) |
 |:------------------------------------------|:--|
@@ -158,6 +158,9 @@
 | Time since boot | 4 |
 | Number of OBDH module resets since launch | 2 |
 
+<a id="6.5"/> 6.5 The beacon radio should reset every 10 minutes.
+
+<a id="6.6"/> 6.6 The beacon System should reset every 12 hours.
 
 
 
