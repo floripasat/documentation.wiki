@@ -163,8 +163,8 @@
 <a id="6.6"/> 6.6 The beacon System should reset every 12 hours.
 
 <a id="6.7"/> 6.7 When the OBDH send a command, the Beacon should execute the command:
-- "Shutdown".
-- "Request antenna mutex".
+- "Shutdown"
+- "Request antenna mutex"
 
 
 
