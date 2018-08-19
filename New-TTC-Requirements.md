@@ -166,6 +166,8 @@
 - "Shutdown"
 - "Request antenna mutex"
 
+<a id="6.8"/> 6.8 The beacon Radio should activates the reception of data, if the OBDH have a critical failure.
+
 
 
 
