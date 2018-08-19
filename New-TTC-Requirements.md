@@ -63,7 +63,7 @@
 
 ### [*4. Main*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#4-Beacon-4)
 ### [*5. Initialization*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#5-Initialization\Operation-5)
-### [*5. Telemetry*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#6-Telemetry-6)
+### [*5. Beacon Tasks*](https://github.com/floripasat/documentation/wiki/New-TTC-Requirements#6-Telemetry-6)
 
 
 ### <a id="4"/> 4. Main 
@@ -112,27 +112,39 @@
 
  
 
-5.6 The antenna must be inicialized 
+<a id="5.6"/>5.6 The antenna must be inicialized 
 
-5.7 The radio modules must be inicialized. 
-
-
+<a id="5.7"/>5.7 The radio modules must be inicialized. 
 
 
 
 
-### 6. Telemetry
-
-<a id="6.1"/> 6.1  should responsible to make the communication between the earth (A ground station) and the satellite.
 
 
-<a id="6.1"/> 6.2 should be bidirectional data link to receive telecommands from the earth and transmit all the requested data.
+### <a id="6"/> 6. Beacon Tasks
 
-<a id="6.1"/> 6.3  The Communications module shall be able to receive telecommands and respond to them.
+<a id="6.1"/> 6.1 The beacon should deployed the antenna and configure to operate of a 145 Mhz band.
+
+<a id="6.2"/> 6.2 TT&C Should receive data from OBDH, whenever requested.
+
+<a id="6.3"/> 6.3 TT&C Should receive data from EPS, whenever requested. 
+
+<a id="6.4"/> 6.4 TT&C Should be responsible to transmitted to GRS the beacon packet of data, containing the data from the EPS or the OBDH module.
+
+<a id="6.4.1"/> 6.4.1 This beacon packet should be transmitted periodically, and the frequency that is transmitted should vary with energy level:
+
+| Level |  BTI  | 
+|:-----:|:-----:|
+|  L1   |  10s  |  
+|  L2   |  10s  | 
+|  L3   |  20s  | 
+|  L4   |  30s  | 
+|  L5   |  30s  |
+
+* (BTI) Beacon signal Transmission Interval. 
 
 
-<a id="6.1"/> 6.4 shall have the capability to receive and execute a shutdown telecommand, to cease all
-transmissions.
+
 
 
 
