@@ -10,7 +10,7 @@
 
 ### 1. Radio Modules
 
-<a id="1.1"/> 1.1 Basic Charactetistics 
+####<a id="1.1"/> 1.1 Basic Charactetistics 
 
 <a id="1.1.1"/> 1.1.1 TTC should use a RF Module embedded with amplifier and LNA circuit to increase the output power up to 31 dBm to control beacon and transceiver.
 
@@ -27,14 +27,14 @@
 <a id="1.1.7"/> 1.1.7 The antenna output of the radio module should be connected to  the respective connector over a 50 Ω coupled trace.
 
 
-<a id="1.2"/> 1.2 Beacon 
+#### <a id="1.2"/> 1.2 Beacon 
 
 <a id="1.2.1"/> 1.2.1 Radio Modules shall be capable to have a Baudrate of 1,2 Kbps to beacon.
 
 <a id="1.2.2"/> 1.2.2 Radio Modules shall have 145,9 Mhz to operate the beacon. 
 
 
-<a id="1.3"/> 1.3 Transceiver
+#### <a id="1.3"/> 1.3 Transceiver
 
 <a id="1.3.1 "/> 1.3.1 Radio Modules shall be capable to have a Baudrate of 2,4 kbps to transceiver.
 
