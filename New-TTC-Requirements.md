@@ -10,7 +10,7 @@
 
 ### 1. Radio Modules
 
-####<a id="1.1"/> 1.1 Basic Charactetistics 
+#### <a id="1.1"/> 1.1 Basic Charactetistics 
 
 <a id="1.1.1"/> 1.1.1 TTC should use a RF Module embedded with amplifier and LNA circuit to increase the output power up to 31 dBm to control beacon and transceiver.
 
