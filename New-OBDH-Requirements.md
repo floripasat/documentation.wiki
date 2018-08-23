@@ -151,7 +151,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 
 <a id="3.4.1"/> 3.4.1 Should read the status memory, and send over queue to housekeeping task.
 
-<a id="3.4.1"/> 3.4.1 Should read and package the following data from the queue:
+<a id="3.4.2"/> 3.4.2 Should read and package the following data from the queue:
 
 | Data                 | Length [bytes] |
 |----------------------|:--------------:|
@@ -171,7 +171,7 @@ These structures can be visualized [here](https://github.com/floripasat/obdh/wik
 | Joinville            | 7              |
 | TOTAL                | 187            |
 
-<a id="3.4.1"/> 3.4.1 This data should be send to a non-volatile memory.
+<a id="3.4.3"/> 3.4.3 This data should be send to a non-volatile memory.
 
 #### <a id="3.5"/> 3.5 The Solar panels interface task should have the following requirements:
 
