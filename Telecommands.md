@@ -110,15 +110,6 @@ This simply will return the id of the groundstation and a FloripaSat message:
 
 This will stop any communication of the satellite for 24 hours. It should return the id of the ground station and when he will wake up.
 
-* Id          : "(Ground station ID)"
-* Action      : "sd"
-* arguments   : null
-
-### Example
-
-#### Sending a shutdown request from FloripaSat's groundstation at 07:20 pm 20/04/2017
-
-* send : "PY0EFS" | "sd" | 0x0000 0x0000 | 0x0000 0x0000 0x0000
-* receive : "Shutdown received from " | "PY0EFS" | "." | "Wake up time: " | "07:20pm 20/04/2017".
+> NOTE: This is a restricted telecommand.
 
 [Back To Top](https://github.com/floripasat/documentation/wiki/Telecommands#list-of-telecommands)
